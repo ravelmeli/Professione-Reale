@@ -1,7 +1,7 @@
 import React from 'react';
 export const INK = '#111111';
 import { PROJECT } from './project';
-export const ACCENT = PROJECT === 'pol' ? '#3FA9F5' : PROJECT === 'fire' ? '#FF5A36' : PROJECT === 'sol' ? '#C9B458' : PROJECT === 'gru' ? '#FF8A1F' : PROJECT === 'pils' ? '#2CC4E8' : PROJECT === 'asc' ? '#9B6BFF' : PROJECT === 'ele' ? '#FFD400' : PROJECT === 'lin' ? '#FF4FA3' : (PROJECT === 'chi' || PROJECT === 'chi2') ? '#17C3B2' : PROJECT === 'sub' ? '#3D5AFE' : PROJECT === 'pvc' ? '#E0B84A' : (PROJECT === 'atc' || PROJECT === 'atc2') ? '#2BFF88' : PROJECT === 'inf' ? '#B39DDB' : PROJECT === 'eol' ? '#4DD0E1' : PROJECT === 'off' ? '#AEEA00' : '#8FD23F';
+export const ACCENT = PROJECT === 'pol' ? '#3FA9F5' : PROJECT === 'fire' ? '#FF5A36' : PROJECT === 'sol' ? '#C9B458' : PROJECT === 'gru' ? '#FF8A1F' : (PROJECT === 'pils' || PROJECT === 'pil2') ? '#2CC4E8' : PROJECT === 'asc' ? '#9B6BFF' : PROJECT === 'ele' ? '#FFD400' : PROJECT === 'lin' ? '#FF4FA3' : (PROJECT === 'chi' || PROJECT === 'chi2') ? '#17C3B2' : PROJECT === 'sub' ? '#3D5AFE' : PROJECT === 'pvc' ? '#E0B84A' : (PROJECT === 'atc' || PROJECT === 'atc2') ? '#2BFF88' : PROJECT === 'inf' ? '#B39DDB' : PROJECT === 'eol' ? '#4DD0E1' : PROJECT === 'off' ? '#AEEA00' : '#8FD23F';
 const SK = ['#f0c9a4', '#e0a982', '#c98c63', '#8d5a3b'];
 export type View = 'front' | 'three' | 'side' | 'back';
 export type Expr = 'smile' | 'happy' | 'surprised' | 'concerned' | 'angry' | 'sad' | 'deadpan' | 'panic';

@@ -1,0 +1,960 @@
+{
+ "source": "whisper:small",
+ "words": [
+  {
+   "word": "il",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "word": "tuo",
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "word": "primo",
+   "start": 0.32,
+   "end": 0.76
+  },
+  {
+   "word": "stipendio",
+   "start": 0.76,
+   "end": 1.48
+  },
+  {
+   "word": "da",
+   "start": 1.48,
+   "end": 1.66
+  },
+  {
+   "word": "pilota",
+   "start": 1.66,
+   "end": 2.1
+  },
+  {
+   "word": "di",
+   "start": 2.1,
+   "end": 2.28
+  },
+  {
+   "word": "linea.",
+   "start": 2.28,
+   "end": 2.68
+  },
+  {
+   "word": "Non",
+   "start": 3.08,
+   "end": 3.32
+  },
+  {
+   "word": "è",
+   "start": 3.32,
+   "end": 3.46
+  },
+  {
+   "word": "quello",
+   "start": 3.46,
+   "end": 3.62
+  },
+  {
+   "word": "che",
+   "start": 3.62,
+   "end": 3.76
+  },
+  {
+   "word": "pensi.",
+   "start": 3.76,
+   "end": 4.26
+  },
+  {
+   "word": "1.",
+   "start": 5.16,
+   "end": 5.4
+  },
+  {
+   "word": "Prima",
+   "start": 6.18,
+   "end": 6.5
+  },
+  {
+   "word": "paghi",
+   "start": 6.5,
+   "end": 7.0
+  },
+  {
+   "word": "tu.",
+   "start": 7.0,
+   "end": 7.32
+  },
+  {
+   "word": "Il",
+   "start": 7.86,
+   "end": 7.96
+  },
+  {
+   "word": "percorso",
+   "start": 7.96,
+   "end": 8.36
+  },
+  {
+   "word": "spesso",
+   "start": 8.36,
+   "end": 8.68
+  },
+  {
+   "word": "è",
+   "start": 8.68,
+   "end": 8.9
+  },
+  {
+   "word": "a",
+   "start": 8.9,
+   "end": 9.04
+  },
+  {
+   "word": "carico",
+   "start": 9.04,
+   "end": 9.34
+  },
+  {
+   "word": "dell",
+   "start": 9.34,
+   "end": 9.5
+  },
+  {
+   "word": "'Alievo.",
+   "start": 9.5,
+   "end": 9.96
+  },
+  {
+   "word": "Una",
+   "start": 10.3,
+   "end": 10.48
+  },
+  {
+   "word": "stima",
+   "start": 10.48,
+   "end": 10.72
+  },
+  {
+   "word": "parla",
+   "start": 10.72,
+   "end": 11.04
+  },
+  {
+   "word": "di",
+   "start": 11.04,
+   "end": 11.16
+  },
+  {
+   "word": "90",
+   "start": 11.16,
+   "end": 11.52
+  },
+  {
+   "word": "-160",
+   "start": 11.52,
+   "end": 12.3
+  },
+  {
+   "word": "mila",
+   "start": 12.3,
+   "end": 12.82
+  },
+  {
+   "word": "euro.",
+   "start": 12.82,
+   "end": 13.06
+  },
+  {
+   "word": "Sono",
+   "start": 13.4,
+   "end": 13.62
+  },
+  {
+   "word": "stime,",
+   "start": 13.62,
+   "end": 13.98
+  },
+  {
+   "word": "non",
+   "start": 14.08,
+   "end": 14.2
+  },
+  {
+   "word": "cifre",
+   "start": 14.2,
+   "end": 14.58
+  },
+  {
+   "word": "fisse.",
+   "start": 14.58,
+   "end": 14.88
+  },
+  {
+   "word": "2.",
+   "start": 15.64,
+   "end": 16.24
+  },
+  {
+   "word": "L",
+   "start": 16.94,
+   "end": 17.04
+  },
+  {
+   "word": "'Italia.",
+   "start": 17.04,
+   "end": 17.38
+  },
+  {
+   "word": "Per",
+   "start": 18.12,
+   "end": 18.28
+  },
+  {
+   "word": "un",
+   "start": 18.28,
+   "end": 18.44
+  },
+  {
+   "word": "primo",
+   "start": 18.44,
+   "end": 18.6
+  },
+  {
+   "word": "ufficiale,",
+   "start": 18.6,
+   "end": 19.26
+  },
+  {
+   "word": "le",
+   "start": 19.44,
+   "end": 19.54
+  },
+  {
+   "word": "cifre",
+   "start": 19.54,
+   "end": 19.86
+  },
+  {
+   "word": "sindacali",
+   "start": 19.86,
+   "end": 20.36
+  },
+  {
+   "word": "riportate",
+   "start": 20.36,
+   "end": 20.84
+  },
+  {
+   "word": "dalla",
+   "start": 20.84,
+   "end": 21.04
+  },
+  {
+   "word": "stampa",
+   "start": 21.04,
+   "end": 21.44
+  },
+  {
+   "word": "parlano",
+   "start": 21.44,
+   "end": 21.82
+  },
+  {
+   "word": "di",
+   "start": 21.82,
+   "end": 22.0
+  },
+  {
+   "word": "circa",
+   "start": 22.0,
+   "end": 22.26
+  },
+  {
+   "word": "3",
+   "start": 22.26,
+   "end": 22.6
+  },
+  {
+   "word": ".600",
+   "start": 22.6,
+   "end": 23.2
+  },
+  {
+   "word": "euro",
+   "start": 23.2,
+   "end": 23.48
+  },
+  {
+   "word": "l",
+   "start": 23.48,
+   "end": 23.7
+  },
+  {
+   "word": "'ordi",
+   "start": 23.7,
+   "end": 23.9
+  },
+  {
+   "word": "al",
+   "start": 23.9,
+   "end": 24.04
+  },
+  {
+   "word": "mese,",
+   "start": 24.04,
+   "end": 24.38
+  },
+  {
+   "word": "con",
+   "start": 24.66,
+   "end": 24.92
+  },
+  {
+   "word": "60",
+   "start": 24.92,
+   "end": 25.36
+  },
+  {
+   "word": "ore",
+   "start": 25.36,
+   "end": 25.58
+  },
+  {
+   "word": "di",
+   "start": 25.58,
+   "end": 25.72
+  },
+  {
+   "word": "volo.",
+   "start": 25.72,
+   "end": 26.06
+  },
+  {
+   "word": "Altre",
+   "start": 26.4,
+   "end": 26.72
+  },
+  {
+   "word": "fonti",
+   "start": 26.72,
+   "end": 27.02
+  },
+  {
+   "word": "divulgative",
+   "start": 27.02,
+   "end": 27.46
+  },
+  {
+   "word": "parlano",
+   "start": 27.46,
+   "end": 27.92
+  },
+  {
+   "word": "di",
+   "start": 27.92,
+   "end": 28.08
+  },
+  {
+   "word": "28",
+   "start": 28.08,
+   "end": 28.48
+  },
+  {
+   "word": "-35",
+   "start": 28.48,
+   "end": 29.02
+  },
+  {
+   "word": "mila",
+   "start": 29.02,
+   "end": 29.52
+  },
+  {
+   "word": "euro",
+   "start": 29.52,
+   "end": 29.68
+  },
+  {
+   "word": "l",
+   "start": 29.68,
+   "end": 29.84
+  },
+  {
+   "word": "'ordi",
+   "start": 29.84,
+   "end": 30.02
+  },
+  {
+   "word": "l",
+   "start": 30.02,
+   "end": 30.14
+  },
+  {
+   "word": "'anno.",
+   "start": 30.14,
+   "end": 30.32
+  },
+  {
+   "word": "Le",
+   "start": 30.82,
+   "end": 30.92
+  },
+  {
+   "word": "cifre",
+   "start": 30.92,
+   "end": 31.22
+  },
+  {
+   "word": "non",
+   "start": 31.22,
+   "end": 31.52
+  },
+  {
+   "word": "coincidono.",
+   "start": 31.52,
+   "end": 32.14
+  },
+  {
+   "word": "3.",
+   "start": 32.84,
+   "end": 33.32
+  },
+  {
+   "word": "Gli",
+   "start": 33.78,
+   "end": 33.88
+  },
+  {
+   "word": "Stati",
+   "start": 33.88,
+   "end": 34.2
+  },
+  {
+   "word": "Uniti.",
+   "start": 34.2,
+   "end": 34.54
+  },
+  {
+   "word": "Nelle",
+   "start": 35.22,
+   "end": 35.38
+  },
+  {
+   "word": "compagnie",
+   "start": 35.38,
+   "end": 35.84
+  },
+  {
+   "word": "regionali,",
+   "start": 35.84,
+   "end": 36.52
+  },
+  {
+   "word": "la",
+   "start": 36.66,
+   "end": 36.7
+  },
+  {
+   "word": "paga",
+   "start": 36.7,
+   "end": 36.88
+  },
+  {
+   "word": "oraria",
+   "start": 36.88,
+   "end": 37.22
+  },
+  {
+   "word": "del",
+   "start": 37.22,
+   "end": 37.48
+  },
+  {
+   "word": "primo",
+   "start": 37.48,
+   "end": 37.74
+  },
+  {
+   "word": "anno",
+   "start": 37.74,
+   "end": 38.02
+  },
+  {
+   "word": "è",
+   "start": 38.02,
+   "end": 38.18
+  },
+  {
+   "word": "di",
+   "start": 38.18,
+   "end": 38.26
+  },
+  {
+   "word": "circa",
+   "start": 38.26,
+   "end": 38.48
+  },
+  {
+   "word": "92",
+   "start": 38.48,
+   "end": 39.24
+  },
+  {
+   "word": "-102",
+   "start": 39.24,
+   "end": 39.96
+  },
+  {
+   "word": "dollari",
+   "start": 39.96,
+   "end": 40.34
+  },
+  {
+   "word": "l",
+   "start": 40.34,
+   "end": 40.5
+  },
+  {
+   "word": "'ora,",
+   "start": 40.5,
+   "end": 40.62
+  },
+  {
+   "word": "secondo",
+   "start": 40.96,
+   "end": 41.2
+  },
+  {
+   "word": "fonti",
+   "start": 41.2,
+   "end": 41.6
+  },
+  {
+   "word": "divulgative",
+   "start": 41.6,
+   "end": 42.08
+  },
+  {
+   "word": "che",
+   "start": 42.08,
+   "end": 42.32
+  },
+  {
+   "word": "leggono",
+   "start": 42.32,
+   "end": 42.62
+  },
+  {
+   "word": "i",
+   "start": 42.62,
+   "end": 42.74
+  },
+  {
+   "word": "contratti.",
+   "start": 42.74,
+   "end": 43.2
+  },
+  {
+   "word": "4.",
+   "start": 43.98,
+   "end": 44.58
+  },
+  {
+   "word": "Le",
+   "start": 45.26,
+   "end": 45.36
+  },
+  {
+   "word": "ore.",
+   "start": 45.36,
+   "end": 45.54
+  },
+  {
+   "word": "Un",
+   "start": 46.2,
+   "end": 46.38
+  },
+  {
+   "word": "pilota",
+   "start": 46.38,
+   "end": 46.72
+  },
+  {
+   "word": "è",
+   "start": 46.72,
+   "end": 46.88
+  },
+  {
+   "word": "pagato",
+   "start": 46.88,
+   "end": 47.18
+  },
+  {
+   "word": "in",
+   "start": 47.18,
+   "end": 47.32
+  },
+  {
+   "word": "gran",
+   "start": 47.32,
+   "end": 47.48
+  },
+  {
+   "word": "parte",
+   "start": 47.48,
+   "end": 47.84
+  },
+  {
+   "word": "a",
+   "start": 47.84,
+   "end": 48.06
+  },
+  {
+   "word": "ore",
+   "start": 48.06,
+   "end": 48.22
+  },
+  {
+   "word": "di",
+   "start": 48.22,
+   "end": 48.36
+  },
+  {
+   "word": "volo.",
+   "start": 48.36,
+   "end": 48.72
+  },
+  {
+   "word": "Il",
+   "start": 48.96,
+   "end": 49.08
+  },
+  {
+   "word": "totale",
+   "start": 49.08,
+   "end": 49.32
+  },
+  {
+   "word": "dell",
+   "start": 49.32,
+   "end": 49.52
+  },
+  {
+   "word": "'anno",
+   "start": 49.52,
+   "end": 49.7
+  },
+  {
+   "word": "dipende",
+   "start": 49.7,
+   "end": 50.08
+  },
+  {
+   "word": "dalle",
+   "start": 50.08,
+   "end": 50.38
+  },
+  {
+   "word": "ore",
+   "start": 50.38,
+   "end": 50.5
+  },
+  {
+   "word": "garantite.",
+   "start": 50.5,
+   "end": 50.96
+  },
+  {
+   "word": "Una",
+   "start": 51.4,
+   "end": 51.68
+  },
+  {
+   "word": "guida",
+   "start": 51.68,
+   "end": 51.94
+  },
+  {
+   "word": "parla",
+   "start": 51.94,
+   "end": 52.22
+  },
+  {
+   "word": "di",
+   "start": 52.22,
+   "end": 52.32
+  },
+  {
+   "word": "85",
+   "start": 52.32,
+   "end": 52.96
+  },
+  {
+   "word": "-115",
+   "start": 52.96,
+   "end": 53.86
+  },
+  {
+   "word": "mila",
+   "start": 53.86,
+   "end": 54.16
+  },
+  {
+   "word": "dollari",
+   "start": 54.16,
+   "end": 54.48
+  },
+  {
+   "word": "il",
+   "start": 54.48,
+   "end": 54.72
+  },
+  {
+   "word": "primo",
+   "start": 54.72,
+   "end": 54.94
+  },
+  {
+   "word": "anno.",
+   "start": 54.94,
+   "end": 55.26
+  },
+  {
+   "word": "5.",
+   "start": 56.3,
+   "end": 56.56
+  },
+  {
+   "word": "Cosa",
+   "start": 57.24,
+   "end": 57.5
+  },
+  {
+   "word": "chiedere?",
+   "start": 57.5,
+   "end": 58.02
+  },
+  {
+   "word": "Compagnia,",
+   "start": 58.66,
+   "end": 59.22
+  },
+  {
+   "word": "contratto,",
+   "start": 59.64,
+   "end": 60.2
+  },
+  {
+   "word": "ore",
+   "start": 60.52,
+   "end": 60.66
+  },
+  {
+   "word": "garantite",
+   "start": 60.66,
+   "end": 61.26
+  },
+  {
+   "word": "e",
+   "start": 61.26,
+   "end": 61.72
+  },
+  {
+   "word": "se",
+   "start": 61.72,
+   "end": 61.82
+  },
+  {
+   "word": "la",
+   "start": 61.82,
+   "end": 61.96
+  },
+  {
+   "word": "cifra",
+   "start": 61.96,
+   "end": 62.26
+  },
+  {
+   "word": "è",
+   "start": 62.26,
+   "end": 62.36
+  },
+  {
+   "word": "l",
+   "start": 62.36,
+   "end": 62.5
+  },
+  {
+   "word": "'orda,",
+   "start": 62.5,
+   "end": 62.86
+  },
+  {
+   "word": "onnetta.",
+   "start": 62.92,
+   "end": 63.36
+  },
+  {
+   "word": "Il",
+   "start": 64.06,
+   "end": 64.4
+  },
+  {
+   "word": "primo",
+   "start": 64.4,
+   "end": 64.56
+  },
+  {
+   "word": "stipendio",
+   "start": 64.56,
+   "end": 65.1
+  },
+  {
+   "word": "è",
+   "start": 65.1,
+   "end": 65.26
+  },
+  {
+   "word": "un",
+   "start": 65.26,
+   "end": 65.38
+  },
+  {
+   "word": "punto",
+   "start": 65.38,
+   "end": 65.68
+  },
+  {
+   "word": "di",
+   "start": 65.68,
+   "end": 65.84
+  },
+  {
+   "word": "partenza.",
+   "start": 65.84,
+   "end": 66.36
+  },
+  {
+   "word": "Non",
+   "start": 66.8,
+   "end": 66.88
+  },
+  {
+   "word": "è",
+   "start": 66.88,
+   "end": 67.02
+  },
+  {
+   "word": "la",
+   "start": 67.02,
+   "end": 67.12
+  },
+  {
+   "word": "cifra",
+   "start": 67.12,
+   "end": 67.42
+  },
+  {
+   "word": "di",
+   "start": 67.42,
+   "end": 67.56
+  },
+  {
+   "word": "tutta",
+   "start": 67.56,
+   "end": 67.88
+  },
+  {
+   "word": "la",
+   "start": 67.88,
+   "end": 67.96
+  },
+  {
+   "word": "carriera.",
+   "start": 67.96,
+   "end": 68.4
+  },
+  {
+   "word": "Una",
+   "start": 68.9,
+   "end": 69.06
+  },
+  {
+   "word": "mediana",
+   "start": 69.06,
+   "end": 69.5
+  },
+  {
+   "word": "o",
+   "start": 69.5,
+   "end": 69.76
+  },
+  {
+   "word": "una",
+   "start": 69.76,
+   "end": 69.9
+  },
+  {
+   "word": "media",
+   "start": 69.9,
+   "end": 70.2
+  },
+  {
+   "word": "non",
+   "start": 70.2,
+   "end": 70.54
+  },
+  {
+   "word": "è",
+   "start": 70.54,
+   "end": 70.72
+  },
+  {
+   "word": "una",
+   "start": 70.72,
+   "end": 70.84
+  },
+  {
+   "word": "garanzia.",
+   "start": 70.84,
+   "end": 71.4
+  },
+  {
+   "word": "Iscriviti",
+   "start": 71.96,
+   "end": 72.46
+  },
+  {
+   "word": "se",
+   "start": 72.46,
+   "end": 72.64
+  },
+  {
+   "word": "vuoi",
+   "start": 72.64,
+   "end": 72.82
+  },
+  {
+   "word": "sapere",
+   "start": 72.82,
+   "end": 73.08
+  },
+  {
+   "word": "cosa",
+   "start": 73.08,
+   "end": 73.3
+  },
+  {
+   "word": "serve",
+   "start": 73.3,
+   "end": 73.62
+  },
+  {
+   "word": "davvero.",
+   "start": 73.62,
+   "end": 74.02
+  }
+ ]
+}
