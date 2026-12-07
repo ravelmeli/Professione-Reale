@@ -157,6 +157,17 @@ export const Corsia: React.FC<SetP> = ({ cam, t, cast }) => (
     <rect x={-400} y={-300} width={W + 800} height={H + 600} fill="#0d1226" opacity={0.18} />
   </g>
 );
+const Turb: React.FC<{ x: number; y: number; s: number; t: number; k: number }> = ({ x, y, s, t, k }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}><Poly p={[[-8, 0], [8, 0], [4, -300], [-4, -300]]} fill="#f4f6fa" /><S x={-14} y={-312} w={46} h={20} r={8} fill="#dfe8f5" /><g transform={`translate(0 -302) rotate(${(t * 40 * k) % 360})`}>{[0, 120, 240].map((a) => <Poly key={a} p={[[-4, 0], [4, 0], [2, -150], [-2, -150]]} fill="#f4f6fa" />).map((e, i) => <g key={i} transform={`rotate(${i * 120})`}>{e}</g>)}<circle r={9} fill="#c9ced6" stroke={INK} strokeWidth={3} /></g></g>
+);
+export const Parco: React.FC<SetP> = ({ cam, t, cast }) => (
+  <g>
+    <L cam={cam} d={0.3}><defs><linearGradient id="pc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#4f9fe0" /><stop offset="1" stopColor="#dff0ff" /></linearGradient></defs><rect x={-400} y={-300} width={W + 800} height={FLOOR + 300} fill="url(#pc)" />{[0, 1, 2].map((i) => <ellipse key={i} cx={(i * 800 + t * 20) % 2400 - 200} cy={110 + i * 60} rx={200} ry={42} fill="#fff" opacity={0.85} />)}<Hills col="#8aaec0" y={540} /></L>
+    <L cam={cam} d={0.55}><rect x={-400} y={560} width={W + 800} height={FLOOR} fill="#6fa86b" /><Turb x={760} y={600} s={0.55} t={t} k={1} /><Turb x={1130} y={610} s={0.7} t={t} k={0.8} /><Turb x={1500} y={600} s={0.5} t={t} k={1.2} /></L>
+    <L cam={cam} d={0.8}><rect x={-400} y={FLOOR - 20} width={W + 800} height={H} fill="#5b8a58" />{[0, 1, 2, 3, 4, 5, 6].map((i) => <ellipse key={i} cx={i * 330 - 50} cy={FLOOR + 60} rx={80} ry={16} fill="#4b7a48" />)}</L>
+    <L cam={cam} d={1}>{cast}</L>
+  </g>
+);
 export const AnySet: React.FC<{ spec: any; cam: Cam; t: number; cast: React.ReactNode }> = ({ spec, cam, t, cast }) => {
   const n = typeof spec === 'string' ? spec : spec.n; const o = typeof spec === 'string' ? {} : spec;
   const p = { cam, t, cast, ...o };
@@ -183,6 +194,7 @@ export const AnySet: React.FC<{ spec: any; cam: Cam; t: number; cast: React.Reac
     case 'fondale': return <Fondale {...p} />;
     case 'torre': return <Torre {...p} />;
     case 'corsia': return <Corsia {...p} />;
+    case 'parco': return <Parco {...p} />;
     case 'tromba': return <Tromba {...p} />;
     case 'cockpit': return <Cockpit {...p} />;
     default: return <Piazzale {...p} />;

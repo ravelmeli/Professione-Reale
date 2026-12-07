@@ -1,1 +1,1 @@
-export const PROJECT: 'cam' | 'pol' | 'fire' | 'sol' | 'gru' | 'pils' | 'asc' | 'ele' | 'lin' | 'chi' | 'chi2' | 'sub' | 'pvc' | 'atc' | 'inf' = 'inf';
+export const PROJECT: 'cam' | 'pol' | 'fire' | 'sol' | 'gru' | 'pils' | 'asc' | 'ele' | 'lin' | 'chi' | 'chi2' | 'sub' | 'pvc' | 'atc' | 'inf' | 'eol' = 'eol';

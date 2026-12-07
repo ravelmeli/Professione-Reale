@@ -1,7 +1,7 @@
 import React from 'react';
 export const INK = '#111111';
 import { PROJECT } from './project';
-export const ACCENT = PROJECT === 'pol' ? '#3FA9F5' : PROJECT === 'fire' ? '#FF5A36' : PROJECT === 'sol' ? '#C9B458' : PROJECT === 'gru' ? '#FF8A1F' : PROJECT === 'pils' ? '#2CC4E8' : PROJECT === 'asc' ? '#9B6BFF' : PROJECT === 'ele' ? '#FFD400' : PROJECT === 'lin' ? '#FF4FA3' : (PROJECT === 'chi' || PROJECT === 'chi2') ? '#17C3B2' : PROJECT === 'sub' ? '#3D5AFE' : PROJECT === 'pvc' ? '#E0B84A' : PROJECT === 'atc' ? '#2BFF88' : PROJECT === 'inf' ? '#B39DDB' : '#8FD23F';
+export const ACCENT = PROJECT === 'pol' ? '#3FA9F5' : PROJECT === 'fire' ? '#FF5A36' : PROJECT === 'sol' ? '#C9B458' : PROJECT === 'gru' ? '#FF8A1F' : PROJECT === 'pils' ? '#2CC4E8' : PROJECT === 'asc' ? '#9B6BFF' : PROJECT === 'ele' ? '#FFD400' : PROJECT === 'lin' ? '#FF4FA3' : (PROJECT === 'chi' || PROJECT === 'chi2') ? '#17C3B2' : PROJECT === 'sub' ? '#3D5AFE' : PROJECT === 'pvc' ? '#E0B84A' : PROJECT === 'atc' ? '#2BFF88' : PROJECT === 'inf' ? '#B39DDB' : PROJECT === 'eol' ? '#4DD0E1' : '#8FD23F';
 const SK = ['#f0c9a4', '#e0a982', '#c98c63', '#8d5a3b'];
 export type View = 'front' | 'three' | 'side' | 'back';
 export type Expr = 'smile' | 'happy' | 'surprised' | 'concerned' | 'angry' | 'sad' | 'deadpan' | 'panic';
@@ -99,6 +99,11 @@ export const infAt = (age: number): Outfit => {
   if (age <= 45) return { ...base, torso: '#7fb7e6', trim: '#f4f6fa', pants: '#7fb7e6', kind: 'jacket', glasses: true };
   return { ...base, hair: '#b8bcc6', torso: '#7fb7e6', trim: '#f4f6fa', pants: '#7fb7e6', kind: 'jacket', glasses: true, temples: true };
 };
+export const eolAt = (age: number): Outfit => {
+  const base = { skin: SK[0], hair: '#6a3a20', hairStyle: 'short' as const, shoes: '#3a2f22' };
+  if (age <= 30) return { ...base, torso: '#3a7d8c', trim: '#4DD0E1', pants: '#2a3550', kind: 'hivis', hat: '#f4f6fa' };
+  return { ...base, hair: '#b8bcc6', torso: '#3a7d8c', trim: '#4DD0E1', pants: '#2a3550', kind: 'hivis', hat: '#f4f6fa', stubble: true, temples: true };
+};
 export const CAST: Record<string, (a?: number) => Outfit> = {
   pol: (a = 30) => polAt(a),
   fire: (a = 30) => fireAt(a),
@@ -107,6 +112,7 @@ export const CAST: Record<string, (a?: number) => Outfit> = {
   pil: (a = 30) => pilAt(a),
   atc: (a = 30) => atcAt(a),
   inf: (a = 30) => infAt(a),
+  eol: (a = 30) => eolAt(a),
   asc: (a = 30) => ascAt(a),
   ele: (a = 30) => eleAt(a),
   lin: (a = 30) => linAt(a),
