@@ -1,0 +1,990 @@
+{
+ "source": "whisper:small",
+ "words": [
+  {
+   "word": "Quanto",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "word": "ti",
+   "start": 0.4,
+   "end": 0.58
+  },
+  {
+   "word": "paga",
+   "start": 0.58,
+   "end": 0.82
+  },
+  {
+   "word": "in",
+   "start": 0.82,
+   "end": 1.02
+  },
+  {
+   "word": "più",
+   "start": 1.02,
+   "end": 1.26
+  },
+  {
+   "word": "un",
+   "start": 1.26,
+   "end": 1.6
+  },
+  {
+   "word": "turno",
+   "start": 1.6,
+   "end": 1.96
+  },
+  {
+   "word": "di",
+   "start": 1.96,
+   "end": 2.08
+  },
+  {
+   "word": "notte",
+   "start": 2.08,
+   "end": 2.38
+  },
+  {
+   "word": "da",
+   "start": 2.38,
+   "end": 2.52
+  },
+  {
+   "word": "infermiere?",
+   "start": 2.52,
+   "end": 3.06
+  },
+  {
+   "word": "Non",
+   "start": 3.54,
+   "end": 3.76
+  },
+  {
+   "word": "è",
+   "start": 3.76,
+   "end": 3.88
+  },
+  {
+   "word": "una",
+   "start": 3.88,
+   "end": 4.0
+  },
+  {
+   "word": "domanda",
+   "start": 4.0,
+   "end": 4.26
+  },
+  {
+   "word": "da",
+   "start": 4.26,
+   "end": 4.4
+  },
+  {
+   "word": "poco.",
+   "start": 4.4,
+   "end": 4.64
+  },
+  {
+   "word": "1.",
+   "start": 5.2,
+   "end": 5.54
+  },
+  {
+   "word": "Il",
+   "start": 6.2,
+   "end": 6.32
+  },
+  {
+   "word": "contratto.",
+   "start": 6.32,
+   "end": 6.88
+  },
+  {
+   "word": "Parliamo",
+   "start": 7.4,
+   "end": 7.72
+  },
+  {
+   "word": "della",
+   "start": 7.72,
+   "end": 7.96
+  },
+  {
+   "word": "sanità",
+   "start": 7.96,
+   "end": 8.34
+  },
+  {
+   "word": "pubblica.",
+   "start": 8.34,
+   "end": 8.96
+  },
+  {
+   "word": "Il",
+   "start": 9.3,
+   "end": 9.44
+  },
+  {
+   "word": "contratto",
+   "start": 9.44,
+   "end": 9.86
+  },
+  {
+   "word": "è",
+   "start": 9.86,
+   "end": 9.92
+  },
+  {
+   "word": "quello",
+   "start": 9.92,
+   "end": 10.1
+  },
+  {
+   "word": "del",
+   "start": 10.1,
+   "end": 10.24
+  },
+  {
+   "word": "comparto",
+   "start": 10.24,
+   "end": 10.58
+  },
+  {
+   "word": "Sanità",
+   "start": 10.58,
+   "end": 11.04
+  },
+  {
+   "word": "2022",
+   "start": 11.04,
+   "end": 11.62
+  },
+  {
+   "word": "-2024.",
+   "start": 11.62,
+   "end": 12.74
+  },
+  {
+   "word": "È",
+   "start": 13.12,
+   "end": 13.38
+  },
+  {
+   "word": "stato",
+   "start": 13.38,
+   "end": 13.56
+  },
+  {
+   "word": "firmato",
+   "start": 13.56,
+   "end": 13.96
+  },
+  {
+   "word": "il",
+   "start": 13.96,
+   "end": 14.12
+  },
+  {
+   "word": "27",
+   "start": 14.12,
+   "end": 14.52
+  },
+  {
+   "word": "ottobre",
+   "start": 14.52,
+   "end": 15.08
+  },
+  {
+   "word": "2025.",
+   "start": 15.08,
+   "end": 15.74
+  },
+  {
+   "word": "I",
+   "start": 16.44,
+   "end": 16.54
+  },
+  {
+   "word": "valori",
+   "start": 16.54,
+   "end": 16.8
+  },
+  {
+   "word": "sono",
+   "start": 16.8,
+   "end": 17.06
+  },
+  {
+   "word": "nazionali",
+   "start": 17.06,
+   "end": 17.76
+  },
+  {
+   "word": "e",
+   "start": 17.76,
+   "end": 18.0
+  },
+  {
+   "word": "sono",
+   "start": 18.0,
+   "end": 18.24
+  },
+  {
+   "word": "l",
+   "start": 18.24,
+   "end": 18.42
+  },
+  {
+   "word": "'ordi.",
+   "start": 18.42,
+   "end": 18.66
+  },
+  {
+   "word": "2.",
+   "start": 19.02,
+   "end": 19.52
+  },
+  {
+   "word": "La",
+   "start": 20.12,
+   "end": 20.2
+  },
+  {
+   "word": "notte.",
+   "start": 20.2,
+   "end": 20.56
+  },
+  {
+   "word": "Il",
+   "start": 21.12,
+   "end": 21.2
+  },
+  {
+   "word": "lavoro",
+   "start": 21.2,
+   "end": 21.36
+  },
+  {
+   "word": "notturno",
+   "start": 21.36,
+   "end": 21.88
+  },
+  {
+   "word": "è",
+   "start": 21.88,
+   "end": 21.96
+  },
+  {
+   "word": "quello",
+   "start": 21.96,
+   "end": 22.14
+  },
+  {
+   "word": "tra",
+   "start": 22.14,
+   "end": 22.34
+  },
+  {
+   "word": "le",
+   "start": 22.34,
+   "end": 22.48
+  },
+  {
+   "word": "10",
+   "start": 22.48,
+   "end": 22.76
+  },
+  {
+   "word": "di",
+   "start": 22.76,
+   "end": 22.96
+  },
+  {
+   "word": "sera",
+   "start": 22.96,
+   "end": 23.2
+  },
+  {
+   "word": "e",
+   "start": 23.2,
+   "end": 23.48
+  },
+  {
+   "word": "le",
+   "start": 23.48,
+   "end": 23.58
+  },
+  {
+   "word": "6",
+   "start": 23.58,
+   "end": 23.74
+  },
+  {
+   "word": "del",
+   "start": 23.74,
+   "end": 23.94
+  },
+  {
+   "word": "mattino.",
+   "start": 23.94,
+   "end": 24.3
+  },
+  {
+   "word": "L",
+   "start": 24.74,
+   "end": 24.92
+  },
+  {
+   "word": "'indennità",
+   "start": 24.92,
+   "end": 25.32
+  },
+  {
+   "word": "è",
+   "start": 25.32,
+   "end": 25.6
+  },
+  {
+   "word": "di",
+   "start": 25.6,
+   "end": 25.72
+  },
+  {
+   "word": "4",
+   "start": 25.72,
+   "end": 26.1
+  },
+  {
+   "word": "euro",
+   "start": 26.1,
+   "end": 26.4
+  },
+  {
+   "word": "l",
+   "start": 26.4,
+   "end": 26.58
+  },
+  {
+   "word": "'ora.",
+   "start": 26.58,
+   "end": 26.7
+  },
+  {
+   "word": "Prima",
+   "start": 27.12,
+   "end": 27.42
+  },
+  {
+   "word": "era",
+   "start": 27.42,
+   "end": 27.78
+  },
+  {
+   "word": "di",
+   "start": 27.78,
+   "end": 27.94
+  },
+  {
+   "word": "2",
+   "start": 27.94,
+   "end": 28.2
+  },
+  {
+   "word": "euro",
+   "start": 28.2,
+   "end": 28.46
+  },
+  {
+   "word": "e",
+   "start": 28.46,
+   "end": 28.58
+  },
+  {
+   "word": "74.",
+   "start": 28.58,
+   "end": 28.84
+  },
+  {
+   "word": "3.",
+   "start": 29.5,
+   "end": 30.14
+  },
+  {
+   "word": "Il",
+   "start": 30.82,
+   "end": 30.84
+  },
+  {
+   "word": "conto.",
+   "start": 30.84,
+   "end": 31.3
+  },
+  {
+   "word": "8",
+   "start": 31.76,
+   "end": 32.12
+  },
+  {
+   "word": "ore",
+   "start": 32.12,
+   "end": 32.3
+  },
+  {
+   "word": "di",
+   "start": 32.3,
+   "end": 32.44
+  },
+  {
+   "word": "notte",
+   "start": 32.44,
+   "end": 32.8
+  },
+  {
+   "word": "per",
+   "start": 32.8,
+   "end": 33.2
+  },
+  {
+   "word": "4",
+   "start": 33.2,
+   "end": 33.64
+  },
+  {
+   "word": "euro",
+   "start": 33.64,
+   "end": 33.86
+  },
+  {
+   "word": "l",
+   "start": 33.86,
+   "end": 34.04
+  },
+  {
+   "word": "'ora",
+   "start": 34.04,
+   "end": 34.16
+  },
+  {
+   "word": "sono",
+   "start": 34.16,
+   "end": 34.68
+  },
+  {
+   "word": "32",
+   "start": 34.68,
+   "end": 35.22
+  },
+  {
+   "word": "euro",
+   "start": 35.22,
+   "end": 35.62
+  },
+  {
+   "word": "l",
+   "start": 35.62,
+   "end": 35.82
+  },
+  {
+   "word": "'ordi",
+   "start": 35.82,
+   "end": 36.02
+  },
+  {
+   "word": "in",
+   "start": 36.02,
+   "end": 36.16
+  },
+  {
+   "word": "più.",
+   "start": 36.16,
+   "end": 36.32
+  },
+  {
+   "word": "Questo",
+   "start": 36.76,
+   "end": 37.08
+  },
+  {
+   "word": "è",
+   "start": 37.08,
+   "end": 37.18
+  },
+  {
+   "word": "un",
+   "start": 37.18,
+   "end": 37.3
+  },
+  {
+   "word": "mio",
+   "start": 37.3,
+   "end": 37.42
+  },
+  {
+   "word": "calcolo,",
+   "start": 37.42,
+   "end": 37.84
+  },
+  {
+   "word": "non",
+   "start": 37.96,
+   "end": 38.08
+  },
+  {
+   "word": "una",
+   "start": 38.08,
+   "end": 38.28
+  },
+  {
+   "word": "cifra",
+   "start": 38.28,
+   "end": 38.52
+  },
+  {
+   "word": "scritta",
+   "start": 38.52,
+   "end": 38.9
+  },
+  {
+   "word": "nel",
+   "start": 38.9,
+   "end": 39.08
+  },
+  {
+   "word": "contratto.",
+   "start": 39.08,
+   "end": 39.58
+  },
+  {
+   "word": "4.",
+   "start": 40.06,
+   "end": 40.6
+  },
+  {
+   "word": "Gli",
+   "start": 41.22,
+   "end": 41.28
+  },
+  {
+   "word": "altri",
+   "start": 41.28,
+   "end": 41.48
+  },
+  {
+   "word": "extra.",
+   "start": 41.48,
+   "end": 41.84
+  },
+  {
+   "word": "Il",
+   "start": 42.5,
+   "end": 42.64
+  },
+  {
+   "word": "festivo",
+   "start": 42.64,
+   "end": 43.02
+  },
+  {
+   "word": "vale",
+   "start": 43.02,
+   "end": 43.32
+  },
+  {
+   "word": "2",
+   "start": 43.32,
+   "end": 43.64
+  },
+  {
+   "word": "euro",
+   "start": 43.64,
+   "end": 43.9
+  },
+  {
+   "word": "e",
+   "start": 43.9,
+   "end": 44.0
+  },
+  {
+   "word": "55",
+   "start": 44.0,
+   "end": 44.34
+  },
+  {
+   "word": "l",
+   "start": 44.34,
+   "end": 44.86
+  },
+  {
+   "word": "'ora.",
+   "start": 44.86,
+   "end": 44.94
+  },
+  {
+   "word": "Il",
+   "start": 45.42,
+   "end": 45.58
+  },
+  {
+   "word": "turno",
+   "start": 45.58,
+   "end": 46.0
+  },
+  {
+   "word": "vale",
+   "start": 46.0,
+   "end": 46.3
+  },
+  {
+   "word": "2",
+   "start": 46.3,
+   "end": 46.62
+  },
+  {
+   "word": "euro",
+   "start": 46.62,
+   "end": 46.9
+  },
+  {
+   "word": "e",
+   "start": 46.9,
+   "end": 47.02
+  },
+  {
+   "word": "7",
+   "start": 47.02,
+   "end": 47.16
+  },
+  {
+   "word": "al",
+   "start": 47.16,
+   "end": 47.44
+  },
+  {
+   "word": "giorno.",
+   "start": 47.44,
+   "end": 47.68
+  },
+  {
+   "word": "5.",
+   "start": 48.28,
+   "end": 48.74
+  },
+  {
+   "word": "Attenzione.",
+   "start": 49.36,
+   "end": 50.0
+  },
+  {
+   "word": "Le",
+   "start": 50.74,
+   "end": 50.78
+  },
+  {
+   "word": "aziende",
+   "start": 50.78,
+   "end": 51.12
+  },
+  {
+   "word": "possono",
+   "start": 51.12,
+   "end": 51.46
+  },
+  {
+   "word": "aumentare",
+   "start": 51.46,
+   "end": 52.04
+  },
+  {
+   "word": "questi",
+   "start": 52.04,
+   "end": 52.28
+  },
+  {
+   "word": "importi",
+   "start": 52.28,
+   "end": 52.76
+  },
+  {
+   "word": "con",
+   "start": 52.76,
+   "end": 53.02
+  },
+  {
+   "word": "la",
+   "start": 53.02,
+   "end": 53.14
+  },
+  {
+   "word": "contratazione",
+   "start": 53.14,
+   "end": 53.76
+  },
+  {
+   "word": "integrativa.",
+   "start": 53.76,
+   "end": 54.38
+  },
+  {
+   "word": "E",
+   "start": 54.38,
+   "end": 55.22
+  },
+  {
+   "word": "le",
+   "start": 55.22,
+   "end": 55.34
+  },
+  {
+   "word": "cifre",
+   "start": 55.34,
+   "end": 55.62
+  },
+  {
+   "word": "sono",
+   "start": 55.62,
+   "end": 55.8
+  },
+  {
+   "word": "l",
+   "start": 55.8,
+   "end": 56.0
+  },
+  {
+   "word": "'orde,",
+   "start": 56.0,
+   "end": 56.24
+  },
+  {
+   "word": "netto",
+   "start": 56.62,
+   "end": 57.04
+  },
+  {
+   "word": "in",
+   "start": 57.04,
+   "end": 57.24
+  },
+  {
+   "word": "busta,",
+   "start": 57.24,
+   "end": 57.66
+  },
+  {
+   "word": "arriva",
+   "start": 57.72,
+   "end": 57.96
+  },
+  {
+   "word": "meno.",
+   "start": 57.96,
+   "end": 58.18
+  },
+  {
+   "word": "Lo",
+   "start": 58.96,
+   "end": 59.14
+  },
+  {
+   "word": "stipendio",
+   "start": 59.14,
+   "end": 59.5
+  },
+  {
+   "word": "base,",
+   "start": 59.5,
+   "end": 59.76
+  },
+  {
+   "word": "il",
+   "start": 60.0,
+   "end": 60.1
+  },
+  {
+   "word": "tabellare,",
+   "start": 60.1,
+   "end": 60.56
+  },
+  {
+   "word": "qui",
+   "start": 60.74,
+   "end": 60.88
+  },
+  {
+   "word": "non",
+   "start": 60.88,
+   "end": 61.12
+  },
+  {
+   "word": "lo",
+   "start": 61.12,
+   "end": 61.32
+  },
+  {
+   "word": "dico,",
+   "start": 61.32,
+   "end": 61.64
+  },
+  {
+   "word": "non",
+   "start": 62.06,
+   "end": 62.18
+  },
+  {
+   "word": "ho",
+   "start": 62.18,
+   "end": 62.34
+  },
+  {
+   "word": "trovato",
+   "start": 62.34,
+   "end": 62.72
+  },
+  {
+   "word": "un",
+   "start": 62.72,
+   "end": 62.82
+  },
+  {
+   "word": "dato",
+   "start": 62.82,
+   "end": 62.96
+  },
+  {
+   "word": "verificato",
+   "start": 62.96,
+   "end": 63.56
+  },
+  {
+   "word": "per",
+   "start": 63.56,
+   "end": 63.7
+  },
+  {
+   "word": "questa",
+   "start": 63.7,
+   "end": 63.94
+  },
+  {
+   "word": "categoria.",
+   "start": 63.94,
+   "end": 64.44
+  },
+  {
+   "word": "Una",
+   "start": 65.18,
+   "end": 65.36
+  },
+  {
+   "word": "notte",
+   "start": 65.36,
+   "end": 65.68
+  },
+  {
+   "word": "pagata",
+   "start": 65.68,
+   "end": 66.0
+  },
+  {
+   "word": "4",
+   "start": 66.0,
+   "end": 66.42
+  },
+  {
+   "word": "euro",
+   "start": 66.42,
+   "end": 66.72
+  },
+  {
+   "word": "l",
+   "start": 66.72,
+   "end": 66.86
+  },
+  {
+   "word": "'ora",
+   "start": 66.86,
+   "end": 67.02
+  },
+  {
+   "word": "in",
+   "start": 67.02,
+   "end": 67.18
+  },
+  {
+   "word": "più.",
+   "start": 67.18,
+   "end": 67.38
+  },
+  {
+   "word": "Mentre",
+   "start": 67.8,
+   "end": 68.12
+  },
+  {
+   "word": "tutti",
+   "start": 68.12,
+   "end": 68.36
+  },
+  {
+   "word": "dormono,",
+   "start": 68.36,
+   "end": 68.9
+  },
+  {
+   "word": "l",
+   "start": 69.12,
+   "end": 69.2
+  },
+  {
+   "word": "'ospedale",
+   "start": 69.2,
+   "end": 69.58
+  },
+  {
+   "word": "resta",
+   "start": 69.58,
+   "end": 69.92
+  },
+  {
+   "word": "aperto.",
+   "start": 69.92,
+   "end": 70.34
+  },
+  {
+   "word": "Iscriviti",
+   "start": 71.12,
+   "end": 71.6
+  },
+  {
+   "word": "se",
+   "start": 71.6,
+   "end": 71.74
+  },
+  {
+   "word": "vuoi",
+   "start": 71.74,
+   "end": 71.94
+  },
+  {
+   "word": "sapere",
+   "start": 71.94,
+   "end": 72.16
+  },
+  {
+   "word": "cosa",
+   "start": 72.16,
+   "end": 72.34
+  },
+  {
+   "word": "serve",
+   "start": 72.34,
+   "end": 72.66
+  },
+  {
+   "word": "davvero.",
+   "start": 72.66,
+   "end": 73.08
+  }
+ ]
+}

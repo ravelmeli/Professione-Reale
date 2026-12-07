@@ -149,6 +149,14 @@ export const Torre: React.FC<SetP> = ({ cam, t, cast }) => (
     <L cam={cam} d={1.2}><rect x={-400} y={740} width={W + 800} height={500} fill="#2a2e3a" stroke={INK} strokeWidth={4.5} /><rect x={-400} y={720} width={W + 800} height={30} fill="#171b27" />{[0, 1, 2].map((i) => <g key={i}><S x={540 + i * 300} y={770} w={250} h={150} r={8} fill="#0d1a2a" /><circle cx={665 + i * 300} cy={845} r={56} fill="none" stroke="#2BFF88" strokeWidth={3} /><circle cx={665 + i * 300} cy={845} r={28} fill="none" stroke="#2BFF88" strokeWidth={2} /><Ln p={[[665 + i * 300, 845], [665 + i * 300 + 56 * Math.cos(t * 2 + i), 845 + 56 * Math.sin(t * 2 + i)]]} sw={4} c="#2BFF88" /></g>)}<rect x={0} y={0} width={90} height={H} fill="#171b27" /><rect x={W - 90} y={0} width={90} height={H} fill="#171b27" /></L>
   </g>
 );
+export const Corsia: React.FC<SetP> = ({ cam, t, cast }) => (
+  <g>
+    <L cam={cam} d={0.4}><rect x={-400} y={-300} width={W + 800} height={FLOOR + 300} fill="#3a3f5c" />{Array.from({ length: 10 }).map((_, i) => <rect key={i} x={-300 + i * 260} y={-300} width={3} height={FLOOR + 300} fill="#2f3450" />)}<S x={760} y={100} w={400} h={320} r={10} fill="#0d1226" /><circle cx={1010} cy={200} r={44} fill="#fff3c4" stroke={INK} strokeWidth={4} />{Array.from({ length: 14 }).map((_, i) => <circle key={i} cx={780 + ((i * 97) % 360)} cy={120 + ((i * 53) % 280)} r={2} fill="#cfd8f0" opacity={0.5 + 0.4 * Math.sin(t * 2 + i)} />)}<Ln p={[[960, 100], [960, 420]]} sw={5} c="#8a8f98" /><S x={80} y={140} w={160} h={90} r={6} fill="#2a2f45" /><text x={160} y={200} textAnchor="middle" fontFamily="Anton, Impact, sans-serif" fontSize={40} fill="#B39DDB">{String(3 + Math.floor((t * 0.2) % 3))}:0{Math.floor((t * 2) % 10)}</text></L>
+    <L cam={cam} d={0.8}><rect x={-400} y={FLOOR - 20} width={W + 800} height={H} fill="#6a6f86" />{[[760, 1], [1180, -1]].map(([x, f], i) => <g key={i}><S x={x - 150} y={FLOOR - 150} w={330} h={44} r={8} fill="#dfe8f5" /><S x={x - 150} y={FLOOR - 190} w={120} h={46} r={8} fill="#f4f6fa" /><S x={x - 130} y={FLOOR - 106} w={14} h={110} r={3} fill="#8a8f98" /><S x={x + 150} y={FLOOR - 106} w={14} h={110} r={3} fill="#8a8f98" /><S x={x + 220} y={FLOOR - 250} w={10} h={250} r={3} fill="#c9ced6" /></g>)}<rect x={0} y={0} width={0} height={0} fill="none" /></L>
+    <L cam={cam} d={1}>{cast}</L>
+    <rect x={-400} y={-300} width={W + 800} height={H + 600} fill="#0d1226" opacity={0.18} />
+  </g>
+);
 export const AnySet: React.FC<{ spec: any; cam: Cam; t: number; cast: React.ReactNode }> = ({ spec, cam, t, cast }) => {
   const n = typeof spec === 'string' ? spec : spec.n; const o = typeof spec === 'string' ? {} : spec;
   const p = { cam, t, cast, ...o };
@@ -174,6 +182,7 @@ export const AnySet: React.FC<{ spec: any; cam: Cam; t: number; cast: React.Reac
     case 'sala': return <Sala {...p} />;
     case 'fondale': return <Fondale {...p} />;
     case 'torre': return <Torre {...p} />;
+    case 'corsia': return <Corsia {...p} />;
     case 'tromba': return <Tromba {...p} />;
     case 'cockpit': return <Cockpit {...p} />;
     default: return <Piazzale {...p} />;
