@@ -142,6 +142,13 @@ export const Fondale: React.FC<SetP> = ({ cam, t, cast }) => (
     <g>{Array.from({ length: 14 }).map((_, i) => { const k = ((t * 0.35 + i / 14) % 1); return <circle key={i} cx={(i * 197) % 1900 + Math.sin(t * 2 + i) * 14} cy={FLOOR + 100 - k * (FLOOR + 200)} r={4 + (i % 4) * 2} fill="none" stroke="#bfe6ff" strokeWidth={2.5} opacity={0.7} />; })}</g>
   </g>
 );
+export const Torre: React.FC<SetP> = ({ cam, t, cast }) => (
+  <g>
+    <L cam={cam} d={0.3}><defs><linearGradient id="tw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#4f9fe0" /><stop offset="1" stopColor="#dff0ff" /></linearGradient></defs><rect x={-400} y={-300} width={W + 800} height={FLOOR + 300} fill="url(#tw)" />{[0, 1, 2].map((i) => <ellipse key={i} cx={(i * 800 + t * 14) % 2400 - 200} cy={120 + i * 60} rx={190} ry={40} fill="#fff" opacity={0.85} />)}<Hills col="#8aaec0" y={520} /><rect x={-400} y={520} width={W + 800} height={FLOOR - 520} fill="#6a6f78" />{[0, 1, 2, 3, 4].map((i) => <rect key={i} x={i * 420 - 100} y={600} width={220} height={10} fill="#f4f1ea" />)}<g transform={`translate(${1500 - (t * 18) % 40} 560) scale(0.5)`}><Poly p={[[-190, 0], [-170, -60], [150, -60], [220, -20], [220, 20], [-190, 20]]} fill="#f4f6fa" /><Poly p={[[-190, -60], [-250, -150], [-210, -150], [-130, -60]]} fill="#2BFF88" /></g></L>
+    <L cam={cam} d={1}>{cast}</L>
+    <L cam={cam} d={1.2}><rect x={-400} y={740} width={W + 800} height={500} fill="#2a2e3a" stroke={INK} strokeWidth={4.5} /><rect x={-400} y={720} width={W + 800} height={30} fill="#171b27" />{[0, 1, 2].map((i) => <g key={i}><S x={540 + i * 300} y={770} w={250} h={150} r={8} fill="#0d1a2a" /><circle cx={665 + i * 300} cy={845} r={56} fill="none" stroke="#2BFF88" strokeWidth={3} /><circle cx={665 + i * 300} cy={845} r={28} fill="none" stroke="#2BFF88" strokeWidth={2} /><Ln p={[[665 + i * 300, 845], [665 + i * 300 + 56 * Math.cos(t * 2 + i), 845 + 56 * Math.sin(t * 2 + i)]]} sw={4} c="#2BFF88" /></g>)}<rect x={0} y={0} width={90} height={H} fill="#171b27" /><rect x={W - 90} y={0} width={90} height={H} fill="#171b27" /></L>
+  </g>
+);
 export const AnySet: React.FC<{ spec: any; cam: Cam; t: number; cast: React.ReactNode }> = ({ spec, cam, t, cast }) => {
   const n = typeof spec === 'string' ? spec : spec.n; const o = typeof spec === 'string' ? {} : spec;
   const p = { cam, t, cast, ...o };
@@ -166,6 +173,7 @@ export const AnySet: React.FC<{ spec: any; cam: Cam; t: number; cast: React.Reac
     case 'tempesta': return <Tempesta {...p} />;
     case 'sala': return <Sala {...p} />;
     case 'fondale': return <Fondale {...p} />;
+    case 'torre': return <Torre {...p} />;
     case 'tromba': return <Tromba {...p} />;
     case 'cockpit': return <Cockpit {...p} />;
     default: return <Piazzale {...p} />;
