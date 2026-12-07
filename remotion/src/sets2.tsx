@@ -168,6 +168,14 @@ export const Parco: React.FC<SetP> = ({ cam, t, cast }) => (
     <L cam={cam} d={1}>{cast}</L>
   </g>
 );
+export const Piattaforma: React.FC<SetP> = ({ cam, t, cast }) => (
+  <g>
+    <L cam={cam} d={0.3}><defs><linearGradient id="pf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#6fb4e8" /><stop offset="0.62" stopColor="#dff0ff" /><stop offset="0.62" stopColor="#2a74b8" /><stop offset="1" stopColor="#0f3c6a" /></linearGradient></defs><rect x={-400} y={-300} width={W + 800} height={H + 600} fill="url(#pf)" />{[0, 1, 2].map((i) => <ellipse key={i} cx={(i * 800 + t * 14) % 2400 - 200} cy={100 + i * 60} rx={200} ry={42} fill="#fff" opacity={0.85} />)}</L>
+    <L cam={cam} d={0.55}><g transform="translate(1180 360)"><S x={-210} y={-20} w={420} h={30} r={4} fill="#c9ced6" />{[-170, -60, 60, 170].map((x) => <S key={x} x={x - 8} y={10} w={16} h={150} r={3} fill="#8a8f98" />)}<Ln p={[[-170, 30], [-60, 150]]} sw={4} c="#8a8f98" /><Ln p={[[60, 30], [170, 150]]} sw={4} c="#8a8f98" /><Poly p={[[-30, -20], [-6, -240], [6, -240], [30, -20]]} fill="#e5392b" /><Ln p={[[-24, -80], [24, -80]]} sw={3} /><Ln p={[[-18, -140], [18, -140]]} sw={3} /><S x={-170} y={-70} w={90} h={50} r={4} fill="#aeb6c4" /></g></L>
+    <L cam={cam} d={0.8}><rect x={-400} y={FLOOR - 40} width={W + 800} height={H} fill="#1f5d94" />{[0, 1, 2, 3, 4, 5, 6, 7].map((i) => <path key={i} d={`M ${i * 260 - 100 + Math.sin(t * 1.6 + i) * 20} ${FLOOR + 20 + (i % 3) * 36} q 40 -22 80 0 t 80 0`} fill="none" stroke="#9fd0ff" strokeWidth={4} opacity={0.7} />)}<rect x={300} y={FLOOR - 20} width={1320} height={26} fill="#8a8f98" stroke={INK} strokeWidth={4} /></L>
+    <L cam={cam} d={1}>{cast}</L>
+  </g>
+);
 export const AnySet: React.FC<{ spec: any; cam: Cam; t: number; cast: React.ReactNode }> = ({ spec, cam, t, cast }) => {
   const n = typeof spec === 'string' ? spec : spec.n; const o = typeof spec === 'string' ? {} : spec;
   const p = { cam, t, cast, ...o };
@@ -195,6 +203,7 @@ export const AnySet: React.FC<{ spec: any; cam: Cam; t: number; cast: React.Reac
     case 'torre': return <Torre {...p} />;
     case 'corsia': return <Corsia {...p} />;
     case 'parco': return <Parco {...p} />;
+    case 'piattaforma': return <Piattaforma {...p} />;
     case 'tromba': return <Tromba {...p} />;
     case 'cockpit': return <Cockpit {...p} />;
     default: return <Piazzale {...p} />;
