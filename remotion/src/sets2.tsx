@@ -183,6 +183,13 @@ export const Radiologia: React.FC<SetP> = ({ cam, t, cast }) => (
     <L cam={cam} d={1}>{cast}</L>
   </g>
 );
+export const Studio: React.FC<SetP> = ({ cam, t, cast }) => (
+  <g>
+    <L cam={cam} d={0.4}><rect x={-400} y={-300} width={W + 800} height={FLOOR + 300} fill="#cdeee6" />{Array.from({ length: 10 }).map((_, i) => <rect key={i} x={-300 + i * 260} y={-300} width={3} height={FLOOR + 300} fill="#a9d9cd" />)}<S x={1280} y={150} w={320} h={250} r={10} fill="#9fd0e8" /><Ln p={[[1440, 150], [1440, 400]]} sw={4} /><Ln p={[[1280, 275], [1600, 275]]} sw={4} /><S x={160} y={190} w={200} h={140} r={6} fill="#f4f1ea" /><circle cx={260} cy={260} r={36} fill="#fff" stroke={INK} strokeWidth={4} /><path d="M 240 252 q 10 -22 20 0 q 10 -22 20 0 q 0 26 -20 40 q -20 -14 -20 -40" fill="#fff" stroke={INK} strokeWidth={3} /></L>
+    <L cam={cam} d={0.8}><rect x={-400} y={FLOOR - 20} width={W + 800} height={H} fill="#e6f2ef" /><g transform={`translate(1060 ${FLOOR - 180})`}><S x={-130} y={30} w={260} h={50} r={20} fill="#4DE8C2" /><S x={-150} y={-70} w={60} h={110} r={20} fill="#3fc7a6" /><S x={-20} y={80} w={40} h={90} r={4} fill="#8a8f98" /><S x={-90} y={166} w={180} h={14} r={6} fill="#aeb6c4" /><Ln p={[[150, 20], [200, -150], [260, -210]]} sw={9} c="#8a8f98" /><S x={230} y={-250} w={110} h={46} r={12} fill="#f4f6fa" /><circle cx={290} cy={-200} r={14} fill="#fff3c4" stroke={INK} strokeWidth={3} /></g></L>
+    <L cam={cam} d={1}>{cast}</L>
+  </g>
+);
 export const AnySet: React.FC<{ spec: any; cam: Cam; t: number; cast: React.ReactNode }> = ({ spec, cam, t, cast }) => {
   const n = typeof spec === 'string' ? spec : spec.n; const o = typeof spec === 'string' ? {} : spec;
   const p = { cam, t, cast, ...o };
@@ -212,6 +219,7 @@ export const AnySet: React.FC<{ spec: any; cam: Cam; t: number; cast: React.Reac
     case 'parco': return <Parco {...p} />;
     case 'piattaforma': return <Piattaforma {...p} />;
     case 'radiologia': return <Radiologia {...p} />;
+    case 'studio': return <Studio {...p} />;
     case 'tromba': return <Tromba {...p} />;
     case 'cockpit': return <Cockpit {...p} />;
     default: return <Piazzale {...p} />;

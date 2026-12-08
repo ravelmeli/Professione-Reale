@@ -15,6 +15,7 @@ import { SPECS_OFF } from './specs-off';
 import { SPECS_ATC2 } from './specs-atc2';
 import { SPECS_PIL2 } from './specs-pil2';
 import { SPECS_RAD } from './specs-rad';
+import { SPECS_IG } from './specs-ig';
 import { PROJECT } from './project';
 const ASC = PROJECT === 'asc';
 const ELE = PROJECT === 'ele';
@@ -30,12 +31,13 @@ const OFF = PROJECT === 'off';
 const ATC2 = PROJECT === 'atc2';
 const PIL2 = PROJECT === 'pil2';
 const RAD = PROJECT === 'rad';
-const SPECS = RAD ? SPECS_RAD : PIL2 ? SPECS_PIL2 : ATC2 ? SPECS_ATC2 : OFF ? SPECS_OFF : EOL ? SPECS_EOL : INF ? SPECS_INF : ATC ? SPECS_ATC : PVC ? SPECS_PVC : SUB ? SPECS_SUB : CHI2 ? SPECS_CHI2 : CHI ? SPECS_CHI : LIN ? SPECS_LIN : ELE ? SPECS_ELE : ASC ? SPECS_ASC : SPECS_PILS;
+const IG = PROJECT === 'ig';
+const SPECS = IG ? SPECS_IG : RAD ? SPECS_RAD : PIL2 ? SPECS_PIL2 : ATC2 ? SPECS_ATC2 : OFF ? SPECS_OFF : EOL ? SPECS_EOL : INF ? SPECS_INF : ATC ? SPECS_ATC : PVC ? SPECS_PVC : SUB ? SPECS_SUB : CHI2 ? SPECS_CHI2 : CHI ? SPECS_CHI : LIN ? SPECS_LIN : ELE ? SPECS_ELE : ASC ? SPECS_ASC : SPECS_PILS;
 import { drawSpec } from './engine';
 import { Defs, Finish, H, clamp, out3 } from './kit';
 import type { C, Out } from './beats';
 export const FPS = 30;
-export const SEND = RAD ? 63.65 : PIL2 ? 74.27 : ATC2 ? 84.92 : OFF ? 90.55 : EOL ? 82.89 : INF ? 73.45 : ATC ? 94.48 : PVC ? 83.14 : SUB ? 80.69 : CHI2 ? 107.39 : CHI ? 84.63 : LIN ? 76.39 : ELE ? 73.22 : ASC ? 77.12 : 77.77;
+export const SEND = IG ? 68.43 : RAD ? 63.65 : PIL2 ? 74.27 : ATC2 ? 84.92 : OFF ? 90.55 : EOL ? 82.89 : INF ? 73.45 : ATC ? 94.48 : PVC ? 83.14 : SUB ? 80.69 : CHI2 ? 107.39 : CHI ? 84.63 : LIN ? 76.39 : ELE ? 73.22 : ASC ? 77.12 : 77.77;
 const VW = 607.5; const VX = 960 - VW / 2;
 type Item = { s: number; id: string; draw: (c: C) => Out; whip?: boolean };
 const build = (): Item[] => {
@@ -56,7 +58,7 @@ const Beat: React.FC<{ i: number }> = ({ i }) => {
 };
 export const ShortDoc: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}>
-    <Audio src={staticFile(RAD ? 'voce-rad.wav' : PIL2 ? 'voce-pil2.wav' : ATC2 ? 'voce-atc2.wav' : OFF ? 'voce-off.wav' : EOL ? 'voce-eol.wav' : INF ? 'voce-inf.wav' : ATC ? 'voce-atc.wav' : PVC ? 'voce-pvc.wav' : SUB ? 'voce-sub.wav' : CHI2 ? 'voce-chi2.wav' : CHI ? 'voce-chi.wav' : LIN ? 'voce-lin.wav' : ELE ? 'voce-ele.wav' : ASC ? 'voce-asc.wav' : 'voce-pils.wav')} />
+    <Audio src={staticFile(IG ? 'voce-ig.wav' : RAD ? 'voce-rad.wav' : PIL2 ? 'voce-pil2.wav' : ATC2 ? 'voce-atc2.wav' : OFF ? 'voce-off.wav' : EOL ? 'voce-eol.wav' : INF ? 'voce-inf.wav' : ATC ? 'voce-atc.wav' : PVC ? 'voce-pvc.wav' : SUB ? 'voce-sub.wav' : CHI2 ? 'voce-chi2.wav' : CHI ? 'voce-chi.wav' : LIN ? 'voce-lin.wav' : ELE ? 'voce-ele.wav' : ASC ? 'voce-asc.wav' : 'voce-pils.wav')} />
     {ITEMS.map((it, i) => { const end = i + 1 < ITEMS.length ? ITEMS[i + 1].s : SEND; return <Sequence key={it.id} from={Math.round(it.s * FPS)} durationInFrames={Math.max(1, Math.round((end - it.s) * FPS))}><Beat i={i} /></Sequence>; })}
   </AbsoluteFill>
 );
