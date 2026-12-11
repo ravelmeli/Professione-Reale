@@ -7,8 +7,9 @@ import wordsFire from './words-fire.json';
 import wordsSol from './words-sol.json';
 import wordsGru from './words-gru.json';
 import wordsEoll from './words-eoll.json';
+import wordsSoll from './words-soll.json';
 import { PROJECT } from './project';
-const words: any = PROJECT === 'eolL' ? wordsEoll : PROJECT === 'gru' ? wordsGru : PROJECT === 'sol' ? wordsSol : PROJECT === 'fire' ? wordsFire : PROJECT === 'pol' ? wordsPol : wordsCam;
+const words: any = PROJECT === 'solL' ? wordsSoll : PROJECT === 'eolL' ? wordsEoll : PROJECT === 'gru' ? wordsGru : PROJECT === 'sol' ? wordsSol : PROJECT === 'fire' ? wordsFire : PROJECT === 'pol' ? wordsPol : wordsCam;
 
 export const WORDS: { w: string; s: number }[] = (words as any).words.map((x: any) => ({ w: String(x.word || x.text).toLowerCase().replace(/[^\w'àèéìòù]/g, ''), s: x.start }));
 export const wt = (q: string, after = 0): number => { const k = q.toLowerCase(); const r = WORDS.find((x) => x.s >= after - 0.05 && x.w.startsWith(k)); return r ? r.s : after; };
@@ -140,6 +141,11 @@ const KINDS: Record<string, (o: ObjSpec, t: number) => React.ReactNode> = {
   tooth: () => <g><path d="M -44 -40 Q -44 -62 -22 -62 Q 0 -52 22 -62 Q 44 -62 44 -40 Q 44 -6 30 14 Q 26 54 14 54 Q 4 54 2 18 Q 0 12 -2 18 Q -4 54 -14 54 Q -26 54 -30 14 Q -44 -6 -44 -40 Z" fill="#fff" stroke={INK} strokeWidth={6} strokeLinejoin="round" /><path d="M -22 -36 q 8 -8 16 0" fill="none" stroke="#cdeee6" strokeWidth={5} strokeLinecap="round" /></g>,
   brush: () => <g transform="rotate(-35)"><S x={-8} y={-10} w={16} h={110} r={6} fill="#4DE8C2" /><S x={-14} y={-52} w={28} h={44} r={6} fill="#f4f6fa" />{[-9, -3, 3, 9].map((x) => <Ln key={x} p={[[x, -52], [x, -72]]} sw={4} c="#4DE8C2" />)}</g>,
   dmirror: () => <g transform="rotate(-25)"><circle cy={-44} r={26} fill="#dfe8f5" stroke={INK} strokeWidth={5} /><S x={-4} y={-18} w={8} h={100} r={3} fill="#c9ced6" /></g>,
+  panel: (o, t) => <g><Poly p={[[-80, 40], [-60, -50], [80, -50], [60, 40]]} fill="#1f3b73" />{[0, 1, 2].map((i) => <Ln key={i} p={[[-72 + i * 6 + i * 0, 40 - i * 31], [58 + i * 6, 40 - i * 31]]} sw={2} c="#8fb0e8" />)}{[-30, 0, 30].map((x) => <Ln key={x} p={[[x - 6, 40], [x + 16, -50]]} sw={2} c="#8fb0e8" />)}<circle cx={Math.sin(t * 2) * 30} cy={-10} r={8} fill="#fff" opacity={0.7} /></g>,
+  sun: (o, t) => <g><circle r={44} fill="#ffe28a" stroke={INK} strokeWidth={5} />{Array.from({ length: 10 }).map((_, i) => <Ln key={i} p={[[Math.cos(i * 0.628) * 58, Math.sin(i * 0.628) * 58], [Math.cos(i * 0.628) * (80 + 8 * Math.sin(t * 3 + i)), Math.sin(i * 0.628) * (80 + 8 * Math.sin(t * 3 + i))]]} sw={5} c="#ffd23f" />)}</g>,
+  inverter: () => <g><S x={-50} y={-64} w={100} h={128} r={10} fill="#e8eef0" /><S x={-34} y={-46} w={68} h={34} r={4} fill="#0d1a2a" /><Ln p={[[-24, -30], [-8, -36], [8, -24], [24, -34]]} sw={3} c="#3ddc84" />{[-20, 0, 20].map((x) => <circle key={x} cx={x} cy={22} r={6} fill="#c9ced6" stroke={INK} strokeWidth={3} />)}</g>,
+  battery: () => <g><S x={-50} y={-60} w={100} h={120} r={10} fill="#3a3f4d" /><S x={-30} y={-76} w={60} h={18} r={4} fill="#c9ced6" /><Poly p={[[8, -30], [-18, 10], [0, 10], [-8, 44], [20, 0], [2, 0]]} fill="#3ddc84" sw={3} /></g>,
+  evcar: () => <g><S x={-90} y={-10} w={180} h={40} r={14} fill="#f4f6fa" /><S x={-50} y={-44} w={100} h={38} r={10} fill="#dfe8f5" /><circle cx={-50} cy={34} r={18} fill="#1d1f27" stroke={INK} strokeWidth={5} /><circle cx={50} cy={34} r={18} fill="#1d1f27" stroke={INK} strokeWidth={5} /><Ln p={[[90, 10], [130, -20], [130, -60]]} sw={5} /><Poly p={[[124, -48], [138, -48], [131, -76]]} fill="#3ddc84" sw={2} /></g>,
   ladder: () => <g transform="rotate(-18)"><Ln p={[[-14, -80], [-14, 80]]} sw={8} /><Ln p={[[14, -80], [14, 80]]} sw={8} />{[-60, -30, 0, 30, 60].map((y) => <Ln key={y} p={[[-14, y], [14, y]]} sw={6} />)}</g>,
   water: (o, t) => <g>{Array.from({ length: 5 }).map((_, i) => <circle key={i} cx={-60 + i * 30} cy={20 + Math.sin(t * 6 + i) * 6} r={14} fill="#6cc4ff" stroke={INK} strokeWidth={3} />)}<path d="M -80 30 Q 0 -10 80 30" fill="none" stroke="#6cc4ff" strokeWidth={10} /></g>,
   paw: () => <g><ellipse cy={14} rx={26} ry={22} fill="#8a5a2b" stroke={INK} strokeWidth={5} />{[-30, -10, 10, 30].map((x, i) => <ellipse key={i} cx={x} cy={-18 - (i % 3 === 0 ? 0 : 8)} rx={9} ry={12} fill="#8a5a2b" stroke={INK} strokeWidth={4} />)}</g>,

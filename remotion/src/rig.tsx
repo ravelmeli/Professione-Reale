@@ -1,7 +1,7 @@
 import React from 'react';
 export const INK = '#111111';
 import { PROJECT } from './project';
-export const ACCENT = PROJECT === 'pol' ? '#3FA9F5' : PROJECT === 'fire' ? '#FF5A36' : PROJECT === 'sol' ? '#C9B458' : PROJECT === 'gru' ? '#FF8A1F' : (PROJECT === 'pils' || PROJECT === 'pil2') ? '#2CC4E8' : PROJECT === 'rad' ? '#B0BEC5' : PROJECT === 'ig' ? '#4DE8C2' : PROJECT === 'asc' ? '#9B6BFF' : PROJECT === 'ele' ? '#FFD400' : PROJECT === 'lin' ? '#FF4FA3' : (PROJECT === 'chi' || PROJECT === 'chi2') ? '#17C3B2' : PROJECT === 'sub' ? '#3D5AFE' : PROJECT === 'pvc' ? '#E0B84A' : (PROJECT === 'atc' || PROJECT === 'atc2') ? '#2BFF88' : PROJECT === 'inf' ? '#B39DDB' : (PROJECT === 'eol' || PROJECT === 'eolL') ? '#4DD0E1' : PROJECT === 'off' ? '#AEEA00' : '#8FD23F';
+export const ACCENT = PROJECT === 'pol' ? '#3FA9F5' : PROJECT === 'fire' ? '#FF5A36' : PROJECT === 'sol' ? '#C9B458' : PROJECT === 'gru' ? '#FF8A1F' : (PROJECT === 'pils' || PROJECT === 'pil2') ? '#2CC4E8' : PROJECT === 'solL' ? '#FFC83D' : PROJECT === 'rad' ? '#B0BEC5' : PROJECT === 'ig' ? '#4DE8C2' : PROJECT === 'asc' ? '#9B6BFF' : PROJECT === 'ele' ? '#FFD400' : PROJECT === 'lin' ? '#FF4FA3' : (PROJECT === 'chi' || PROJECT === 'chi2') ? '#17C3B2' : PROJECT === 'sub' ? '#3D5AFE' : PROJECT === 'pvc' ? '#E0B84A' : (PROJECT === 'atc' || PROJECT === 'atc2') ? '#2BFF88' : PROJECT === 'inf' ? '#B39DDB' : (PROJECT === 'eol' || PROJECT === 'eolL') ? '#4DD0E1' : PROJECT === 'off' ? '#AEEA00' : '#8FD23F';
 const SK = ['#f0c9a4', '#e0a982', '#c98c63', '#8d5a3b'];
 export type View = 'front' | 'three' | 'side' | 'back';
 export type Expr = 'smile' | 'happy' | 'surprised' | 'concerned' | 'angry' | 'sad' | 'deadpan' | 'panic';
@@ -119,6 +119,12 @@ export const igAt = (age: number): Outfit => {
   if (age <= 34) return { ...base, torso: '#6fd3b8', trim: '#f4f6fa', pants: '#6fd3b8', kind: 'jacket' };
   return { ...base, hair: '#b8bcc6', torso: '#6fd3b8', trim: '#f4f6fa', pants: '#6fd3b8', kind: 'jacket', glasses: true, temples: true };
 };
+export const instAt = (age: number): Outfit => {
+  const base = { skin: SK[1], hair: '#2a1c14', hairStyle: 'short' as const, shoes: '#3a2f22' };
+  if (age <= 30) return { ...base, torso: '#f2c230', trim: '#e8e2d0', pants: '#2a3550', kind: 'hivis', hat: '#f4f6fa' };
+  if (age <= 44) return { ...base, torso: '#f2c230', trim: '#e8e2d0', pants: '#2a3550', kind: 'hivis', hat: '#f4f6fa', stubble: true };
+  return { ...base, hair: '#b8bcc6', torso: '#f2c230', trim: '#e8e2d0', pants: '#2a3550', kind: 'vest', hat: '#f4f6fa', stubble: true, glasses: true, temples: true };
+};
 export const CAST: Record<string, (a?: number) => Outfit> = {
   pol: (a = 30) => polAt(a),
   fire: (a = 30) => fireAt(a),
@@ -130,6 +136,7 @@ export const CAST: Record<string, (a?: number) => Outfit> = {
   eol: (a = 30) => eolAt(a),
   off: (a = 30) => offAt(a),
   rad: (a = 30) => radAt(a),
+  inst: (a = 30) => instAt(a),
   ig: (a = 30) => igAt(a),
   asc: (a = 30) => ascAt(a),
   ele: (a = 30) => eleAt(a),

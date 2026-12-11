@@ -190,6 +190,14 @@ export const Studio: React.FC<SetP> = ({ cam, t, cast }) => (
     <L cam={cam} d={1}>{cast}</L>
   </g>
 );
+export const Tetto: React.FC<SetP> = ({ cam, t, cast }) => (
+  <g>
+    <L cam={cam} d={0.3}><defs><linearGradient id="tt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#4f9fe0" /><stop offset="1" stopColor="#dff0ff" /></linearGradient></defs><rect x={-400} y={-300} width={W + 800} height={FLOOR + 300} fill="url(#tt)" /><circle cx={1580} cy={150} r={70} fill="#ffe28a" stroke={INK} strokeWidth={4} />{Array.from({ length: 12 }).map((_, i) => <Ln key={i} p={[[1580 + Math.cos(i * 0.52) * 90, 150 + Math.sin(i * 0.52) * 90], [1580 + Math.cos(i * 0.52) * (120 + 12 * Math.sin(t * 3 + i)), 150 + Math.sin(i * 0.52) * (120 + 12 * Math.sin(t * 3 + i))]]} sw={3} c="#ffd23f" />)}{[0, 1, 2].map((i) => <ellipse key={i} cx={(i * 800 + t * 14) % 2400 - 200} cy={110 + i * 60} rx={190} ry={40} fill="#fff" opacity={0.85} />)}</L>
+    <L cam={cam} d={0.55}><Hills col="#8aaec0" y={540} />{[[300, 470], [620, 490]].map(([x, y], i) => <g key={i}><Poly p={[[x - 110, y + 90], [x, y], [x + 110, y + 90]]} fill="#c9a68a" /><S x={x - 90} y={y + 90} w={180} h={100} r={3} fill="#e8dcc8" /></g>)}</L>
+    <L cam={cam} d={0.8}><rect x={-400} y={FLOOR - 40} width={W + 800} height={H} fill="#6fa86b" /><g transform="translate(1180 330)"><Poly p={[[-340, 240], [0, -40], [340, 240]]} fill="#b8643e" />{[0, 1, 2].map((r) => [0, 1, 2, 3].map((c) => <Poly key={`${r}${c}`} p={[[-170 + c * 84 + r * 18, 130 - r * 46], [-100 + c * 84 + r * 18, 130 - r * 46], [-92 + c * 84 + r * 18, 160 - r * 46 + 20], [-176 + c * 84 + r * 18, 160 - r * 46 + 20]]} fill="#1f3b73" sw={3} />))}<S x={-300} y={240} w={600} h={150} r={4} fill="#e8dcc8" /><S x={-60} y={290} w={120} h={100} r={4} fill="#8a5a2b" /></g></L>
+    <L cam={cam} d={1}>{cast}</L>
+  </g>
+);
 export const AnySet: React.FC<{ spec: any; cam: Cam; t: number; cast: React.ReactNode }> = ({ spec, cam, t, cast }) => {
   const n = typeof spec === 'string' ? spec : spec.n; const o = typeof spec === 'string' ? {} : spec;
   const p = { cam, t, cast, ...o };
@@ -220,6 +228,7 @@ export const AnySet: React.FC<{ spec: any; cam: Cam; t: number; cast: React.Reac
     case 'piattaforma': return <Piattaforma {...p} />;
     case 'radiologia': return <Radiologia {...p} />;
     case 'studio': return <Studio {...p} />;
+    case 'tetto': return <Tetto {...p} />;
     case 'tromba': return <Tromba {...p} />;
     case 'cockpit': return <Cockpit {...p} />;
     default: return <Piazzale {...p} />;

@@ -1,0 +1,902 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 11.76,
+  "text": "Hai 22 anni e sono le 7 del mattino, davanti a te un tetto inclinato, è un sole che già scalda le tegole, sotto un camioncino pieno di pannelli, strutture e cavi."
+ },
+ {
+  "i": 1,
+  "start": 12.46,
+  "end": 15.66,
+  "text": "Tu devi salire e portarli lassù uno alla volta."
+ },
+ {
+  "i": 2,
+  "start": 16.44,
+  "end": 19.64,
+  "text": "Nessuno ti ha detto quanto pesa un pannello quando c 'è vento."
+ },
+ {
+  "i": 3,
+  "start": 20.32,
+  "end": 23.5,
+  "text": "Sotto di te c 'è il vuoto, è una scala appoggiata al muro."
+ },
+ {
+  "i": 4,
+  "start": 24.16,
+  "end": 27.66,
+  "text": "Un errore in quota, non si ripara con un secondo tentativo."
+ },
+ {
+  "i": 5,
+  "start": 27.66,
+  "end": 35.3,
+  "text": "Tra vent 'anni potresti guidare un 'intera azienda di impianti, oppure potresti ancora salire sullo stesso tetto."
+ },
+ {
+  "i": 6,
+  "start": 36.04,
+  "end": 40.26,
+  "text": "Questa è la vita di un installatore di pannelli solari, a ogni livello."
+ },
+ {
+  "i": 7,
+  "start": 40.98,
+  "end": 44.14,
+  "text": "Iscriviti se vuoi sapere cosa c 'è davvero dietro al tetto."
+ },
+ {
+  "i": 8,
+  "start": 44.9,
+  "end": 45.74,
+  "text": "Livello 1."
+ },
+ {
+  "i": 9,
+  "start": 46.1,
+  "end": 47.42,
+  "text": "Aiutante installatore."
+ },
+ {
+  "i": 10,
+  "start": 48.14,
+  "end": 50.34,
+  "text": "Prima del tetto c 'è la sicurezza."
+ },
+ {
+  "i": 11,
+  "start": 50.82,
+  "end": 54.58,
+  "text": "Non servono l 'aurea, negli Stati Uniti il titolo tipico è il diploma."
+ },
+ {
+  "i": 12,
+  "start": 55.26,
+  "end": 58.96,
+  "text": "Il resto si impara sul lavoro e può volerci da un mese a un anno."
+ },
+ {
+  "i": 13,
+  "start": 59.64,
+  "end": 67.38,
+  "text": "Alcuni fanno prima un corso tecnico o frequentano un istituto, ma la parte che non si può saltare è la formazione sulla sicurezza."
+ },
+ {
+  "i": 14,
+  "start": 68.08,
+  "end": 71.24,
+  "text": "Si lavora in quota e il rischio più grande è la caduta."
+ },
+ {
+  "i": 15,
+  "start": 71.96,
+  "end": 75.38,
+  "text": "Per questo si indossa l 'imbracatura e la si controlla due volte."
+ },
+ {
+  "i": 16,
+  "start": 76.18,
+  "end": 80.18,
+  "text": "Poi ci sono i rischi dell 'elettricità, perché i pannelli producono corrente."
+ },
+ {
+  "i": 17,
+  "start": 80.54,
+  "end": 84.04,
+  "text": "E ci sono le ustioni, perché al sole il tetto scotta."
+ },
+ {
+  "i": 18,
+  "start": 84.86,
+  "end": 88.54,
+  "text": "Impari a portare i pannelli sul tetto, senza farti portare via dal vento."
+ },
+ {
+  "i": 19,
+  "start": 88.94,
+  "end": 91.56,
+  "text": "Impari a camminare sulle tegole, senza romperle."
+ },
+ {
+  "i": 20,
+  "start": 92.16,
+  "end": 97.26,
+  "text": "Impari che ogni foro nel tetto va chiuso bene, perché l 'acqua trova sempre una strada."
+ },
+ {
+  "i": 21,
+  "start": 97.92,
+  "end": 101.28,
+  "text": "Impari a leggere un progetto e a capire dove va ogni pezzo."
+ },
+ {
+  "i": 22,
+  "start": 102.12,
+  "end": 103.26,
+  "text": "Il lavoro è faticoso."
+ },
+ {
+  "i": 23,
+  "start": 103.7,
+  "end": 105.98,
+  "text": "Scale, carichi, sole, polvere."
+ },
+ {
+  "i": 24,
+  "start": 106.62,
+  "end": 108.64,
+  "text": "D 'estata il tetto è una piastra calda."
+ },
+ {
+  "i": 25,
+  "start": 108.64,
+  "end": 110.82,
+  "text": "D 'inverno è freddo e scivoloso."
+ },
+ {
+  "i": 26,
+  "start": 111.6,
+  "end": 113.96,
+  "text": "Alcuni scoprono di avere paura dell 'altezza."
+ },
+ {
+  "i": 27,
+  "start": 114.34,
+  "end": 117.5,
+  "text": "Altri scoprono che la paura serve, se la sai ascoltare."
+ },
+ {
+  "i": 28,
+  "start": 118.34,
+  "end": 121.5,
+  "text": "Alcuni immollano nei primi mesi e nessuno li giudica."
+ },
+ {
+  "i": 29,
+  "start": 122.24,
+  "end": 123.7,
+  "text": "Il primo mese si sente tutto."
+ },
+ {
+  "i": 30,
+  "start": 124.24,
+  "end": 126.42,
+  "text": "I muscoli, il sole, la paura."
+ },
+ {
+  "i": 31,
+  "start": 127.14,
+  "end": 128.88,
+  "text": "Perché questo lavoro non è per tutti."
+ },
+ {
+  "i": 32,
+  "start": 129.22,
+  "end": 129.9,
+  "text": "E va bene così."
+ },
+ {
+  "i": 33,
+  "start": 130.6,
+  "end": 132.88,
+  "text": "Quando finisce specia la sciena."
+ },
+ {
+  "i": 34,
+  "start": 132.94,
+  "end": 137.26,
+  "text": "Ma guardi il tetto e vedi una cosa che prima non c 'era."
+ },
+ {
+  "i": 35,
+  "start": 137.84,
+  "end": 141.62,
+  "text": "Lo stipendio dipende dal contratto, dall 'azienda e dal paese."
+ },
+ {
+  "i": 36,
+  "start": 142.06,
+  "end": 146.22,
+  "text": "Una cifra precisa, non te la diamo, cambia molto, ma una cosa è certa."
+ },
+ {
+  "i": 37,
+  "start": 146.84,
+  "end": 151.18,
+  "text": "Non entri per diventare ricco, entri perché vuoi un lavoro che serva qualcosa."
+ },
+ {
+  "i": 38,
+  "start": 152.32,
+  "end": 155.26,
+  "text": "E poi arriva il giorno in cui ti lasciano montare da suolo."
+ },
+ {
+  "i": 39,
+  "start": 155.96,
+  "end": 157.64,
+  "text": "Livello 2, installatore."
+ },
+ {
+  "i": 40,
+  "start": 158.38,
+  "end": 160.96,
+  "text": "Ora ti fidi di te e gli altri si fidano di te."
+ },
+ {
+  "i": 41,
+  "start": 161.62,
+  "end": 163.58,
+  "text": "La giornata comince con il sopral luogo."
+ },
+ {
+  "i": 42,
+  "start": 163.58,
+  "end": 171.12,
+  "text": "Si guarda il tetto, l 'orientamento, le ombre, lo stato delle tegole, un albero, un camino, un abbaino, un albero, tutto cambia il progetto."
+ },
+ {
+  "i": 43,
+  "start": 171.88,
+  "end": 178.86,
+  "text": "Poi si monta la struttura, il telaio che raggei i pannelli, ogni staffa va fissata bene perché deve raggere vento e neve."
+ },
+ {
+  "i": 44,
+  "start": 179.58,
+  "end": 190.44,
+  "text": "Si posano i pannelli, uno dopo l 'altro, in fila, si fanno i collegamenti tra i pannelli con connettori e cavi, si porta il cavo dal tetto fino al quadro, passando dove si può."
+ },
+ {
+  "i": 45,
+  "start": 190.98,
+  "end": 196.16,
+  "text": "Un cavo malposato oggi è un problema tra dieci anni, per questo si ordina, si fissa, si etichetta."
+ },
+ {
+  "i": 46,
+  "start": 197.14,
+  "end": 200.58,
+  "text": "E poi c 'è l 'inverter, il dispositivo che trasforma la corrente."
+ },
+ {
+  "i": 47,
+  "start": 201.26,
+  "end": 204.4,
+  "text": "Qui si entra nella parte elettrica e le regole diventano più severe."
+ },
+ {
+  "i": 48,
+  "start": 204.94,
+  "end": 210.0,
+  "text": "Non tutti possono collegare un impianto alla rete, serve una qualifica e serve il rispetto delle norme."
+ },
+ {
+  "i": 49,
+  "start": 210.78,
+  "end": 212.86,
+  "text": "Intanto impari a lavorare con la squadra."
+ },
+ {
+  "i": 50,
+  "start": 213.44,
+  "end": 220.2,
+  "text": "Uno passa i pannelli, uno li posa, uno controlla, chi sta a terra guarda chi sta sul tetto e lo avvisa se qualcosa non va."
+ },
+ {
+  "i": 51,
+  "start": 220.9,
+  "end": 226.08,
+  "text": "La fiducia qui non è una parola, è una corda, un moschettone, una voce che dice attento."
+ },
+ {
+  "i": 52,
+  "start": 226.9,
+  "end": 230.68,
+  "text": "Alcune giornate sono perfette, sole, niente vento, tutto che torna."
+ },
+ {
+  "i": 53,
+  "start": 231.26,
+  "end": 234.64,
+  "text": "Altre giornate no, pioggia, ritardi, un pezzo che manca."
+ },
+ {
+  "i": 54,
+  "start": 235.24,
+  "end": 237.12,
+  "text": "Il meteo decide i tu aspetti."
+ },
+ {
+  "i": 55,
+  "start": 237.74,
+  "end": 239.66,
+  "text": "Aspettare è una parte enorme del mestiere."
+ },
+ {
+  "i": 56,
+  "start": 240.34,
+  "end": 243.22,
+  "text": "Si perde in mezza giornata e poi si recupera tutto in una volta."
+ },
+ {
+  "i": 57,
+  "start": 244.08,
+  "end": 246.88,
+  "text": "Il corpo si sente, dopo anni di tetti e di scale."
+ },
+ {
+  "i": 58,
+  "start": 247.62,
+  "end": 249.44,
+  "text": "La schiena, le ginocchia, le spalle."
+ },
+ {
+  "i": 59,
+  "start": 250.0,
+  "end": 252.14,
+  "text": "Le mani si segnano, la pelle si scurisce reverse."
+ },
+ {
+  "i": 60,
+  "start": 252.88,
+  "end": 255.26,
+  "text": "Gli amici ti invitano e tu spesso devi dire di no."
+ },
+ {
+  "i": 61,
+  "start": 255.84,
+  "end": 258.38,
+  "text": "Il sabato, a volte, c 'è un cantiere da chiudere."
+ },
+ {
+  "i": 62,
+  "start": 258.9,
+  "end": 260.74,
+  "text": "Ma c 'è anche l 'altra faccia."
+ },
+ {
+  "i": 63,
+  "start": 261.12,
+  "end": 262.16,
+  "text": "Quella che ripaga di tutto."
+ },
+ {
+  "i": 64,
+  "start": 262.82,
+  "end": 264.92,
+  "text": "Il momento in cui il impianto si accende."
+ },
+ {
+  "i": 65,
+  "start": 265.42,
+  "end": 268.5,
+  "text": "Il display mostra i numeri e la casa produce la sua corrente."
+ },
+ {
+  "i": 66,
+  "start": 269.12,
+  "end": 271.86,
+  "text": "Il cliente guarda e sorrida come se fosse magia."
+ },
+ {
+  "i": 67,
+  "start": 272.52,
+  "end": 279.32,
+  "text": "Qualcuno ti offre un caffè, qualcuno ti ringrazia due volte e tu sai che sotto quei pannelli ci sono ore di lavoro."
+ },
+ {
+  "i": 68,
+  "start": 280.22,
+  "end": 282.8,
+  "text": "Livello 3, installatore qualificato."
+ },
+ {
+  "i": 69,
+  "start": 283.46,
+  "end": 285.7,
+  "text": "Dopo qualche anno non basta più saper montare."
+ },
+ {
+  "i": 70,
+  "start": 286.3,
+  "end": 289.72,
+  "text": "Serve la qualifica per fare l 'impianto elettrico e per firmare le cose."
+ },
+ {
+  "i": 71,
+  "start": 290.58,
+  "end": 294.38,
+  "text": "In Italia chi installa impianti da fonti rinnovabili ha una formazione obbligatoria."
+ },
+ {
+  "i": 72,
+  "start": 294.9,
+  "end": 297.94,
+  "text": "Un corso con teoria, con pratica e con un esame finale."
+ },
+ {
+  "i": 73,
+  "start": 298.7,
+  "end": 300.88,
+  "text": "Poi c 'è l 'aggiornamento, perché le regole cambiano."
+ },
+ {
+  "i": 74,
+  "start": 301.62,
+  "end": 305.9,
+  "text": "Chi ha certi requisiti tecnici dalla legge sugli impianti ha un percorso diverso."
+ },
+ {
+  "i": 75,
+  "start": 305.9,
+  "end": 309.2,
+  "text": "I dettagli cambiano da regione a regione, conviene controllare."
+ },
+ {
+  "i": 76,
+  "start": 310.06,
+  "end": 313.24,
+  "text": "Per firmare un impianto serve un requisito tecnico professionale."
+ },
+ {
+  "i": 77,
+  "start": 313.74,
+  "end": 315.76,
+  "text": "Lo prevede il Decreto 37 del 2008."
+ },
+ {
+  "i": 78,
+  "start": 316.68,
+  "end": 319.24,
+  "text": "Ogni impianto chiuso ha una dichiarazione di conformità."
+ },
+ {
+  "i": 79,
+  "start": 319.68,
+  "end": 322.96,
+  "text": "È un foglio che dice «L 'ho fatto a regola d 'arte», e ne rispondo io."
+ },
+ {
+  "i": 80,
+  "start": 323.7,
+  "end": 326.46,
+  "text": "Imparare a dimensionare un impianto è un altro livello."
+ },
+ {
+  "i": 81,
+  "start": 326.96,
+  "end": 330.94,
+  "text": "Quanti pannelli servono, quanta corrente consuma la casa, che inverter scegliere."
+ },
+ {
+  "i": 82,
+  "start": 331.52,
+  "end": 335.12,
+  "text": "Ci sono anche gli accumuli, le batterie, le colonnine per le auto."
+ },
+ {
+  "i": 83,
+  "start": 335.61,
+  "end": 338.1,
+  "text": "E gli impianti più grandi, per capannoni e aziende."
+ },
+ {
+  "i": 84,
+  "start": 338.86,
+  "end": 341.78,
+  "text": "Qui si lavora sul tetto, ma anche in ufficio, con il progetto."
+ },
+ {
+  "i": 85,
+  "start": 342.38,
+  "end": 345.12,
+  "text": "Si disegna, si calcola, si verifica la sicurezza."
+ },
+ {
+  "i": 86,
+  "start": 345.74,
+  "end": 349.04,
+  "text": "Ogni impianto ha il suo problema, e ogni problema ha la sua soluzione."
+ },
+ {
+  "i": 87,
+  "start": 349.76,
+  "end": 353.56,
+  "text": "Un tetto inclinato, un cavo troppo lungo, un 'ombra che nessuno aveva visto."
+ },
+ {
+  "i": 88,
+  "start": 354.26,
+  "end": 355.26,
+  "text": "Non basta il coraggio."
+ },
+ {
+  "i": 89,
+  "start": 355.58,
+  "end": 358.44,
+  "text": "Servono preparazione, pazienza, precisione."
+ },
+ {
+  "i": 90,
+  "start": 359.16,
+  "end": 361.72,
+  "text": "Molte competenze richiedono anni, e non tutti ce la fanno."
+ },
+ {
+  "i": 91,
+  "start": 362.42,
+  "end": 365.6,
+  "text": "Chi ci riesce, però, diventa quello che chiamano quando c 'è un guasto."
+ },
+ {
+  "i": 92,
+  "start": 366.2,
+  "end": 370.52,
+  "text": "Un impianto che non produce, una protezione che scatta, un inverter che si blocca."
+ },
+ {
+  "i": 93,
+  "start": 371.18,
+  "end": 374.32,
+  "text": "Si cerca il problema, si legge il quadro, si segue il filo."
+ },
+ {
+  "i": 94,
+  "start": 374.62,
+  "end": 378.38,
+  "text": "E si torna a casa con storie che non puoi raccontare a cena."
+ },
+ {
+  "i": 95,
+  "start": 379.06,
+  "end": 382.16,
+  "text": "Per questo la qualifica non è un premio, è una responsabilità."
+ },
+ {
+  "i": 96,
+  "start": 382.7,
+  "end": 384.98,
+  "text": "Perché un errore elettrico non sempre si vede subito."
+ },
+ {
+  "i": 97,
+  "start": 385.42,
+  "end": 387.82,
+  "text": "A volte restano ascosto per anni, dietro un pannello."
+ },
+ {
+  "i": 98,
+  "start": 388.74,
+  "end": 391.4,
+  "text": "Iscriviti al canale, ogni video racconta un lavoro."
+ },
+ {
+  "i": 99,
+  "start": 391.72,
+  "end": 392.5,
+  "text": "Un livello alla volta."
+ },
+ {
+  "i": 100,
+  "start": 393.4,
+  "end": 396.74,
+  "text": "Livello quattro, capo squadra e responsabile tecnico."
+ },
+ {
+  "i": 101,
+  "start": 397.44,
+  "end": 399.9,
+  "text": "Con gli anni la responsabilità cambia peso."
+ },
+ {
+  "i": 102,
+  "start": 400.46,
+  "end": 403.06,
+  "text": "Non sei più solo uno che i segue, sei uno che guida."
+ },
+ {
+  "i": 103,
+  "start": 403.7,
+  "end": 406.22,
+  "text": "Il capo squadra decide chi sale e in che ordine."
+ },
+ {
+  "i": 104,
+  "start": 406.62,
+  "end": 412.54,
+  "text": "Controlla il meteo, il piano di lavoro, la sicurezza, spiega a tutti cosa si fa e cosa non si fa."
+ },
+ {
+  "i": 105,
+  "start": 413.22,
+  "end": 415.86,
+  "text": "Una scelta sbagliata qui, la pagano gli altri."
+ },
+ {
+  "i": 106,
+  "start": 416.56,
+  "end": 420.56,
+  "text": "Una scelta giusta a volte non la noterà nessuno, ma tu lo sai, e tanto basta."
+ },
+ {
+  "i": 107,
+  "start": 421.4,
+  "end": 430.92,
+  "text": "Devi mantenere la calma, anche quando dentro non ce l 'hai, devi dare ordini chiari, senza alzare la voce, e devi ascoltare chi è esperienza, anche se sei tu il capo squadra."
+ },
+ {
+  "i": 108,
+  "start": 431.82,
+  "end": 434.98,
+  "text": "Il responsabile tecnico firma e risponde dell 'impianto."
+ },
+ {
+  "i": 109,
+  "start": 435.42,
+  "end": 440.7,
+  "text": "Parla con il cliente e gli dice la verità, anche quando costa un lavoro, perché la fiducia vale di più."
+ },
+ {
+  "i": 110,
+  "start": 441.46,
+  "end": 444.32,
+  "text": "Anche quando la verità è, il tuo tetto non è adatto."
+ },
+ {
+  "i": 111,
+  "start": 445.16,
+  "end": 448.16,
+  "text": "Poi ti tocca la parte che nessuno racconta, le carte."
+ },
+ {
+  "i": 112,
+  "start": 449.08,
+  "end": 456.14,
+  "text": "Preventivi, pratiche, dichiarazioni, collaudi, documenti per la rete, ogni impianto alla sua storia e ogni storia alle sue firme."
+ },
+ {
+  "i": 113,
+  "start": 456.86,
+  "end": 460.08,
+  "text": "Non sempre sali, a volte co -ordini in da terra o dall 'ufficio."
+ },
+ {
+  "i": 114,
+  "start": 460.72,
+  "end": 463.2,
+  "text": "Ti manca il tetto, ma ti manca soprattutto il sole."
+ },
+ {
+  "i": 115,
+  "start": 463.86,
+  "end": 466.38,
+  "text": "E quando qualcosa va storto, la domanda arriva a te?"
+ },
+ {
+  "i": 116,
+  "start": 467.18,
+  "end": 469.92,
+  "text": "Il passaggio di livello arriva con esperienza e formazione."
+ },
+ {
+  "i": 117,
+  "start": 470.6,
+  "end": 472.72,
+  "text": "Chi vuole salire deve continuare a studiare."
+ },
+ {
+  "i": 118,
+  "start": 473.32,
+  "end": 476.28,
+  "text": "Studiare di sera, dopo il lavoro, non è facile per nessuno."
+ },
+ {
+  "i": 119,
+  "start": 476.28,
+  "end": 480.26,
+  "text": "Ma il modo per non restare sempre uguale, e per scegliere dove andare."
+ },
+ {
+  "i": 120,
+  "start": 481.0,
+  "end": 483.52,
+  "text": "Non tutti vogliono guidare, e anche questo va rispettato."
+ },
+ {
+  "i": 121,
+  "start": 484.18,
+  "end": 487.8,
+  "text": "Ci sono capi che ripretano sempre la stessa frase, prima si scende tutti."
+ },
+ {
+  "i": 122,
+  "start": 488.72,
+  "end": 491.4,
+  "text": "Non è uno slogan, è la regola che pesa più di tutte."
+ },
+ {
+  "i": 123,
+  "start": 492.58,
+  "end": 495.08,
+  "text": "Livello 5, titolare o impresa tua."
+ },
+ {
+  "i": 124,
+  "start": 495.86,
+  "end": 497.36,
+  "text": "Qui non c 'è più uno stipendio fisso."
+ },
+ {
+  "i": 125,
+  "start": 498.18,
+  "end": 499.64,
+  "text": "Questo passaggio non è per tutti."
+ },
+ {
+  "i": 126,
+  "start": 500.36,
+  "end": 503.8,
+  "text": "Il guadagno dipende dai clienti, dai prezzi e dai costi."
+ },
+ {
+  "i": 127,
+  "start": 503.8,
+  "end": 508.16,
+  "text": "Furgone, attrezzi, assicurazione, contributi, collaboratori."
+ },
+ {
+  "i": 128,
+  "start": 508.72,
+  "end": 511.9,
+  "text": "Materiali che arrivano in ritardo e pannelli che cambiano prezzo."
+ },
+ {
+  "i": 129,
+  "start": 512.4,
+  "end": 514.76,
+  "text": "I clienti pagano arrate o a lavori finiti."
+ },
+ {
+  "i": 130,
+  "start": 515.24,
+  "end": 517.78,
+  "text": "E tu intanto paghi i materiali e le persone."
+ },
+ {
+  "i": 131,
+  "start": 518.5,
+  "end": 521.5,
+  "text": "Un cantiere che si ferma può metterti in difficoltà per mesi."
+ },
+ {
+  "i": 132,
+  "start": 522.06,
+  "end": 525.66,
+  "text": "Se lavori nei cantieri devi seguire anche le regole sulla sicurezza."
+ },
+ {
+  "i": 133,
+  "start": 526.32,
+  "end": 529.28,
+  "text": "Il telefono suona anche di sera, per un impianto che non parte."
+ },
+ {
+  "i": 134,
+  "start": 529.92,
+  "end": 533.48,
+  "text": "Eppure molti dicono di non aver cambiato mestiere nemmeno una volta."
+ },
+ {
+  "i": 135,
+  "start": 534.02,
+  "end": 538.7,
+  "text": "Perché sanno che da qualche parte una casa produce la sua luce grazie a loro."
+ },
+ {
+  "i": 136,
+  "start": 539.32,
+  "end": 542.78,
+  "text": "Sanno che un pannello su un tetto è una promessa fatta a chi ci abita."
+ },
+ {
+  "i": 137,
+  "start": 543.38,
+  "end": 545.2,
+  "text": "Sanno che il rispetto non si pretende."
+ },
+ {
+  "i": 138,
+  "start": 545.5,
+  "end": 547.66,
+  "text": "Si guadagna, tetto dopo tetto."
+ },
+ {
+  "i": 139,
+  "start": 548.36,
+  "end": 551.18,
+  "text": "Il peso di tutto questo si sente nelle ore più normali."
+ },
+ {
+  "i": 140,
+  "start": 551.54,
+  "end": 554.06,
+  "text": "Per esempio quando il telefono squilla alle 7 del mattino."
+ },
+ {
+  "i": 141,
+  "start": 554.66,
+  "end": 558.4,
+  "text": "In cima il lavoro cambia, ma la responsabilità non si lascia a terra."
+ },
+ {
+  "i": 142,
+  "start": 559.08,
+  "end": 562.34,
+  "text": "Molti ricordano ancora il primo tetto anche dopo 30 anni."
+ },
+ {
+  "i": 143,
+  "start": 562.8,
+  "end": 566.04,
+  "text": "Alcuni lo raccontano come una paura, altri come una scoverta."
+ },
+ {
+  "i": 144,
+  "start": 566.66,
+  "end": 569.12,
+  "text": "Ma quasi nessuno rinuncierebbe a quello che hai imparato."
+ },
+ {
+  "i": 145,
+  "start": 569.86,
+  "end": 573.4,
+  "text": "Questa è la vita di un installatore di pannelli solari, a ogni livello."
+ },
+ {
+  "i": 146,
+  "start": 573.9,
+  "end": 576.7,
+  "text": "Non è un film, non è una serie, non è solo coraggio."
+ },
+ {
+  "i": 147,
+  "start": 577.42,
+  "end": 582.1,
+  "text": "È svegli all 'alba, scale, tetti, attese e poche parole di gratitudine."
+ },
+ {
+  "i": 148,
+  "start": 582.58,
+  "end": 585.44,
+  "text": "Ma per qualcuno è il lavoro che dà un senso a tutto il resto."
+ },
+ {
+  "i": 149,
+  "start": 585.9,
+  "end": 594.32,
+  "text": "Se ti è piaciuto iscriviti al canale, iscrivimi nei commenti, ti sentiresti pronto a salire su un tetto e dimmi quale professione vuoi vedere nel prossimo video."
+ }
+]
