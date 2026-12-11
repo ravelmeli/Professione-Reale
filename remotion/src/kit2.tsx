@@ -6,8 +6,9 @@ import wordsPol from './words-pol.json';
 import wordsFire from './words-fire.json';
 import wordsSol from './words-sol.json';
 import wordsGru from './words-gru.json';
+import wordsEoll from './words-eoll.json';
 import { PROJECT } from './project';
-const words: any = PROJECT === 'gru' ? wordsGru : PROJECT === 'sol' ? wordsSol : PROJECT === 'fire' ? wordsFire : PROJECT === 'pol' ? wordsPol : wordsCam;
+const words: any = PROJECT === 'eolL' ? wordsEoll : PROJECT === 'gru' ? wordsGru : PROJECT === 'sol' ? wordsSol : PROJECT === 'fire' ? wordsFire : PROJECT === 'pol' ? wordsPol : wordsCam;
 
 export const WORDS: { w: string; s: number }[] = (words as any).words.map((x: any) => ({ w: String(x.word || x.text).toLowerCase().replace(/[^\w'àèéìòù]/g, ''), s: x.start }));
 export const wt = (q: string, after = 0): number => { const k = q.toLowerCase(); const r = WORDS.find((x) => x.s >= after - 0.05 && x.w.startsWith(k)); return r ? r.s : after; };

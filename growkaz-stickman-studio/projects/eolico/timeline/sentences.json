@@ -1,0 +1,992 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 3.06,
+  "text": "hai 22 anni e sono le 6 del mattino."
+ },
+ {
+  "i": 1,
+  "start": 3.52,
+  "end": 10.26,
+  "text": "Davanti a te una torre bianca che sale nel cielo, più in alto di quanto riesci a guardare senza kinare la testa."
+ },
+ {
+  "i": 2,
+  "start": 10.8,
+  "end": 13.34,
+  "text": "In cima una navicella grande come un camion."
+ },
+ {
+  "i": 3,
+  "start": 14.08,
+  "end": 17.76,
+  "text": "Sotto il vento fa girare le pale, lente e immense."
+ },
+ {
+  "i": 4,
+  "start": 18.54,
+  "end": 21.74,
+  "text": "Tu devi salire e portarti dietro tutto ciò che serve."
+ },
+ {
+  "i": 5,
+  "start": 22.52,
+  "end": 26.34,
+  "text": "Nessuno ti dice quanto sembra lunga una scala finché non la sali."
+ },
+ {
+  "i": 6,
+  "start": 27.12,
+  "end": 32.7,
+  "text": "Tra 20 anni potresti dirigere un intero parco eolico, oppure potresti ancora salire sulla stessa torre."
+ },
+ {
+  "i": 7,
+  "start": 33.28,
+  "end": 36.94,
+  "text": "Questa è la vita di un tecnico di turbine eoliche a ogni livello."
+ },
+ {
+  "i": 8,
+  "start": 37.42,
+  "end": 39.94,
+  "text": "Escriviti se vuoi sapere cosa c 'è davvero dietro le pale."
+ },
+ {
+  "i": 9,
+  "start": 40.68,
+  "end": 41.26,
+  "text": "Livello 1."
+ },
+ {
+  "i": 10,
+  "start": 41.64,
+  "end": 44.86,
+  "text": "Al dievo tecnico Prima della torre c 'è la formazione."
+ },
+ {
+  "i": 11,
+  "start": 45.28,
+  "end": 47.54,
+  "text": "Non serve la laurea ma serve un titolo tecnico."
+ },
+ {
+  "i": 12,
+  "start": 47.92,
+  "end": 50.42,
+  "text": "Di solito è un attestato preso in una scuola tecnica."
+ },
+ {
+  "i": 13,
+  "start": 50.84,
+  "end": 53.47,
+  "text": "Spesso è un scorso dedicato all 'energia eolica."
+ },
+ {
+  "i": 14,
+  "start": 54.01,
+  "end": 56.45,
+  "text": "Poi arriva la parte che non si può saltare."
+ },
+ {
+  "i": 15,
+  "start": 56.99,
+  "end": 58.31,
+  "text": "La formazione di sicurezza."
+ },
+ {
+  "i": 16,
+  "start": 58.81,
+  "end": 64.23,
+  "text": "Il riferimento è uno standard internazionale chiamato GWO, il pacchetto base a 5 moduli."
+ },
+ {
+  "i": 17,
+  "start": 64.63,
+  "end": 71.41,
+  "text": "Lavoro in quota, primo soccorso, movimentazione dei carichi, antiincendio e per chi lavora in mare la sopravvivenza in acqua."
+ },
+ {
+  "i": 18,
+  "start": 71.93,
+  "end": 74.17,
+  "text": "Chi lavora a terra ha spesso fa solo 4 moduli."
+ },
+ {
+  "i": 19,
+  "start": 75.03,
+  "end": 77.81,
+  "text": "Il certificato dura due anni, poi serve un aggiornamento."
+ },
+ {
+  "i": 20,
+  "start": 78.47,
+  "end": 81.95,
+  "text": "Impari ad allacciare l 'imbracatura e a controllarla due volte."
+ },
+ {
+  "i": 21,
+  "start": 82.49,
+  "end": 84.75,
+  "text": "Impari che in quota non esistono gesti distratti."
+ },
+ {
+  "i": 22,
+  "start": 85.29,
+  "end": 88.31,
+  "text": "Impari a scendere da una torre prima ancora di salirci davvero."
+ },
+ {
+  "i": 23,
+  "start": 88.91,
+  "end": 90.99,
+  "text": "Impari che il vento non è un 'opinione."
+ },
+ {
+  "i": 24,
+  "start": 91.75,
+  "end": 94.03,
+  "text": "Alcuni scoprono di avere paura delle altezze."
+ },
+ {
+  "i": 25,
+  "start": 94.47,
+  "end": 97.13,
+  "text": "Altri scoprono che la paura serve se la sai ascoltare."
+ },
+ {
+  "i": 26,
+  "start": 97.81,
+  "end": 102.63,
+  "text": "Alcuni mollano durante il corso e nessuno li giudica, perché questo lavoro non è per tutti."
+ },
+ {
+  "i": 27,
+  "start": 103.07,
+  "end": 103.65,
+  "text": "E va bene così."
+ },
+ {
+  "i": 28,
+  "start": 104.39,
+  "end": 106.81,
+  "text": "Quando finisci il corso non sei ancora un tecnico."
+ },
+ {
+  "i": 29,
+  "start": 107.51,
+  "end": 109.67,
+  "text": "Sei qualcuno che ha il permesso di cominciare."
+ },
+ {
+  "i": 30,
+  "start": 110.41,
+  "end": 113.57,
+  "text": "Poi ti dicono dove andrai e quasi mai è dove vorresti."
+ },
+ {
+  "i": 31,
+  "start": 114.23,
+  "end": 116.57,
+  "text": "Spesso è un parco isolato, lontano da tutto."
+ },
+ {
+  "i": 32,
+  "start": 117.13,
+  "end": 119.59,
+  "text": "Collinare in mezzo al nulla o in mare aperto."
+ },
+ {
+  "i": 33,
+  "start": 120.21,
+  "end": 123.23,
+  "text": "Affitti una stanza e conti i giorni prima di tornare a casa."
+ },
+ {
+  "i": 34,
+  "start": 123.69,
+  "end": 127.07,
+  "text": "La famiglia ti aspetta e tu impari a telefonare la sera."
+ },
+ {
+  "i": 35,
+  "start": 127.59,
+  "end": 129.63,
+  "text": "È il prezzo d 'ingresso e lo paghi tu."
+ },
+ {
+  "i": 36,
+  "start": 130.17,
+  "end": 133.77,
+  "text": "Lo stipendio dipende dal contratto, dall 'azienda e dal paese."
+ },
+ {
+  "i": 37,
+  "start": 134.27,
+  "end": 136.51,
+  "text": "Una cifra precisa qui non te la diamo."
+ },
+ {
+  "i": 38,
+  "start": 136.79,
+  "end": 137.35,
+  "text": "Cambia molto."
+ },
+ {
+  "i": 39,
+  "start": 137.85,
+  "end": 139.21,
+  "text": "Ma una cosa è certa."
+ },
+ {
+  "i": 40,
+  "start": 139.83,
+  "end": 141.47,
+  "text": "Non entri per diventare ricco."
+ },
+ {
+  "i": 41,
+  "start": 141.85,
+  "end": 143.83,
+  "text": "Entri perché vuoi un lavoro che serve a qualcosa."
+ },
+ {
+  "i": 42,
+  "start": 144.81,
+  "end": 149.19,
+  "text": "E poi arriva la prima salita vera, livello 2, tecnico junior."
+ },
+ {
+  "i": 43,
+  "start": 149.95,
+  "end": 151.43,
+  "text": "Ora sei tu sulla torre."
+ },
+ {
+  "i": 44,
+  "start": 151.95,
+  "end": 154.07,
+  "text": "La giornata comincia con il controllo del meteo."
+ },
+ {
+  "i": 45,
+  "start": 154.51,
+  "end": 156.25,
+  "text": "Se il vento è troppo forte non si sale."
+ },
+ {
+  "i": 46,
+  "start": 156.79,
+  "end": 158.97,
+  "text": "Aspettare è una parte enorme del mestiere."
+ },
+ {
+  "i": 47,
+  "start": 159.79,
+  "end": 161.21,
+  "text": "Poi si prepara l 'attrezzatura."
+ },
+ {
+  "i": 48,
+  "start": 161.57,
+  "end": 163.55,
+  "text": "Si controlla due volte, si controlla ancora."
+ },
+ {
+  "i": 49,
+  "start": 164.13,
+  "end": 165.95,
+  "text": "Si sale con i colleghi, mai da soli."
+ },
+ {
+  "i": 50,
+  "start": 166.65,
+  "end": 169.61,
+  "text": "Dentro la torre c 'è una scala stretta e il rumore dei cavi."
+ },
+ {
+  "i": 51,
+  "start": 170.11,
+  "end": 172.43,
+  "text": "In cima la navicella è piena di macchinari."
+ },
+ {
+  "i": 52,
+  "start": 172.89,
+  "end": 176.57,
+  "text": "Il generatore, il moltiplicatore, i freni, i sistemi idraulici."
+ },
+ {
+  "i": 53,
+  "start": 177.23,
+  "end": 179.39,
+  "text": "Impari cosa ascoltare e cosa guardare."
+ },
+ {
+  "i": 54,
+  "start": 179.93,
+  "end": 182.33,
+  "text": "Impari a riconoscere il rumore di una cosa che non va."
+ },
+ {
+  "i": 55,
+  "start": 183.15,
+  "end": 186.91,
+  "text": "Il lavoro è fatto di controlli, di manutenzione, di piccole riparazioni."
+ },
+ {
+  "i": 56,
+  "start": 187.51,
+  "end": 189.43,
+  "text": "Si cambiano olio, filtri, bulloni."
+ },
+ {
+  "i": 57,
+  "start": 189.85,
+  "end": 191.99,
+  "text": "Si stringe, si verifica, si annota."
+ },
+ {
+  "i": 58,
+  "start": 192.57,
+  "end": 195.53,
+  "text": "Ogni gesto va scritto, perché nessuno ricordi a memoria."
+ },
+ {
+  "i": 59,
+  "start": 196.43,
+  "end": 199.29,
+  "text": "Si lavora all 'aperto, anche con il freddo e con il caldo."
+ },
+ {
+  "i": 60,
+  "start": 199.71,
+  "end": 201.17,
+  "text": "D 'inverno le mani si congelano."
+ },
+ {
+  "i": 61,
+  "start": 201.45,
+  "end": 202.91,
+  "text": "D 'estate il sole picchia."
+ },
+ {
+  "i": 62,
+  "start": 203.49,
+  "end": 205.27,
+  "text": "Il corpo lavora in posizioni scomode."
+ },
+ {
+  "i": 63,
+  "start": 205.69,
+  "end": 207.39,
+  "text": "Praccia in alto, ginocchia piegate."
+ },
+ {
+  "i": 64,
+  "start": 208.13,
+  "end": 210.69,
+  "text": "La torre è alta e ogni salita costa fatica."
+ },
+ {
+  "i": 65,
+  "start": 211.55,
+  "end": 214.81,
+  "text": "Alcune giornate sono lunghe e il meteo decide quando finiscono."
+ },
+ {
+  "i": 66,
+  "start": 215.49,
+  "end": 217.37,
+  "text": "Ma c 'è un momento che ripaga tutto."
+ },
+ {
+  "i": 67,
+  "start": 218.01,
+  "end": 224.75,
+  "text": "Quando arrivi in cima e il mondo sotto è piccolissimo, il vento ti passa accanto e le palle girano a pochi passi."
+ },
+ {
+  "i": 68,
+  "start": 225.27,
+  "end": 227.71,
+  "text": "Per qualche secondo sei sopra a tutto."
+ },
+ {
+  "i": 69,
+  "start": 228.73,
+  "end": 231.47,
+  "text": "Poi torni al lavoro, perché la manutenzione non aspetta."
+ },
+ {
+  "i": 70,
+  "start": 232.39,
+  "end": 241.97,
+  "text": "Con il tempo impari a fidarti dei colleghi, perché in quota la fiducia non è una parola, è una corda, un moschettone, una voce che dice sono qui."
+ },
+ {
+  "i": 71,
+  "start": 242.97,
+  "end": 246.67,
+  "text": "La sera si torna alla base, stanchi, con la pelle segnata dal vento."
+ },
+ {
+  "i": 72,
+  "start": 247.15,
+  "end": 250.15,
+  "text": "Si mangia insieme, si parla poco, si dorme presto."
+ },
+ {
+  "i": 73,
+  "start": 250.67,
+  "end": 251.97,
+  "text": "Il giorno dopo, di nuovo."
+ },
+ {
+  "i": 74,
+  "start": 252.75,
+  "end": 255.71,
+  "text": "Gli amici ti invitano e tu spesso devi dire di no."
+ },
+ {
+  "i": 75,
+  "start": 256.17,
+  "end": 257.91,
+  "text": "La domenica a volte sei di turno."
+ },
+ {
+  "i": 76,
+  "start": 258.61,
+  "end": 262.27,
+  "text": "Il corpo si sente, dopo anni di salite e di freddo."
+ },
+ {
+  "i": 77,
+  "start": 262.93,
+  "end": 265.89,
+  "text": "La mente si sente di più, dopo certe giornate."
+ },
+ {
+  "i": 78,
+  "start": 266.47,
+  "end": 270.05,
+  "text": "Chiedere aiuto non è sempre facile, ma è più umano di quanto sembri."
+ },
+ {
+  "i": 79,
+  "start": 270.71,
+  "end": 273.81,
+  "text": "E poi c 'è l 'altra faccia, quella che ripaga di tutto."
+ },
+ {
+  "i": 80,
+  "start": 274.45,
+  "end": 281.19,
+  "text": "Una turbina che ricomincia a girare dopo il tuo intervento, la sensazione di aver dato energia a qualcuno che non conoscerà in mai."
+ },
+ {
+  "i": 81,
+  "start": 282.05,
+  "end": 284.31,
+  "text": "Livello tre, tecnico specializzato."
+ },
+ {
+  "i": 82,
+  "start": 284.95,
+  "end": 287.89,
+  "text": "Dopo qualche anno puoi scegliere di non fare solo il generico."
+ },
+ {
+  "i": 83,
+  "start": 288.31,
+  "end": 291.33,
+  "text": "Ci sono parti della turbina che richiedono competenze particolari."
+ },
+ {
+  "i": 84,
+  "start": 291.99,
+  "end": 298.75,
+  "text": "Le palle, per esempio, con le loro riparazioni in corda, si lavora appesi a decine di metri con attrezzi e resine."
+ },
+ {
+  "i": 85,
+  "start": 299.25,
+  "end": 302.65,
+  "text": "Servono pazienza, equilibrio e una testa particolare."
+ },
+ {
+  "i": 86,
+  "start": 303.37,
+  "end": 307.09,
+  "text": "Poi c 'è la parte elettrica, con il generatore, i convertitori, i quadri."
+ },
+ {
+  "i": 87,
+  "start": 307.81,
+  "end": 311.07,
+  "text": "Qui servono formazioni specifiche e molta attenzione."
+ },
+ {
+  "i": 88,
+  "start": 311.63,
+  "end": 313.57,
+  "text": "Un errore con l 'elettricità non perdona."
+ },
+ {
+  "i": 89,
+  "start": 314.25,
+  "end": 317.45,
+  "text": "C 'è la parte meccanica, con il moltiplicatore e i cuscinetti."
+ },
+ {
+  "i": 90,
+  "start": 317.45,
+  "end": 321.25,
+  "text": "Sono pezzi enormi e pesanti e delicati."
+ },
+ {
+  "i": 91,
+  "start": 321.85,
+  "end": 324.87,
+  "text": "C 'è la parte indraulica, con i freni e i sistemi di orientamento."
+ },
+ {
+  "i": 92,
+  "start": 325.35,
+  "end": 328.81,
+  "text": "E c 'è la parte dei sistemi di controllo, che parlano con la turbina."
+ },
+ {
+  "i": 93,
+  "start": 329.55,
+  "end": 332.19,
+  "text": "Alcuni tecnici lavorano in mare, su parchi off shore."
+ },
+ {
+  "i": 94,
+  "start": 332.69,
+  "end": 335.21,
+  "text": "Lì si arriva con una barca o con un elicottero."
+ },
+ {
+  "i": 95,
+  "start": 335.55,
+  "end": 338.01,
+  "text": "Si resta a bordo per periodi più lunghi, a rotazione."
+ },
+ {
+  "i": 96,
+  "start": 338.77,
+  "end": 339.81,
+  "text": "Il mare cambia tutto."
+ },
+ {
+  "i": 97,
+  "start": 340.45,
+  "end": 342.45,
+  "text": "Il vento, le onde, la logistica."
+ },
+ {
+  "i": 98,
+  "start": 343.09,
+  "end": 346.07,
+  "text": "Per questo serve anche la formazione per la sopravvivenza in acqua."
+ },
+ {
+  "i": 99,
+  "start": 346.53,
+  "end": 347.41,
+  "text": "Non basta il coraggio."
+ },
+ {
+  "i": 100,
+  "start": 347.79,
+  "end": 350.55,
+  "text": "Servono preparazione, pazienza, sangue freddo."
+ },
+ {
+  "i": 101,
+  "start": 351.29,
+  "end": 354.43,
+  "text": "Molte specialità richiedono anni, e non tutti ce la fanno."
+ },
+ {
+  "i": 102,
+  "start": 355.15,
+  "end": 358.65,
+  "text": "Chi ci riesce, però, diventa quello che chiamano quando c 'è un gasto serio."
+ },
+ {
+  "i": 103,
+  "start": 359.21,
+  "end": 364.45,
+  "text": "Interbiene dove il problema non è ovvio, legge i dati, ascolta i rumori, segue il filo dell 'errore."
+ },
+ {
+  "i": 104,
+  "start": 365.21,
+  "end": 367.83,
+  "text": "E torna a casa con storie che non puoi raccontare a cena."
+ },
+ {
+  "i": 105,
+  "start": 368.71,
+  "end": 372.21,
+  "text": "Per questo la specializzazione non è un premio, è una responsabilità."
+ },
+ {
+  "i": 106,
+  "start": 372.71,
+  "end": 376.09,
+  "text": "Si continua a studiare, ad allenarsi, a rinnovare i certificati."
+ },
+ {
+  "i": 107,
+  "start": 376.83,
+  "end": 379.79,
+  "text": "Perché ogni due anni la sicurezza si rinnova."
+ },
+ {
+  "i": 108,
+  "start": 380.33,
+  "end": 383.97,
+  "text": "Perché in questo lavoro ci si prepara ciò che si spera di non vedere mai."
+ },
+ {
+  "i": 109,
+  "start": 384.61,
+  "end": 385.55,
+  "text": "Iscriviti al canale."
+ },
+ {
+  "i": 110,
+  "start": 385.85,
+  "end": 388.35,
+  "text": "Ogni video racconta un lavoro un livello alla volta."
+ },
+ {
+  "i": 111,
+  "start": 389.29,
+  "end": 391.15,
+  "text": "Livello quattro, capo squadra."
+ },
+ {
+  "i": 112,
+  "start": 391.73,
+  "end": 393.95,
+  "text": "Con gli anni la responsabilità cambia peso."
+ },
+ {
+  "i": 113,
+  "start": 394.35,
+  "end": 396.99,
+  "text": "Non sei più solo uno che esegue, sei uno che guida."
+ },
+ {
+  "i": 114,
+  "start": 397.63,
+  "end": 400.17,
+  "text": "Il capo squadra decide chi sale e in che ordine."
+ },
+ {
+  "i": 115,
+  "start": 400.17,
+  "end": 403.49,
+  "text": "Controlla il meteo, il piano di lavoro, i permessi."
+ },
+ {
+  "i": 116,
+  "start": 403.91,
+  "end": 406.31,
+  "text": "Spiega a tutti cosa si fa e cosa non si fa."
+ },
+ {
+  "i": 117,
+  "start": 406.75,
+  "end": 409.13,
+  "text": "Una scelta sbagliata qui la pagano gli altri."
+ },
+ {
+  "i": 118,
+  "start": 409.73,
+  "end": 412.55,
+  "text": "Una scelta giusta, a volte non la noterà nessuno."
+ },
+ {
+  "i": 119,
+  "start": 413.01,
+  "end": 414.65,
+  "text": "Ma tu lo sai, e tanto basta."
+ },
+ {
+  "i": 120,
+  "start": 415.61,
+  "end": 418.83,
+  "text": "Devi mantenere la calma, anche quando dentro non ce l 'hai."
+ },
+ {
+  "i": 121,
+  "start": 419.35,
+  "end": 421.51,
+  "text": "Devi dare ordini chiari senza alzare la voce."
+ },
+ {
+  "i": 122,
+  "start": 422.17,
+  "end": 425.61,
+  "text": "E devi ascoltare chi hai esperienza, anche se sei tu il capo squadra."
+ },
+ {
+  "i": 123,
+  "start": 426.33,
+  "end": 429.43,
+  "text": "Il rispetto qui si costruisce Java, c 'è con l 'esempio, non con il grado."
+ },
+ {
+  "i": 124,
+  "start": 430.37,
+  "end": 432.83,
+  "text": "Poi ti tocca la parte che nessuno racconta."
+ },
+ {
+  "i": 125,
+  "start": 433.43,
+  "end": 442.19,
+  "text": "Le carte, rapporti di intervento, registri, verifiche, ordini dei pezzi, ogni turbina ha la sua storia e ogni intervento va notato."
+ },
+ {
+  "i": 126,
+  "start": 442.65,
+  "end": 445.15,
+  "text": "Non sempre sali, a volte co -ordini da terra."
+ },
+ {
+  "i": 127,
+  "start": 445.71,
+  "end": 448.31,
+  "text": "Ti manca la torre, ma ti manca soprattutto il vento."
+ },
+ {
+  "i": 128,
+  "start": 448.75,
+  "end": 451.33,
+  "text": "E quando qualcosa va storto, la domanda arriva a te."
+ },
+ {
+  "i": 129,
+  "start": 452.11,
+  "end": 455.43,
+  "text": "Il passaggio di livello arriva con esperienza e conformazione."
+ },
+ {
+  "i": 130,
+  "start": 456.07,
+  "end": 458.27,
+  "text": "Chi vuole salire deve continuare a studiare."
+ },
+ {
+  "i": 131,
+  "start": 458.99,
+  "end": 465.69,
+  "text": "Studiare di sera dopo il lavoro non è facile per nessuno, ma è il modo per non restare sempre uguale e per scegliere dove andare."
+ },
+ {
+  "i": 132,
+  "start": 466.43,
+  "end": 469.15,
+  "text": "Non tutti vogliono guidare e anche questo va rispettato."
+ },
+ {
+  "i": 133,
+  "start": 469.93,
+  "end": 472.75,
+  "text": "Ci sono capo squadra che ripetono sempre la stessa frase."
+ },
+ {
+  "i": 134,
+  "start": 473.43,
+  "end": 474.77,
+  "text": "Prima si scende tutti."
+ },
+ {
+  "i": 135,
+  "start": 475.43,
+  "end": 478.01,
+  "text": "Non è uno slogan, è la regola che pesa più di tutte."
+ },
+ {
+  "i": 136,
+  "start": 478.79,
+  "end": 479.59,
+  "text": "Livello 5."
+ },
+ {
+  "i": 137,
+  "start": 480.07,
+  "end": 481.11,
+  "text": "Responsabile di sito."
+ },
+ {
+  "i": 138,
+  "start": 481.51,
+  "end": 483.65,
+  "text": "In cima ci sono quelli che guardano tutto il parco."
+ },
+ {
+  "i": 139,
+  "start": 484.47,
+  "end": 487.65,
+  "text": "Irresponsabile co -ordina squadre, turni, ricambi, manutenzioni."
+ },
+ {
+  "i": 140,
+  "start": 488.15,
+  "end": 489.99,
+  "text": "Sa quali turbine sono ferme e perché."
+ },
+ {
+  "i": 141,
+  "start": 490.59,
+  "end": 492.41,
+  "text": "Sa quanto costa ogni giorno di fermo."
+ },
+ {
+  "i": 142,
+  "start": 492.93,
+  "end": 495.51,
+  "text": "Parla con i tecnici, con i fornitori, con la sicurezza."
+ },
+ {
+  "i": 143,
+  "start": 496.01,
+  "end": 498.97,
+  "text": "E con chi gestisceombia l 'energia e vuole sapere quando si riparte."
+ },
+ {
+  "i": 144,
+  "start": 499.73,
+  "end": 502.89,
+  "text": "Non sale più ogni giorno, ma risponde di tutto."
+ },
+ {
+  "i": 145,
+  "start": 503.65,
+  "end": 506.45,
+  "text": "Persona, macchine, tempi, imprevisti."
+ },
+ {
+  "i": 146,
+  "start": 506.85,
+  "end": 508.91,
+  "text": "Quando c 'è un guasto, la domanda arriva a lui."
+ },
+ {
+  "i": 147,
+  "start": 509.63,
+  "end": 514.71,
+  "text": "Alcuni ex tecnici arrivano fin qui, conoscono la torre, dall 'alto e dal basso."
+ },
+ {
+  "i": 148,
+  "start": 515.15,
+  "end": 518.83,
+  "text": "Sanno cosa significa aspettare il vento, e cosa vuol dire una palla ferma?"
+ },
+ {
+  "i": 149,
+  "start": 519.49,
+  "end": 522.93,
+  "text": "Questo li rende capi migliori perché hanno provato il lavoro sulla pelle."
+ },
+ {
+  "i": 150,
+  "start": 523.73,
+  "end": 526.79,
+  "text": "Altri passano alla formazione e insegnano a chi comincia."
+ },
+ {
+  "i": 151,
+  "start": 527.35,
+  "end": 529.37,
+  "text": "Un modo per restituire quello che hanno imparato."
+ },
+ {
+  "i": 152,
+  "start": 530.17,
+  "end": 535.75,
+  "text": "Il peso di tutto questo si sente nelle ore più normali, per esempio quando il telefono squilla alle 6 del mattino."
+ },
+ {
+  "i": 153,
+  "start": 536.29,
+  "end": 540.89,
+  "text": "In cima il lavoro cambia, ma la responsabilità non si lascia a terra."
+ },
+ {
+  "i": 154,
+  "start": 541.51,
+  "end": 543.29,
+  "text": "Molti ricordano ancora la prima salita."
+ },
+ {
+  "i": 155,
+  "start": 543.69,
+  "end": 551.95,
+  "text": "Anche dopo 30 anni alcuni la raccontano come una paura, altri come una scoperta, ma quasi nessuno rinuncierebbe a quello che ha imparato."
+ },
+ {
+  "i": 156,
+  "start": 552.75,
+  "end": 556.11,
+  "text": "Eppure molti dicono di non aver cambiato mestiere nemmeno una volta."
+ },
+ {
+  "i": 157,
+  "start": 556.99,
+  "end": 560.99,
+  "text": "Perché sanno che da qualche parte qualcuno ha la luce accesa grazie a loro."
+ },
+ {
+  "i": 158,
+  "start": 561.45,
+  "end": 564.95,
+  "text": "Sanno che una palla che gira è una promissa fatta sconosciuti."
+ },
+ {
+  "i": 159,
+  "start": 565.53,
+  "end": 569.71,
+  "text": "Sanno che il rispetto non si pretende, si guadagna, salita dopo salita."
+ },
+ {
+  "i": 160,
+  "start": 570.55,
+  "end": 574.21,
+  "text": "Questa è la vita di un tecnico di turbine eoliche, a ogni livello."
+ },
+ {
+  "i": 161,
+  "start": 574.81,
+  "end": 577.85,
+  "text": "Non è un film, non è una serie, non è solo coraggio."
+ },
+ {
+  "i": 162,
+  "start": 578.51,
+  "end": 583.91,
+  "text": "E sveglia l 'alba, scale, vento, attese e poche parole di gratitudine."
+ },
+ {
+  "i": 163,
+  "start": 584.57,
+  "end": 587.25,
+  "text": "Ma per qualcuno è il lavoro che da un senso a tutto il resto."
+ },
+ {
+  "i": 164,
+  "start": 588.03,
+  "end": 596.37,
+  "text": "Se ti è piaciuto iscriviti al canale, scrivimi nei commenti, ti sentiresti pronto a salire lassù e dimmi quale professione vuoi vedere nel prossimo video."
+ }
+]

@@ -1,0 +1,8290 @@
+{
+ "source": "whisper:small",
+ "words": [
+  {
+   "word": "hai",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": "22",
+   "start": 0.18,
+   "end": 0.76
+  },
+  {
+   "word": "anni",
+   "start": 0.76,
+   "end": 1.26
+  },
+  {
+   "word": "e",
+   "start": 1.26,
+   "end": 1.68
+  },
+  {
+   "word": "sono",
+   "start": 1.68,
+   "end": 1.88
+  },
+  {
+   "word": "le",
+   "start": 1.88,
+   "end": 2.04
+  },
+  {
+   "word": "6",
+   "start": 2.04,
+   "end": 2.38
+  },
+  {
+   "word": "del",
+   "start": 2.38,
+   "end": 2.6
+  },
+  {
+   "word": "mattino.",
+   "start": 2.6,
+   "end": 3.06
+  },
+  {
+   "word": "Davanti",
+   "start": 3.52,
+   "end": 4.02
+  },
+  {
+   "word": "a",
+   "start": 4.02,
+   "end": 4.16
+  },
+  {
+   "word": "te",
+   "start": 4.16,
+   "end": 4.28
+  },
+  {
+   "word": "una",
+   "start": 4.28,
+   "end": 4.72
+  },
+  {
+   "word": "torre",
+   "start": 4.72,
+   "end": 5.1
+  },
+  {
+   "word": "bianca",
+   "start": 5.1,
+   "end": 5.6
+  },
+  {
+   "word": "che",
+   "start": 5.6,
+   "end": 5.78
+  },
+  {
+   "word": "sale",
+   "start": 5.78,
+   "end": 6.18
+  },
+  {
+   "word": "nel",
+   "start": 6.18,
+   "end": 6.42
+  },
+  {
+   "word": "cielo,",
+   "start": 6.42,
+   "end": 6.76
+  },
+  {
+   "word": "più",
+   "start": 7.24,
+   "end": 7.46
+  },
+  {
+   "word": "in",
+   "start": 7.46,
+   "end": 7.66
+  },
+  {
+   "word": "alto",
+   "start": 7.66,
+   "end": 7.88
+  },
+  {
+   "word": "di",
+   "start": 7.88,
+   "end": 8.02
+  },
+  {
+   "word": "quanto",
+   "start": 8.02,
+   "end": 8.16
+  },
+  {
+   "word": "riesci",
+   "start": 8.16,
+   "end": 8.56
+  },
+  {
+   "word": "a",
+   "start": 8.56,
+   "end": 8.66
+  },
+  {
+   "word": "guardare",
+   "start": 8.66,
+   "end": 9.06
+  },
+  {
+   "word": "senza",
+   "start": 9.06,
+   "end": 9.28
+  },
+  {
+   "word": "kinare",
+   "start": 9.28,
+   "end": 9.72
+  },
+  {
+   "word": "la",
+   "start": 9.72,
+   "end": 9.86
+  },
+  {
+   "word": "testa.",
+   "start": 9.86,
+   "end": 10.26
+  },
+  {
+   "word": "In",
+   "start": 10.8,
+   "end": 10.94
+  },
+  {
+   "word": "cima",
+   "start": 10.94,
+   "end": 11.26
+  },
+  {
+   "word": "una",
+   "start": 11.26,
+   "end": 11.6
+  },
+  {
+   "word": "navicella",
+   "start": 11.6,
+   "end": 12.1
+  },
+  {
+   "word": "grande",
+   "start": 12.1,
+   "end": 12.44
+  },
+  {
+   "word": "come",
+   "start": 12.44,
+   "end": 12.66
+  },
+  {
+   "word": "un",
+   "start": 12.66,
+   "end": 12.86
+  },
+  {
+   "word": "camion.",
+   "start": 12.86,
+   "end": 13.34
+  },
+  {
+   "word": "Sotto",
+   "start": 14.08,
+   "end": 14.54
+  },
+  {
+   "word": "il",
+   "start": 14.54,
+   "end": 14.98
+  },
+  {
+   "word": "vento",
+   "start": 14.98,
+   "end": 15.26
+  },
+  {
+   "word": "fa",
+   "start": 15.26,
+   "end": 15.36
+  },
+  {
+   "word": "girare",
+   "start": 15.36,
+   "end": 15.7
+  },
+  {
+   "word": "le",
+   "start": 15.7,
+   "end": 15.88
+  },
+  {
+   "word": "pale,",
+   "start": 15.88,
+   "end": 16.12
+  },
+  {
+   "word": "lente",
+   "start": 16.56,
+   "end": 16.9
+  },
+  {
+   "word": "e",
+   "start": 16.9,
+   "end": 17.22
+  },
+  {
+   "word": "immense.",
+   "start": 17.22,
+   "end": 17.76
+  },
+  {
+   "word": "Tu",
+   "start": 18.54,
+   "end": 18.68
+  },
+  {
+   "word": "devi",
+   "start": 18.68,
+   "end": 19.08
+  },
+  {
+   "word": "salire",
+   "start": 19.08,
+   "end": 19.48
+  },
+  {
+   "word": "e",
+   "start": 19.48,
+   "end": 19.92
+  },
+  {
+   "word": "portarti",
+   "start": 19.92,
+   "end": 20.36
+  },
+  {
+   "word": "dietro",
+   "start": 20.36,
+   "end": 20.72
+  },
+  {
+   "word": "tutto",
+   "start": 20.72,
+   "end": 21.02
+  },
+  {
+   "word": "ciò",
+   "start": 21.02,
+   "end": 21.34
+  },
+  {
+   "word": "che",
+   "start": 21.34,
+   "end": 21.42
+  },
+  {
+   "word": "serve.",
+   "start": 21.42,
+   "end": 21.74
+  },
+  {
+   "word": "Nessuno",
+   "start": 22.52,
+   "end": 23.2
+  },
+  {
+   "word": "ti",
+   "start": 23.2,
+   "end": 23.36
+  },
+  {
+   "word": "dice",
+   "start": 23.36,
+   "end": 23.58
+  },
+  {
+   "word": "quanto",
+   "start": 23.58,
+   "end": 23.82
+  },
+  {
+   "word": "sembra",
+   "start": 23.82,
+   "end": 24.28
+  },
+  {
+   "word": "lunga",
+   "start": 24.28,
+   "end": 24.66
+  },
+  {
+   "word": "una",
+   "start": 24.66,
+   "end": 24.82
+  },
+  {
+   "word": "scala",
+   "start": 24.82,
+   "end": 25.24
+  },
+  {
+   "word": "finché",
+   "start": 25.24,
+   "end": 25.68
+  },
+  {
+   "word": "non",
+   "start": 25.68,
+   "end": 25.84
+  },
+  {
+   "word": "la",
+   "start": 25.84,
+   "end": 26.02
+  },
+  {
+   "word": "sali.",
+   "start": 26.02,
+   "end": 26.34
+  },
+  {
+   "word": "Tra",
+   "start": 27.12,
+   "end": 27.3
+  },
+  {
+   "word": "20",
+   "start": 27.3,
+   "end": 27.54
+  },
+  {
+   "word": "anni",
+   "start": 27.54,
+   "end": 27.78
+  },
+  {
+   "word": "potresti",
+   "start": 27.78,
+   "end": 28.26
+  },
+  {
+   "word": "dirigere",
+   "start": 28.26,
+   "end": 28.64
+  },
+  {
+   "word": "un",
+   "start": 28.64,
+   "end": 28.78
+  },
+  {
+   "word": "intero",
+   "start": 28.78,
+   "end": 29.22
+  },
+  {
+   "word": "parco",
+   "start": 29.22,
+   "end": 29.54
+  },
+  {
+   "word": "eolico,",
+   "start": 29.54,
+   "end": 29.96
+  },
+  {
+   "word": "oppure",
+   "start": 30.14,
+   "end": 30.64
+  },
+  {
+   "word": "potresti",
+   "start": 30.64,
+   "end": 31.14
+  },
+  {
+   "word": "ancora",
+   "start": 31.14,
+   "end": 31.4
+  },
+  {
+   "word": "salire",
+   "start": 31.4,
+   "end": 31.84
+  },
+  {
+   "word": "sulla",
+   "start": 31.84,
+   "end": 32.08
+  },
+  {
+   "word": "stessa",
+   "start": 32.08,
+   "end": 32.36
+  },
+  {
+   "word": "torre.",
+   "start": 32.36,
+   "end": 32.7
+  },
+  {
+   "word": "Questa",
+   "start": 33.28,
+   "end": 33.62
+  },
+  {
+   "word": "è",
+   "start": 33.62,
+   "end": 33.96
+  },
+  {
+   "word": "la",
+   "start": 33.96,
+   "end": 34.06
+  },
+  {
+   "word": "vita",
+   "start": 34.06,
+   "end": 34.22
+  },
+  {
+   "word": "di",
+   "start": 34.22,
+   "end": 34.38
+  },
+  {
+   "word": "un",
+   "start": 34.38,
+   "end": 34.5
+  },
+  {
+   "word": "tecnico",
+   "start": 34.5,
+   "end": 34.96
+  },
+  {
+   "word": "di",
+   "start": 34.96,
+   "end": 35.1
+  },
+  {
+   "word": "turbine",
+   "start": 35.1,
+   "end": 35.32
+  },
+  {
+   "word": "eoliche",
+   "start": 35.32,
+   "end": 35.9
+  },
+  {
+   "word": "a",
+   "start": 35.9,
+   "end": 36.3
+  },
+  {
+   "word": "ogni",
+   "start": 36.3,
+   "end": 36.52
+  },
+  {
+   "word": "livello.",
+   "start": 36.52,
+   "end": 36.94
+  },
+  {
+   "word": "Escriviti",
+   "start": 37.42,
+   "end": 37.92
+  },
+  {
+   "word": "se",
+   "start": 37.92,
+   "end": 38.14
+  },
+  {
+   "word": "vuoi",
+   "start": 38.14,
+   "end": 38.3
+  },
+  {
+   "word": "sapere",
+   "start": 38.3,
+   "end": 38.58
+  },
+  {
+   "word": "cosa",
+   "start": 38.58,
+   "end": 38.86
+  },
+  {
+   "word": "c",
+   "start": 38.86,
+   "end": 39.02
+  },
+  {
+   "word": "'è",
+   "start": 39.02,
+   "end": 39.08
+  },
+  {
+   "word": "davvero",
+   "start": 39.08,
+   "end": 39.34
+  },
+  {
+   "word": "dietro",
+   "start": 39.34,
+   "end": 39.66
+  },
+  {
+   "word": "le",
+   "start": 39.66,
+   "end": 39.76
+  },
+  {
+   "word": "pale.",
+   "start": 39.76,
+   "end": 39.94
+  },
+  {
+   "word": "Livello",
+   "start": 40.68,
+   "end": 41.02
+  },
+  {
+   "word": "1.",
+   "start": 41.02,
+   "end": 41.26
+  },
+  {
+   "word": "Al",
+   "start": 41.64,
+   "end": 41.84
+  },
+  {
+   "word": "dievo",
+   "start": 41.84,
+   "end": 42.1
+  },
+  {
+   "word": "tecnico",
+   "start": 42.1,
+   "end": 42.62
+  },
+  {
+   "word": "Prima",
+   "start": 42.62,
+   "end": 43.46
+  },
+  {
+   "word": "della",
+   "start": 43.46,
+   "end": 43.62
+  },
+  {
+   "word": "torre",
+   "start": 43.62,
+   "end": 43.96
+  },
+  {
+   "word": "c",
+   "start": 43.96,
+   "end": 44.14
+  },
+  {
+   "word": "'è",
+   "start": 44.14,
+   "end": 44.18
+  },
+  {
+   "word": "la",
+   "start": 44.18,
+   "end": 44.26
+  },
+  {
+   "word": "formazione.",
+   "start": 44.26,
+   "end": 44.86
+  },
+  {
+   "word": "Non",
+   "start": 45.28,
+   "end": 45.46
+  },
+  {
+   "word": "serve",
+   "start": 45.46,
+   "end": 45.72
+  },
+  {
+   "word": "la",
+   "start": 45.72,
+   "end": 45.92
+  },
+  {
+   "word": "laurea",
+   "start": 45.92,
+   "end": 46.24
+  },
+  {
+   "word": "ma",
+   "start": 46.24,
+   "end": 46.34
+  },
+  {
+   "word": "serve",
+   "start": 46.34,
+   "end": 46.54
+  },
+  {
+   "word": "un",
+   "start": 46.54,
+   "end": 46.74
+  },
+  {
+   "word": "titolo",
+   "start": 46.74,
+   "end": 47.04
+  },
+  {
+   "word": "tecnico.",
+   "start": 47.04,
+   "end": 47.54
+  },
+  {
+   "word": "Di",
+   "start": 47.92,
+   "end": 48.04
+  },
+  {
+   "word": "solito",
+   "start": 48.04,
+   "end": 48.34
+  },
+  {
+   "word": "è",
+   "start": 48.34,
+   "end": 48.5
+  },
+  {
+   "word": "un",
+   "start": 48.5,
+   "end": 48.6
+  },
+  {
+   "word": "attestato",
+   "start": 48.6,
+   "end": 49.14
+  },
+  {
+   "word": "preso",
+   "start": 49.14,
+   "end": 49.48
+  },
+  {
+   "word": "in",
+   "start": 49.48,
+   "end": 49.62
+  },
+  {
+   "word": "una",
+   "start": 49.62,
+   "end": 49.76
+  },
+  {
+   "word": "scuola",
+   "start": 49.76,
+   "end": 49.96
+  },
+  {
+   "word": "tecnica.",
+   "start": 49.96,
+   "end": 50.42
+  },
+  {
+   "word": "Spesso",
+   "start": 50.84,
+   "end": 51.2
+  },
+  {
+   "word": "è",
+   "start": 51.2,
+   "end": 51.46
+  },
+  {
+   "word": "un",
+   "start": 51.46,
+   "end": 51.73
+  },
+  {
+   "word": "scorso",
+   "start": 51.73,
+   "end": 51.91
+  },
+  {
+   "word": "dedicato",
+   "start": 51.91,
+   "end": 52.47
+  },
+  {
+   "word": "all",
+   "start": 52.47,
+   "end": 52.61
+  },
+  {
+   "word": "'energia",
+   "start": 52.61,
+   "end": 52.99
+  },
+  {
+   "word": "eolica.",
+   "start": 52.99,
+   "end": 53.47
+  },
+  {
+   "word": "Poi",
+   "start": 54.01,
+   "end": 54.33
+  },
+  {
+   "word": "arriva",
+   "start": 54.33,
+   "end": 54.85
+  },
+  {
+   "word": "la",
+   "start": 54.85,
+   "end": 54.95
+  },
+  {
+   "word": "parte",
+   "start": 54.95,
+   "end": 55.17
+  },
+  {
+   "word": "che",
+   "start": 55.17,
+   "end": 55.39
+  },
+  {
+   "word": "non",
+   "start": 55.39,
+   "end": 55.63
+  },
+  {
+   "word": "si",
+   "start": 55.63,
+   "end": 55.81
+  },
+  {
+   "word": "può",
+   "start": 55.81,
+   "end": 55.95
+  },
+  {
+   "word": "saltare.",
+   "start": 55.95,
+   "end": 56.45
+  },
+  {
+   "word": "La",
+   "start": 56.99,
+   "end": 57.07
+  },
+  {
+   "word": "formazione",
+   "start": 57.07,
+   "end": 57.53
+  },
+  {
+   "word": "di",
+   "start": 57.53,
+   "end": 57.71
+  },
+  {
+   "word": "sicurezza.",
+   "start": 57.71,
+   "end": 58.31
+  },
+  {
+   "word": "Il",
+   "start": 58.81,
+   "end": 58.99
+  },
+  {
+   "word": "riferimento",
+   "start": 58.99,
+   "end": 59.43
+  },
+  {
+   "word": "è",
+   "start": 59.43,
+   "end": 59.55
+  },
+  {
+   "word": "uno",
+   "start": 59.55,
+   "end": 59.69
+  },
+  {
+   "word": "standard",
+   "start": 59.69,
+   "end": 59.99
+  },
+  {
+   "word": "internazionale",
+   "start": 59.99,
+   "end": 60.81
+  },
+  {
+   "word": "chiamato",
+   "start": 60.81,
+   "end": 61.21
+  },
+  {
+   "word": "GWO,",
+   "start": 61.21,
+   "end": 62.09
+  },
+  {
+   "word": "il",
+   "start": 62.61,
+   "end": 62.79
+  },
+  {
+   "word": "pacchetto",
+   "start": 62.79,
+   "end": 63.09
+  },
+  {
+   "word": "base",
+   "start": 63.09,
+   "end": 63.37
+  },
+  {
+   "word": "a",
+   "start": 63.37,
+   "end": 63.55
+  },
+  {
+   "word": "5",
+   "start": 63.55,
+   "end": 63.79
+  },
+  {
+   "word": "moduli.",
+   "start": 63.79,
+   "end": 64.23
+  },
+  {
+   "word": "Lavoro",
+   "start": 64.63,
+   "end": 64.91
+  },
+  {
+   "word": "in",
+   "start": 64.91,
+   "end": 64.97
+  },
+  {
+   "word": "quota,",
+   "start": 64.97,
+   "end": 65.21
+  },
+  {
+   "word": "primo",
+   "start": 65.51,
+   "end": 65.69
+  },
+  {
+   "word": "soccorso,",
+   "start": 65.69,
+   "end": 66.25
+  },
+  {
+   "word": "movimentazione",
+   "start": 66.61,
+   "end": 67.17
+  },
+  {
+   "word": "dei",
+   "start": 67.17,
+   "end": 67.41
+  },
+  {
+   "word": "carichi,",
+   "start": 67.41,
+   "end": 67.79
+  },
+  {
+   "word": "antiincendio",
+   "start": 68.01,
+   "end": 68.75
+  },
+  {
+   "word": "e",
+   "start": 68.75,
+   "end": 69.29
+  },
+  {
+   "word": "per",
+   "start": 69.29,
+   "end": 69.45
+  },
+  {
+   "word": "chi",
+   "start": 69.45,
+   "end": 69.55
+  },
+  {
+   "word": "lavora",
+   "start": 69.55,
+   "end": 69.81
+  },
+  {
+   "word": "in",
+   "start": 69.81,
+   "end": 69.95
+  },
+  {
+   "word": "mare",
+   "start": 69.95,
+   "end": 70.11
+  },
+  {
+   "word": "la",
+   "start": 70.11,
+   "end": 70.39
+  },
+  {
+   "word": "sopravvivenza",
+   "start": 70.39,
+   "end": 70.99
+  },
+  {
+   "word": "in",
+   "start": 70.99,
+   "end": 71.13
+  },
+  {
+   "word": "acqua.",
+   "start": 71.13,
+   "end": 71.41
+  },
+  {
+   "word": "Chi",
+   "start": 71.93,
+   "end": 72.05
+  },
+  {
+   "word": "lavora",
+   "start": 72.05,
+   "end": 72.29
+  },
+  {
+   "word": "a",
+   "start": 72.29,
+   "end": 72.41
+  },
+  {
+   "word": "terra",
+   "start": 72.41,
+   "end": 72.61
+  },
+  {
+   "word": "ha",
+   "start": 72.61,
+   "end": 72.79
+  },
+  {
+   "word": "spesso",
+   "start": 72.79,
+   "end": 72.97
+  },
+  {
+   "word": "fa",
+   "start": 72.97,
+   "end": 73.19
+  },
+  {
+   "word": "solo",
+   "start": 73.19,
+   "end": 73.39
+  },
+  {
+   "word": "4",
+   "start": 73.39,
+   "end": 73.71
+  },
+  {
+   "word": "moduli.",
+   "start": 73.71,
+   "end": 74.17
+  },
+  {
+   "word": "Il",
+   "start": 75.03,
+   "end": 75.19
+  },
+  {
+   "word": "certificato",
+   "start": 75.19,
+   "end": 75.73
+  },
+  {
+   "word": "dura",
+   "start": 75.73,
+   "end": 75.93
+  },
+  {
+   "word": "due",
+   "start": 75.93,
+   "end": 76.19
+  },
+  {
+   "word": "anni,",
+   "start": 76.19,
+   "end": 76.49
+  },
+  {
+   "word": "poi",
+   "start": 76.71,
+   "end": 76.83
+  },
+  {
+   "word": "serve",
+   "start": 76.83,
+   "end": 77.09
+  },
+  {
+   "word": "un",
+   "start": 77.09,
+   "end": 77.27
+  },
+  {
+   "word": "aggiornamento.",
+   "start": 77.27,
+   "end": 77.81
+  },
+  {
+   "word": "Impari",
+   "start": 78.47,
+   "end": 79.03
+  },
+  {
+   "word": "ad",
+   "start": 79.03,
+   "end": 79.19
+  },
+  {
+   "word": "allacciare",
+   "start": 79.19,
+   "end": 79.57
+  },
+  {
+   "word": "l",
+   "start": 79.57,
+   "end": 79.73
+  },
+  {
+   "word": "'imbracatura",
+   "start": 79.73,
+   "end": 80.21
+  },
+  {
+   "word": "e",
+   "start": 80.21,
+   "end": 80.59
+  },
+  {
+   "word": "a",
+   "start": 80.59,
+   "end": 80.69
+  },
+  {
+   "word": "controllarla",
+   "start": 80.69,
+   "end": 81.21
+  },
+  {
+   "word": "due",
+   "start": 81.21,
+   "end": 81.55
+  },
+  {
+   "word": "volte.",
+   "start": 81.55,
+   "end": 81.95
+  },
+  {
+   "word": "Impari",
+   "start": 82.49,
+   "end": 82.85
+  },
+  {
+   "word": "che",
+   "start": 82.85,
+   "end": 82.99
+  },
+  {
+   "word": "in",
+   "start": 82.99,
+   "end": 83.09
+  },
+  {
+   "word": "quota",
+   "start": 83.09,
+   "end": 83.25
+  },
+  {
+   "word": "non",
+   "start": 83.25,
+   "end": 83.53
+  },
+  {
+   "word": "esistono",
+   "start": 83.53,
+   "end": 83.97
+  },
+  {
+   "word": "gesti",
+   "start": 83.97,
+   "end": 84.25
+  },
+  {
+   "word": "distratti.",
+   "start": 84.25,
+   "end": 84.75
+  },
+  {
+   "word": "Impari",
+   "start": 85.29,
+   "end": 85.69
+  },
+  {
+   "word": "a",
+   "start": 85.69,
+   "end": 85.85
+  },
+  {
+   "word": "scendere",
+   "start": 85.85,
+   "end": 86.23
+  },
+  {
+   "word": "da",
+   "start": 86.23,
+   "end": 86.35
+  },
+  {
+   "word": "una",
+   "start": 86.35,
+   "end": 86.49
+  },
+  {
+   "word": "torre",
+   "start": 86.49,
+   "end": 86.81
+  },
+  {
+   "word": "prima",
+   "start": 86.81,
+   "end": 87.09
+  },
+  {
+   "word": "ancora",
+   "start": 87.09,
+   "end": 87.39
+  },
+  {
+   "word": "di",
+   "start": 87.39,
+   "end": 87.53
+  },
+  {
+   "word": "salirci",
+   "start": 87.53,
+   "end": 87.95
+  },
+  {
+   "word": "davvero.",
+   "start": 87.95,
+   "end": 88.31
+  },
+  {
+   "word": "Impari",
+   "start": 88.91,
+   "end": 89.27
+  },
+  {
+   "word": "che",
+   "start": 89.27,
+   "end": 89.45
+  },
+  {
+   "word": "il",
+   "start": 89.45,
+   "end": 89.61
+  },
+  {
+   "word": "vento",
+   "start": 89.61,
+   "end": 89.99
+  },
+  {
+   "word": "non",
+   "start": 89.99,
+   "end": 90.33
+  },
+  {
+   "word": "è",
+   "start": 90.33,
+   "end": 90.47
+  },
+  {
+   "word": "un",
+   "start": 90.47,
+   "end": 90.59
+  },
+  {
+   "word": "'opinione.",
+   "start": 90.59,
+   "end": 90.99
+  },
+  {
+   "word": "Alcuni",
+   "start": 91.75,
+   "end": 92.09
+  },
+  {
+   "word": "scoprono",
+   "start": 92.09,
+   "end": 92.57
+  },
+  {
+   "word": "di",
+   "start": 92.57,
+   "end": 92.71
+  },
+  {
+   "word": "avere",
+   "start": 92.71,
+   "end": 92.91
+  },
+  {
+   "word": "paura",
+   "start": 92.91,
+   "end": 93.33
+  },
+  {
+   "word": "delle",
+   "start": 93.33,
+   "end": 93.53
+  },
+  {
+   "word": "altezze.",
+   "start": 93.53,
+   "end": 94.03
+  },
+  {
+   "word": "Altri",
+   "start": 94.47,
+   "end": 94.75
+  },
+  {
+   "word": "scoprono",
+   "start": 94.75,
+   "end": 95.21
+  },
+  {
+   "word": "che",
+   "start": 95.21,
+   "end": 95.31
+  },
+  {
+   "word": "la",
+   "start": 95.31,
+   "end": 95.43
+  },
+  {
+   "word": "paura",
+   "start": 95.43,
+   "end": 95.67
+  },
+  {
+   "word": "serve",
+   "start": 95.67,
+   "end": 96.07
+  },
+  {
+   "word": "se",
+   "start": 96.07,
+   "end": 96.35
+  },
+  {
+   "word": "la",
+   "start": 96.35,
+   "end": 96.49
+  },
+  {
+   "word": "sai",
+   "start": 96.49,
+   "end": 96.61
+  },
+  {
+   "word": "ascoltare.",
+   "start": 96.61,
+   "end": 97.13
+  },
+  {
+   "word": "Alcuni",
+   "start": 97.81,
+   "end": 98.17
+  },
+  {
+   "word": "mollano",
+   "start": 98.17,
+   "end": 98.55
+  },
+  {
+   "word": "durante",
+   "start": 98.55,
+   "end": 98.85
+  },
+  {
+   "word": "il",
+   "start": 98.85,
+   "end": 99.03
+  },
+  {
+   "word": "corso",
+   "start": 99.03,
+   "end": 99.35
+  },
+  {
+   "word": "e",
+   "start": 99.35,
+   "end": 99.77
+  },
+  {
+   "word": "nessuno",
+   "start": 99.77,
+   "end": 100.17
+  },
+  {
+   "word": "li",
+   "start": 100.17,
+   "end": 100.29
+  },
+  {
+   "word": "giudica,",
+   "start": 100.29,
+   "end": 100.67
+  },
+  {
+   "word": "perché",
+   "start": 101.05,
+   "end": 101.33
+  },
+  {
+   "word": "questo",
+   "start": 101.33,
+   "end": 101.61
+  },
+  {
+   "word": "lavoro",
+   "start": 101.61,
+   "end": 101.87
+  },
+  {
+   "word": "non",
+   "start": 101.87,
+   "end": 102.13
+  },
+  {
+   "word": "è",
+   "start": 102.13,
+   "end": 102.25
+  },
+  {
+   "word": "per",
+   "start": 102.25,
+   "end": 102.43
+  },
+  {
+   "word": "tutti.",
+   "start": 102.43,
+   "end": 102.63
+  },
+  {
+   "word": "E",
+   "start": 103.07,
+   "end": 103.23
+  },
+  {
+   "word": "va",
+   "start": 103.23,
+   "end": 103.31
+  },
+  {
+   "word": "bene",
+   "start": 103.31,
+   "end": 103.47
+  },
+  {
+   "word": "così.",
+   "start": 103.47,
+   "end": 103.65
+  },
+  {
+   "word": "Quando",
+   "start": 104.39,
+   "end": 104.65
+  },
+  {
+   "word": "finisci",
+   "start": 104.65,
+   "end": 105.01
+  },
+  {
+   "word": "il",
+   "start": 105.01,
+   "end": 105.09
+  },
+  {
+   "word": "corso",
+   "start": 105.09,
+   "end": 105.37
+  },
+  {
+   "word": "non",
+   "start": 105.37,
+   "end": 105.65
+  },
+  {
+   "word": "sei",
+   "start": 105.65,
+   "end": 105.89
+  },
+  {
+   "word": "ancora",
+   "start": 105.89,
+   "end": 106.21
+  },
+  {
+   "word": "un",
+   "start": 106.21,
+   "end": 106.41
+  },
+  {
+   "word": "tecnico.",
+   "start": 106.41,
+   "end": 106.81
+  },
+  {
+   "word": "Sei",
+   "start": 107.51,
+   "end": 107.77
+  },
+  {
+   "word": "qualcuno",
+   "start": 107.77,
+   "end": 108.21
+  },
+  {
+   "word": "che",
+   "start": 108.21,
+   "end": 108.43
+  },
+  {
+   "word": "ha",
+   "start": 108.43,
+   "end": 108.51
+  },
+  {
+   "word": "il",
+   "start": 108.51,
+   "end": 108.61
+  },
+  {
+   "word": "permesso",
+   "start": 108.61,
+   "end": 108.99
+  },
+  {
+   "word": "di",
+   "start": 108.99,
+   "end": 109.13
+  },
+  {
+   "word": "cominciare.",
+   "start": 109.13,
+   "end": 109.67
+  },
+  {
+   "word": "Poi",
+   "start": 110.41,
+   "end": 110.63
+  },
+  {
+   "word": "ti",
+   "start": 110.63,
+   "end": 110.87
+  },
+  {
+   "word": "dicono",
+   "start": 110.87,
+   "end": 111.11
+  },
+  {
+   "word": "dove",
+   "start": 111.11,
+   "end": 111.33
+  },
+  {
+   "word": "andrai",
+   "start": 111.33,
+   "end": 111.69
+  },
+  {
+   "word": "e",
+   "start": 111.69,
+   "end": 112.11
+  },
+  {
+   "word": "quasi",
+   "start": 112.11,
+   "end": 112.43
+  },
+  {
+   "word": "mai",
+   "start": 112.43,
+   "end": 112.69
+  },
+  {
+   "word": "è",
+   "start": 112.69,
+   "end": 112.95
+  },
+  {
+   "word": "dove",
+   "start": 112.95,
+   "end": 113.05
+  },
+  {
+   "word": "vorresti.",
+   "start": 113.05,
+   "end": 113.57
+  },
+  {
+   "word": "Spesso",
+   "start": 114.23,
+   "end": 114.61
+  },
+  {
+   "word": "è",
+   "start": 114.61,
+   "end": 114.79
+  },
+  {
+   "word": "un",
+   "start": 114.79,
+   "end": 114.95
+  },
+  {
+   "word": "parco",
+   "start": 114.95,
+   "end": 115.21
+  },
+  {
+   "word": "isolato,",
+   "start": 115.21,
+   "end": 115.65
+  },
+  {
+   "word": "lontano",
+   "start": 115.85,
+   "end": 116.17
+  },
+  {
+   "word": "da",
+   "start": 116.17,
+   "end": 116.35
+  },
+  {
+   "word": "tutto.",
+   "start": 116.35,
+   "end": 116.57
+  },
+  {
+   "word": "Collinare",
+   "start": 117.13,
+   "end": 117.65
+  },
+  {
+   "word": "in",
+   "start": 117.65,
+   "end": 118.03
+  },
+  {
+   "word": "mezzo",
+   "start": 118.03,
+   "end": 118.23
+  },
+  {
+   "word": "al",
+   "start": 118.23,
+   "end": 118.35
+  },
+  {
+   "word": "nulla",
+   "start": 118.35,
+   "end": 118.77
+  },
+  {
+   "word": "o",
+   "start": 118.77,
+   "end": 118.93
+  },
+  {
+   "word": "in",
+   "start": 118.93,
+   "end": 119.05
+  },
+  {
+   "word": "mare",
+   "start": 119.05,
+   "end": 119.15
+  },
+  {
+   "word": "aperto.",
+   "start": 119.15,
+   "end": 119.59
+  },
+  {
+   "word": "Affitti",
+   "start": 120.21,
+   "end": 120.51
+  },
+  {
+   "word": "una",
+   "start": 120.51,
+   "end": 120.65
+  },
+  {
+   "word": "stanza",
+   "start": 120.65,
+   "end": 121.03
+  },
+  {
+   "word": "e",
+   "start": 121.03,
+   "end": 121.39
+  },
+  {
+   "word": "conti",
+   "start": 121.39,
+   "end": 121.73
+  },
+  {
+   "word": "i",
+   "start": 121.73,
+   "end": 121.81
+  },
+  {
+   "word": "giorni",
+   "start": 121.81,
+   "end": 122.15
+  },
+  {
+   "word": "prima",
+   "start": 122.15,
+   "end": 122.37
+  },
+  {
+   "word": "di",
+   "start": 122.37,
+   "end": 122.53
+  },
+  {
+   "word": "tornare",
+   "start": 122.53,
+   "end": 122.87
+  },
+  {
+   "word": "a",
+   "start": 122.87,
+   "end": 122.97
+  },
+  {
+   "word": "casa.",
+   "start": 122.97,
+   "end": 123.23
+  },
+  {
+   "word": "La",
+   "start": 123.69,
+   "end": 123.85
+  },
+  {
+   "word": "famiglia",
+   "start": 123.85,
+   "end": 124.37
+  },
+  {
+   "word": "ti",
+   "start": 124.37,
+   "end": 124.57
+  },
+  {
+   "word": "aspetta",
+   "start": 124.57,
+   "end": 125.19
+  },
+  {
+   "word": "e",
+   "start": 125.19,
+   "end": 125.63
+  },
+  {
+   "word": "tu",
+   "start": 125.63,
+   "end": 125.77
+  },
+  {
+   "word": "impari",
+   "start": 125.77,
+   "end": 126.09
+  },
+  {
+   "word": "a",
+   "start": 126.09,
+   "end": 126.23
+  },
+  {
+   "word": "telefonare",
+   "start": 126.23,
+   "end": 126.69
+  },
+  {
+   "word": "la",
+   "start": 126.69,
+   "end": 126.83
+  },
+  {
+   "word": "sera.",
+   "start": 126.83,
+   "end": 127.07
+  },
+  {
+   "word": "È",
+   "start": 127.59,
+   "end": 127.69
+  },
+  {
+   "word": "il",
+   "start": 127.69,
+   "end": 127.85
+  },
+  {
+   "word": "prezzo",
+   "start": 127.85,
+   "end": 128.15
+  },
+  {
+   "word": "d",
+   "start": 128.15,
+   "end": 128.29
+  },
+  {
+   "word": "'ingresso",
+   "start": 128.29,
+   "end": 128.67
+  },
+  {
+   "word": "e",
+   "start": 128.67,
+   "end": 129.11
+  },
+  {
+   "word": "lo",
+   "start": 129.11,
+   "end": 129.23
+  },
+  {
+   "word": "paghi",
+   "start": 129.23,
+   "end": 129.47
+  },
+  {
+   "word": "tu.",
+   "start": 129.47,
+   "end": 129.63
+  },
+  {
+   "word": "Lo",
+   "start": 130.17,
+   "end": 130.47
+  },
+  {
+   "word": "stipendio",
+   "start": 130.47,
+   "end": 130.93
+  },
+  {
+   "word": "dipende",
+   "start": 130.93,
+   "end": 131.31
+  },
+  {
+   "word": "dal",
+   "start": 131.31,
+   "end": 131.51
+  },
+  {
+   "word": "contratto,",
+   "start": 131.51,
+   "end": 132.11
+  },
+  {
+   "word": "dall",
+   "start": 132.31,
+   "end": 132.49
+  },
+  {
+   "word": "'azienda",
+   "start": 132.49,
+   "end": 132.91
+  },
+  {
+   "word": "e",
+   "start": 132.91,
+   "end": 133.29
+  },
+  {
+   "word": "dal",
+   "start": 133.29,
+   "end": 133.47
+  },
+  {
+   "word": "paese.",
+   "start": 133.47,
+   "end": 133.77
+  },
+  {
+   "word": "Una",
+   "start": 134.27,
+   "end": 134.47
+  },
+  {
+   "word": "cifra",
+   "start": 134.47,
+   "end": 134.79
+  },
+  {
+   "word": "precisa",
+   "start": 134.79,
+   "end": 135.21
+  },
+  {
+   "word": "qui",
+   "start": 135.21,
+   "end": 135.57
+  },
+  {
+   "word": "non",
+   "start": 135.57,
+   "end": 135.89
+  },
+  {
+   "word": "te",
+   "start": 135.89,
+   "end": 136.03
+  },
+  {
+   "word": "la",
+   "start": 136.03,
+   "end": 136.13
+  },
+  {
+   "word": "diamo.",
+   "start": 136.13,
+   "end": 136.51
+  },
+  {
+   "word": "Cambia",
+   "start": 136.79,
+   "end": 137.07
+  },
+  {
+   "word": "molto.",
+   "start": 137.07,
+   "end": 137.35
+  },
+  {
+   "word": "Ma",
+   "start": 137.85,
+   "end": 138.01
+  },
+  {
+   "word": "una",
+   "start": 138.01,
+   "end": 138.19
+  },
+  {
+   "word": "cosa",
+   "start": 138.19,
+   "end": 138.51
+  },
+  {
+   "word": "è",
+   "start": 138.51,
+   "end": 138.81
+  },
+  {
+   "word": "certa.",
+   "start": 138.81,
+   "end": 139.21
+  },
+  {
+   "word": "Non",
+   "start": 139.83,
+   "end": 139.91
+  },
+  {
+   "word": "entri",
+   "start": 139.91,
+   "end": 140.35
+  },
+  {
+   "word": "per",
+   "start": 140.35,
+   "end": 140.53
+  },
+  {
+   "word": "diventare",
+   "start": 140.53,
+   "end": 141.03
+  },
+  {
+   "word": "ricco.",
+   "start": 141.03,
+   "end": 141.47
+  },
+  {
+   "word": "Entri",
+   "start": 141.85,
+   "end": 142.19
+  },
+  {
+   "word": "perché",
+   "start": 142.19,
+   "end": 142.39
+  },
+  {
+   "word": "vuoi",
+   "start": 142.39,
+   "end": 142.65
+  },
+  {
+   "word": "un",
+   "start": 142.65,
+   "end": 142.77
+  },
+  {
+   "word": "lavoro",
+   "start": 142.77,
+   "end": 143.01
+  },
+  {
+   "word": "che",
+   "start": 143.01,
+   "end": 143.21
+  },
+  {
+   "word": "serve",
+   "start": 143.21,
+   "end": 143.43
+  },
+  {
+   "word": "a",
+   "start": 143.43,
+   "end": 143.55
+  },
+  {
+   "word": "qualcosa.",
+   "start": 143.55,
+   "end": 143.83
+  },
+  {
+   "word": "E",
+   "start": 144.81,
+   "end": 145.01
+  },
+  {
+   "word": "poi",
+   "start": 145.01,
+   "end": 145.23
+  },
+  {
+   "word": "arriva",
+   "start": 145.23,
+   "end": 145.59
+  },
+  {
+   "word": "la",
+   "start": 145.59,
+   "end": 145.73
+  },
+  {
+   "word": "prima",
+   "start": 145.73,
+   "end": 146.07
+  },
+  {
+   "word": "salita",
+   "start": 146.07,
+   "end": 146.47
+  },
+  {
+   "word": "vera,",
+   "start": 146.47,
+   "end": 146.89
+  },
+  {
+   "word": "livello",
+   "start": 147.17,
+   "end": 147.63
+  },
+  {
+   "word": "2,",
+   "start": 147.63,
+   "end": 147.95
+  },
+  {
+   "word": "tecnico",
+   "start": 148.41,
+   "end": 148.89
+  },
+  {
+   "word": "junior.",
+   "start": 148.89,
+   "end": 149.19
+  },
+  {
+   "word": "Ora",
+   "start": 149.95,
+   "end": 150.29
+  },
+  {
+   "word": "sei",
+   "start": 150.29,
+   "end": 150.47
+  },
+  {
+   "word": "tu",
+   "start": 150.47,
+   "end": 150.67
+  },
+  {
+   "word": "sulla",
+   "start": 150.67,
+   "end": 151.09
+  },
+  {
+   "word": "torre.",
+   "start": 151.09,
+   "end": 151.43
+  },
+  {
+   "word": "La",
+   "start": 151.95,
+   "end": 152.07
+  },
+  {
+   "word": "giornata",
+   "start": 152.07,
+   "end": 152.47
+  },
+  {
+   "word": "comincia",
+   "start": 152.47,
+   "end": 152.89
+  },
+  {
+   "word": "con",
+   "start": 152.89,
+   "end": 153.07
+  },
+  {
+   "word": "il",
+   "start": 153.07,
+   "end": 153.17
+  },
+  {
+   "word": "controllo",
+   "start": 153.17,
+   "end": 153.55
+  },
+  {
+   "word": "del",
+   "start": 153.55,
+   "end": 153.73
+  },
+  {
+   "word": "meteo.",
+   "start": 153.73,
+   "end": 154.07
+  },
+  {
+   "word": "Se",
+   "start": 154.51,
+   "end": 154.61
+  },
+  {
+   "word": "il",
+   "start": 154.61,
+   "end": 154.75
+  },
+  {
+   "word": "vento",
+   "start": 154.75,
+   "end": 154.97
+  },
+  {
+   "word": "è",
+   "start": 154.97,
+   "end": 155.03
+  },
+  {
+   "word": "troppo",
+   "start": 155.03,
+   "end": 155.25
+  },
+  {
+   "word": "forte",
+   "start": 155.25,
+   "end": 155.53
+  },
+  {
+   "word": "non",
+   "start": 155.53,
+   "end": 155.85
+  },
+  {
+   "word": "si",
+   "start": 155.85,
+   "end": 156.01
+  },
+  {
+   "word": "sale.",
+   "start": 156.01,
+   "end": 156.25
+  },
+  {
+   "word": "Aspettare",
+   "start": 156.79,
+   "end": 157.39
+  },
+  {
+   "word": "è",
+   "start": 157.39,
+   "end": 157.57
+  },
+  {
+   "word": "una",
+   "start": 157.57,
+   "end": 157.69
+  },
+  {
+   "word": "parte",
+   "start": 157.69,
+   "end": 157.93
+  },
+  {
+   "word": "enorme",
+   "start": 157.93,
+   "end": 158.31
+  },
+  {
+   "word": "del",
+   "start": 158.31,
+   "end": 158.59
+  },
+  {
+   "word": "mestiere.",
+   "start": 158.59,
+   "end": 158.97
+  },
+  {
+   "word": "Poi",
+   "start": 159.79,
+   "end": 160.15
+  },
+  {
+   "word": "si",
+   "start": 160.15,
+   "end": 160.27
+  },
+  {
+   "word": "prepara",
+   "start": 160.27,
+   "end": 160.61
+  },
+  {
+   "word": "l",
+   "start": 160.61,
+   "end": 160.73
+  },
+  {
+   "word": "'attrezzatura.",
+   "start": 160.73,
+   "end": 161.21
+  },
+  {
+   "word": "Si",
+   "start": 161.57,
+   "end": 161.61
+  },
+  {
+   "word": "controlla",
+   "start": 161.61,
+   "end": 161.95
+  },
+  {
+   "word": "due",
+   "start": 161.95,
+   "end": 162.13
+  },
+  {
+   "word": "volte,",
+   "start": 162.13,
+   "end": 162.41
+  },
+  {
+   "word": "si",
+   "start": 162.81,
+   "end": 162.85
+  },
+  {
+   "word": "controlla",
+   "start": 162.85,
+   "end": 163.25
+  },
+  {
+   "word": "ancora.",
+   "start": 163.25,
+   "end": 163.55
+  },
+  {
+   "word": "Si",
+   "start": 164.13,
+   "end": 164.29
+  },
+  {
+   "word": "sale",
+   "start": 164.29,
+   "end": 164.49
+  },
+  {
+   "word": "con",
+   "start": 164.49,
+   "end": 164.69
+  },
+  {
+   "word": "i",
+   "start": 164.69,
+   "end": 164.79
+  },
+  {
+   "word": "colleghi,",
+   "start": 164.79,
+   "end": 165.21
+  },
+  {
+   "word": "mai",
+   "start": 165.39,
+   "end": 165.53
+  },
+  {
+   "word": "da",
+   "start": 165.53,
+   "end": 165.65
+  },
+  {
+   "word": "soli.",
+   "start": 165.65,
+   "end": 165.95
+  },
+  {
+   "word": "Dentro",
+   "start": 166.65,
+   "end": 166.91
+  },
+  {
+   "word": "la",
+   "start": 166.91,
+   "end": 167.03
+  },
+  {
+   "word": "torre",
+   "start": 167.03,
+   "end": 167.31
+  },
+  {
+   "word": "c",
+   "start": 167.31,
+   "end": 167.45
+  },
+  {
+   "word": "'è",
+   "start": 167.45,
+   "end": 167.47
+  },
+  {
+   "word": "una",
+   "start": 167.47,
+   "end": 167.61
+  },
+  {
+   "word": "scala",
+   "start": 167.61,
+   "end": 167.85
+  },
+  {
+   "word": "stretta",
+   "start": 167.85,
+   "end": 168.35
+  },
+  {
+   "word": "e",
+   "start": 168.35,
+   "end": 168.59
+  },
+  {
+   "word": "il",
+   "start": 168.59,
+   "end": 168.75
+  },
+  {
+   "word": "rumore",
+   "start": 168.75,
+   "end": 168.99
+  },
+  {
+   "word": "dei",
+   "start": 168.99,
+   "end": 169.19
+  },
+  {
+   "word": "cavi.",
+   "start": 169.19,
+   "end": 169.61
+  },
+  {
+   "word": "In",
+   "start": 170.11,
+   "end": 170.25
+  },
+  {
+   "word": "cima",
+   "start": 170.25,
+   "end": 170.57
+  },
+  {
+   "word": "la",
+   "start": 170.57,
+   "end": 170.83
+  },
+  {
+   "word": "navicella",
+   "start": 170.83,
+   "end": 171.31
+  },
+  {
+   "word": "è",
+   "start": 171.31,
+   "end": 171.41
+  },
+  {
+   "word": "piena",
+   "start": 171.41,
+   "end": 171.79
+  },
+  {
+   "word": "di",
+   "start": 171.79,
+   "end": 171.89
+  },
+  {
+   "word": "macchinari.",
+   "start": 171.89,
+   "end": 172.43
+  },
+  {
+   "word": "Il",
+   "start": 172.89,
+   "end": 173.01
+  },
+  {
+   "word": "generatore,",
+   "start": 173.01,
+   "end": 173.59
+  },
+  {
+   "word": "il",
+   "start": 173.85,
+   "end": 173.93
+  },
+  {
+   "word": "moltiplicatore,",
+   "start": 173.93,
+   "end": 174.65
+  },
+  {
+   "word": "i",
+   "start": 174.89,
+   "end": 174.95
+  },
+  {
+   "word": "freni,",
+   "start": 174.95,
+   "end": 175.35
+  },
+  {
+   "word": "i",
+   "start": 175.57,
+   "end": 175.67
+  },
+  {
+   "word": "sistemi",
+   "start": 175.67,
+   "end": 176.01
+  },
+  {
+   "word": "idraulici.",
+   "start": 176.01,
+   "end": 176.57
+  },
+  {
+   "word": "Impari",
+   "start": 177.23,
+   "end": 177.59
+  },
+  {
+   "word": "cosa",
+   "start": 177.59,
+   "end": 177.79
+  },
+  {
+   "word": "ascoltare",
+   "start": 177.79,
+   "end": 178.37
+  },
+  {
+   "word": "e",
+   "start": 178.37,
+   "end": 178.67
+  },
+  {
+   "word": "cosa",
+   "start": 178.67,
+   "end": 178.91
+  },
+  {
+   "word": "guardare.",
+   "start": 178.91,
+   "end": 179.39
+  },
+  {
+   "word": "Impari",
+   "start": 179.93,
+   "end": 180.29
+  },
+  {
+   "word": "a",
+   "start": 180.29,
+   "end": 180.43
+  },
+  {
+   "word": "riconoscere",
+   "start": 180.43,
+   "end": 180.93
+  },
+  {
+   "word": "il",
+   "start": 180.93,
+   "end": 181.09
+  },
+  {
+   "word": "rumore",
+   "start": 181.09,
+   "end": 181.35
+  },
+  {
+   "word": "di",
+   "start": 181.35,
+   "end": 181.49
+  },
+  {
+   "word": "una",
+   "start": 181.49,
+   "end": 181.63
+  },
+  {
+   "word": "cosa",
+   "start": 181.63,
+   "end": 181.83
+  },
+  {
+   "word": "che",
+   "start": 181.83,
+   "end": 181.97
+  },
+  {
+   "word": "non",
+   "start": 181.97,
+   "end": 182.15
+  },
+  {
+   "word": "va.",
+   "start": 182.15,
+   "end": 182.33
+  },
+  {
+   "word": "Il",
+   "start": 183.15,
+   "end": 183.35
+  },
+  {
+   "word": "lavoro",
+   "start": 183.35,
+   "end": 183.47
+  },
+  {
+   "word": "è",
+   "start": 183.47,
+   "end": 183.65
+  },
+  {
+   "word": "fatto",
+   "start": 183.65,
+   "end": 183.79
+  },
+  {
+   "word": "di",
+   "start": 183.79,
+   "end": 183.97
+  },
+  {
+   "word": "controlli,",
+   "start": 183.97,
+   "end": 184.53
+  },
+  {
+   "word": "di",
+   "start": 184.53,
+   "end": 184.89
+  },
+  {
+   "word": "manutenzione,",
+   "start": 184.89,
+   "end": 185.59
+  },
+  {
+   "word": "di",
+   "start": 185.83,
+   "end": 185.93
+  },
+  {
+   "word": "piccole",
+   "start": 185.93,
+   "end": 186.27
+  },
+  {
+   "word": "riparazioni.",
+   "start": 186.27,
+   "end": 186.91
+  },
+  {
+   "word": "Si",
+   "start": 187.51,
+   "end": 187.59
+  },
+  {
+   "word": "cambiano",
+   "start": 187.59,
+   "end": 187.93
+  },
+  {
+   "word": "olio,",
+   "start": 187.93,
+   "end": 188.31
+  },
+  {
+   "word": "filtri,",
+   "start": 188.51,
+   "end": 188.87
+  },
+  {
+   "word": "bulloni.",
+   "start": 188.99,
+   "end": 189.43
+  },
+  {
+   "word": "Si",
+   "start": 189.85,
+   "end": 189.95
+  },
+  {
+   "word": "stringe,",
+   "start": 189.95,
+   "end": 190.39
+  },
+  {
+   "word": "si",
+   "start": 190.65,
+   "end": 190.77
+  },
+  {
+   "word": "verifica,",
+   "start": 190.77,
+   "end": 191.23
+  },
+  {
+   "word": "si",
+   "start": 191.47,
+   "end": 191.59
+  },
+  {
+   "word": "annota.",
+   "start": 191.59,
+   "end": 191.99
+  },
+  {
+   "word": "Ogni",
+   "start": 192.57,
+   "end": 192.87
+  },
+  {
+   "word": "gesto",
+   "start": 192.87,
+   "end": 193.27
+  },
+  {
+   "word": "va",
+   "start": 193.27,
+   "end": 193.37
+  },
+  {
+   "word": "scritto,",
+   "start": 193.37,
+   "end": 193.79
+  },
+  {
+   "word": "perché",
+   "start": 193.91,
+   "end": 194.23
+  },
+  {
+   "word": "nessuno",
+   "start": 194.23,
+   "end": 194.69
+  },
+  {
+   "word": "ricordi",
+   "start": 194.69,
+   "end": 195.11
+  },
+  {
+   "word": "a",
+   "start": 195.11,
+   "end": 195.17
+  },
+  {
+   "word": "memoria.",
+   "start": 195.17,
+   "end": 195.53
+  },
+  {
+   "word": "Si",
+   "start": 196.43,
+   "end": 196.61
+  },
+  {
+   "word": "lavora",
+   "start": 196.61,
+   "end": 196.89
+  },
+  {
+   "word": "all",
+   "start": 196.89,
+   "end": 197.05
+  },
+  {
+   "word": "'aperto,",
+   "start": 197.05,
+   "end": 197.41
+  },
+  {
+   "word": "anche",
+   "start": 197.67,
+   "end": 197.91
+  },
+  {
+   "word": "con",
+   "start": 197.91,
+   "end": 198.09
+  },
+  {
+   "word": "il",
+   "start": 198.09,
+   "end": 198.25
+  },
+  {
+   "word": "freddo",
+   "start": 198.25,
+   "end": 198.59
+  },
+  {
+   "word": "e",
+   "start": 198.59,
+   "end": 198.69
+  },
+  {
+   "word": "con",
+   "start": 198.69,
+   "end": 198.83
+  },
+  {
+   "word": "il",
+   "start": 198.83,
+   "end": 198.97
+  },
+  {
+   "word": "caldo.",
+   "start": 198.97,
+   "end": 199.29
+  },
+  {
+   "word": "D",
+   "start": 199.71,
+   "end": 199.77
+  },
+  {
+   "word": "'inverno",
+   "start": 199.77,
+   "end": 200.15
+  },
+  {
+   "word": "le",
+   "start": 200.15,
+   "end": 200.23
+  },
+  {
+   "word": "mani",
+   "start": 200.23,
+   "end": 200.45
+  },
+  {
+   "word": "si",
+   "start": 200.45,
+   "end": 200.57
+  },
+  {
+   "word": "congelano.",
+   "start": 200.57,
+   "end": 201.17
+  },
+  {
+   "word": "D",
+   "start": 201.45,
+   "end": 201.53
+  },
+  {
+   "word": "'estate",
+   "start": 201.53,
+   "end": 201.81
+  },
+  {
+   "word": "il",
+   "start": 201.81,
+   "end": 202.11
+  },
+  {
+   "word": "sole",
+   "start": 202.11,
+   "end": 202.35
+  },
+  {
+   "word": "picchia.",
+   "start": 202.35,
+   "end": 202.91
+  },
+  {
+   "word": "Il",
+   "start": 203.49,
+   "end": 203.63
+  },
+  {
+   "word": "corpo",
+   "start": 203.63,
+   "end": 203.85
+  },
+  {
+   "word": "lavora",
+   "start": 203.85,
+   "end": 204.23
+  },
+  {
+   "word": "in",
+   "start": 204.23,
+   "end": 204.35
+  },
+  {
+   "word": "posizioni",
+   "start": 204.35,
+   "end": 204.81
+  },
+  {
+   "word": "scomode.",
+   "start": 204.81,
+   "end": 205.27
+  },
+  {
+   "word": "Praccia",
+   "start": 205.69,
+   "end": 206.05
+  },
+  {
+   "word": "in",
+   "start": 206.05,
+   "end": 206.15
+  },
+  {
+   "word": "alto,",
+   "start": 206.15,
+   "end": 206.43
+  },
+  {
+   "word": "ginocchia",
+   "start": 206.69,
+   "end": 207.01
+  },
+  {
+   "word": "piegate.",
+   "start": 207.01,
+   "end": 207.39
+  },
+  {
+   "word": "La",
+   "start": 208.13,
+   "end": 208.27
+  },
+  {
+   "word": "torre",
+   "start": 208.27,
+   "end": 208.49
+  },
+  {
+   "word": "è",
+   "start": 208.49,
+   "end": 208.65
+  },
+  {
+   "word": "alta",
+   "start": 208.65,
+   "end": 208.91
+  },
+  {
+   "word": "e",
+   "start": 208.91,
+   "end": 209.37
+  },
+  {
+   "word": "ogni",
+   "start": 209.37,
+   "end": 209.59
+  },
+  {
+   "word": "salita",
+   "start": 209.59,
+   "end": 210.01
+  },
+  {
+   "word": "costa",
+   "start": 210.01,
+   "end": 210.35
+  },
+  {
+   "word": "fatica.",
+   "start": 210.35,
+   "end": 210.69
+  },
+  {
+   "word": "Alcune",
+   "start": 211.55,
+   "end": 211.91
+  },
+  {
+   "word": "giornate",
+   "start": 211.91,
+   "end": 212.31
+  },
+  {
+   "word": "sono",
+   "start": 212.31,
+   "end": 212.55
+  },
+  {
+   "word": "lunghe",
+   "start": 212.55,
+   "end": 212.93
+  },
+  {
+   "word": "e",
+   "start": 212.93,
+   "end": 213.27
+  },
+  {
+   "word": "il",
+   "start": 213.27,
+   "end": 213.43
+  },
+  {
+   "word": "meteo",
+   "start": 213.43,
+   "end": 213.73
+  },
+  {
+   "word": "decide",
+   "start": 213.73,
+   "end": 214.05
+  },
+  {
+   "word": "quando",
+   "start": 214.05,
+   "end": 214.27
+  },
+  {
+   "word": "finiscono.",
+   "start": 214.27,
+   "end": 214.81
+  },
+  {
+   "word": "Ma",
+   "start": 215.49,
+   "end": 215.89
+  },
+  {
+   "word": "c",
+   "start": 215.89,
+   "end": 216.09
+  },
+  {
+   "word": "'è",
+   "start": 216.09,
+   "end": 216.15
+  },
+  {
+   "word": "un",
+   "start": 216.15,
+   "end": 216.25
+  },
+  {
+   "word": "momento",
+   "start": 216.25,
+   "end": 216.53
+  },
+  {
+   "word": "che",
+   "start": 216.53,
+   "end": 216.77
+  },
+  {
+   "word": "ripaga",
+   "start": 216.77,
+   "end": 217.05
+  },
+  {
+   "word": "tutto.",
+   "start": 217.05,
+   "end": 217.37
+  },
+  {
+   "word": "Quando",
+   "start": 218.01,
+   "end": 218.25
+  },
+  {
+   "word": "arrivi",
+   "start": 218.25,
+   "end": 218.57
+  },
+  {
+   "word": "in",
+   "start": 218.57,
+   "end": 218.71
+  },
+  {
+   "word": "cima",
+   "start": 218.71,
+   "end": 219.05
+  },
+  {
+   "word": "e",
+   "start": 219.05,
+   "end": 219.45
+  },
+  {
+   "word": "il",
+   "start": 219.45,
+   "end": 219.61
+  },
+  {
+   "word": "mondo",
+   "start": 219.61,
+   "end": 219.77
+  },
+  {
+   "word": "sotto",
+   "start": 219.77,
+   "end": 220.05
+  },
+  {
+   "word": "è",
+   "start": 220.05,
+   "end": 220.21
+  },
+  {
+   "word": "piccolissimo,",
+   "start": 220.21,
+   "end": 220.97
+  },
+  {
+   "word": "il",
+   "start": 221.63,
+   "end": 221.77
+  },
+  {
+   "word": "vento",
+   "start": 221.77,
+   "end": 222.05
+  },
+  {
+   "word": "ti",
+   "start": 222.05,
+   "end": 222.15
+  },
+  {
+   "word": "passa",
+   "start": 222.15,
+   "end": 222.31
+  },
+  {
+   "word": "accanto",
+   "start": 222.31,
+   "end": 222.83
+  },
+  {
+   "word": "e",
+   "start": 222.83,
+   "end": 223.25
+  },
+  {
+   "word": "le",
+   "start": 223.25,
+   "end": 223.37
+  },
+  {
+   "word": "palle",
+   "start": 223.37,
+   "end": 223.57
+  },
+  {
+   "word": "girano",
+   "start": 223.57,
+   "end": 223.93
+  },
+  {
+   "word": "a",
+   "start": 223.93,
+   "end": 224.09
+  },
+  {
+   "word": "pochi",
+   "start": 224.09,
+   "end": 224.31
+  },
+  {
+   "word": "passi.",
+   "start": 224.31,
+   "end": 224.75
+  },
+  {
+   "word": "Per",
+   "start": 225.27,
+   "end": 225.41
+  },
+  {
+   "word": "qualche",
+   "start": 225.41,
+   "end": 225.83
+  },
+  {
+   "word": "secondo",
+   "start": 225.83,
+   "end": 226.37
+  },
+  {
+   "word": "sei",
+   "start": 226.37,
+   "end": 226.89
+  },
+  {
+   "word": "sopra",
+   "start": 226.89,
+   "end": 227.33
+  },
+  {
+   "word": "a",
+   "start": 227.33,
+   "end": 227.47
+  },
+  {
+   "word": "tutto.",
+   "start": 227.47,
+   "end": 227.71
+  },
+  {
+   "word": "Poi",
+   "start": 228.73,
+   "end": 229.01
+  },
+  {
+   "word": "torni",
+   "start": 229.01,
+   "end": 229.29
+  },
+  {
+   "word": "al",
+   "start": 229.29,
+   "end": 229.39
+  },
+  {
+   "word": "lavoro,",
+   "start": 229.39,
+   "end": 229.63
+  },
+  {
+   "word": "perché",
+   "start": 230.01,
+   "end": 230.15
+  },
+  {
+   "word": "la",
+   "start": 230.15,
+   "end": 230.29
+  },
+  {
+   "word": "manutenzione",
+   "start": 230.29,
+   "end": 230.81
+  },
+  {
+   "word": "non",
+   "start": 230.81,
+   "end": 231.03
+  },
+  {
+   "word": "aspetta.",
+   "start": 231.03,
+   "end": 231.47
+  },
+  {
+   "word": "Con",
+   "start": 232.39,
+   "end": 232.63
+  },
+  {
+   "word": "il",
+   "start": 232.63,
+   "end": 232.81
+  },
+  {
+   "word": "tempo",
+   "start": 232.81,
+   "end": 233.09
+  },
+  {
+   "word": "impari",
+   "start": 233.09,
+   "end": 233.63
+  },
+  {
+   "word": "a",
+   "start": 233.63,
+   "end": 233.79
+  },
+  {
+   "word": "fidarti",
+   "start": 233.79,
+   "end": 234.15
+  },
+  {
+   "word": "dei",
+   "start": 234.15,
+   "end": 234.37
+  },
+  {
+   "word": "colleghi,",
+   "start": 234.37,
+   "end": 234.87
+  },
+  {
+   "word": "perché",
+   "start": 235.25,
+   "end": 235.49
+  },
+  {
+   "word": "in",
+   "start": 235.49,
+   "end": 235.67
+  },
+  {
+   "word": "quota",
+   "start": 235.67,
+   "end": 235.93
+  },
+  {
+   "word": "la",
+   "start": 235.93,
+   "end": 236.43
+  },
+  {
+   "word": "fiducia",
+   "start": 236.43,
+   "end": 236.81
+  },
+  {
+   "word": "non",
+   "start": 236.81,
+   "end": 236.99
+  },
+  {
+   "word": "è",
+   "start": 236.99,
+   "end": 237.11
+  },
+  {
+   "word": "una",
+   "start": 237.11,
+   "end": 237.31
+  },
+  {
+   "word": "parola,",
+   "start": 237.31,
+   "end": 237.69
+  },
+  {
+   "word": "è",
+   "start": 237.69,
+   "end": 238.25
+  },
+  {
+   "word": "una",
+   "start": 238.25,
+   "end": 238.41
+  },
+  {
+   "word": "corda,",
+   "start": 238.41,
+   "end": 238.87
+  },
+  {
+   "word": "un",
+   "start": 239.13,
+   "end": 239.25
+  },
+  {
+   "word": "moschettone,",
+   "start": 239.25,
+   "end": 239.83
+  },
+  {
+   "word": "una",
+   "start": 240.29,
+   "end": 240.47
+  },
+  {
+   "word": "voce",
+   "start": 240.47,
+   "end": 240.75
+  },
+  {
+   "word": "che",
+   "start": 240.75,
+   "end": 240.89
+  },
+  {
+   "word": "dice",
+   "start": 240.89,
+   "end": 241.13
+  },
+  {
+   "word": "sono",
+   "start": 241.13,
+   "end": 241.71
+  },
+  {
+   "word": "qui.",
+   "start": 241.71,
+   "end": 241.97
+  },
+  {
+   "word": "La",
+   "start": 242.97,
+   "end": 243.17
+  },
+  {
+   "word": "sera",
+   "start": 243.17,
+   "end": 243.35
+  },
+  {
+   "word": "si",
+   "start": 243.35,
+   "end": 243.55
+  },
+  {
+   "word": "torna",
+   "start": 243.55,
+   "end": 243.81
+  },
+  {
+   "word": "alla",
+   "start": 243.81,
+   "end": 243.95
+  },
+  {
+   "word": "base,",
+   "start": 243.95,
+   "end": 244.23
+  },
+  {
+   "word": "stanchi,",
+   "start": 244.55,
+   "end": 245.11
+  },
+  {
+   "word": "con",
+   "start": 245.33,
+   "end": 245.41
+  },
+  {
+   "word": "la",
+   "start": 245.41,
+   "end": 245.53
+  },
+  {
+   "word": "pelle",
+   "start": 245.53,
+   "end": 245.71
+  },
+  {
+   "word": "segnata",
+   "start": 245.71,
+   "end": 246.09
+  },
+  {
+   "word": "dal",
+   "start": 246.09,
+   "end": 246.27
+  },
+  {
+   "word": "vento.",
+   "start": 246.27,
+   "end": 246.67
+  },
+  {
+   "word": "Si",
+   "start": 247.15,
+   "end": 247.21
+  },
+  {
+   "word": "mangia",
+   "start": 247.21,
+   "end": 247.47
+  },
+  {
+   "word": "insieme,",
+   "start": 247.47,
+   "end": 247.91
+  },
+  {
+   "word": "si",
+   "start": 248.25,
+   "end": 248.35
+  },
+  {
+   "word": "parla",
+   "start": 248.35,
+   "end": 248.59
+  },
+  {
+   "word": "poco,",
+   "start": 248.59,
+   "end": 248.87
+  },
+  {
+   "word": "si",
+   "start": 249.25,
+   "end": 249.33
+  },
+  {
+   "word": "dorme",
+   "start": 249.33,
+   "end": 249.61
+  },
+  {
+   "word": "presto.",
+   "start": 249.61,
+   "end": 250.15
+  },
+  {
+   "word": "Il",
+   "start": 250.67,
+   "end": 250.79
+  },
+  {
+   "word": "giorno",
+   "start": 250.79,
+   "end": 250.99
+  },
+  {
+   "word": "dopo,",
+   "start": 250.99,
+   "end": 251.31
+  },
+  {
+   "word": "di",
+   "start": 251.55,
+   "end": 251.77
+  },
+  {
+   "word": "nuovo.",
+   "start": 251.77,
+   "end": 251.97
+  },
+  {
+   "word": "Gli",
+   "start": 252.75,
+   "end": 252.95
+  },
+  {
+   "word": "amici",
+   "start": 252.95,
+   "end": 253.25
+  },
+  {
+   "word": "ti",
+   "start": 253.25,
+   "end": 253.49
+  },
+  {
+   "word": "invitano",
+   "start": 253.49,
+   "end": 253.97
+  },
+  {
+   "word": "e",
+   "start": 253.97,
+   "end": 254.35
+  },
+  {
+   "word": "tu",
+   "start": 254.35,
+   "end": 254.57
+  },
+  {
+   "word": "spesso",
+   "start": 254.57,
+   "end": 254.99
+  },
+  {
+   "word": "devi",
+   "start": 254.99,
+   "end": 255.21
+  },
+  {
+   "word": "dire",
+   "start": 255.21,
+   "end": 255.41
+  },
+  {
+   "word": "di",
+   "start": 255.41,
+   "end": 255.55
+  },
+  {
+   "word": "no.",
+   "start": 255.55,
+   "end": 255.71
+  },
+  {
+   "word": "La",
+   "start": 256.17,
+   "end": 256.31
+  },
+  {
+   "word": "domenica",
+   "start": 256.31,
+   "end": 256.75
+  },
+  {
+   "word": "a",
+   "start": 256.75,
+   "end": 256.89
+  },
+  {
+   "word": "volte",
+   "start": 256.89,
+   "end": 257.01
+  },
+  {
+   "word": "sei",
+   "start": 257.01,
+   "end": 257.37
+  },
+  {
+   "word": "di",
+   "start": 257.37,
+   "end": 257.51
+  },
+  {
+   "word": "turno.",
+   "start": 257.51,
+   "end": 257.91
+  },
+  {
+   "word": "Il",
+   "start": 258.61,
+   "end": 258.75
+  },
+  {
+   "word": "corpo",
+   "start": 258.75,
+   "end": 259.05
+  },
+  {
+   "word": "si",
+   "start": 259.05,
+   "end": 259.55
+  },
+  {
+   "word": "sente,",
+   "start": 259.55,
+   "end": 259.99
+  },
+  {
+   "word": "dopo",
+   "start": 260.33,
+   "end": 260.61
+  },
+  {
+   "word": "anni",
+   "start": 260.61,
+   "end": 260.91
+  },
+  {
+   "word": "di",
+   "start": 260.91,
+   "end": 261.05
+  },
+  {
+   "word": "salite",
+   "start": 261.05,
+   "end": 261.47
+  },
+  {
+   "word": "e",
+   "start": 261.47,
+   "end": 261.75
+  },
+  {
+   "word": "di",
+   "start": 261.75,
+   "end": 261.87
+  },
+  {
+   "word": "freddo.",
+   "start": 261.87,
+   "end": 262.27
+  },
+  {
+   "word": "La",
+   "start": 262.93,
+   "end": 263.19
+  },
+  {
+   "word": "mente",
+   "start": 263.19,
+   "end": 263.45
+  },
+  {
+   "word": "si",
+   "start": 263.45,
+   "end": 263.81
+  },
+  {
+   "word": "sente",
+   "start": 263.81,
+   "end": 264.09
+  },
+  {
+   "word": "di",
+   "start": 264.09,
+   "end": 264.25
+  },
+  {
+   "word": "più,",
+   "start": 264.25,
+   "end": 264.51
+  },
+  {
+   "word": "dopo",
+   "start": 264.51,
+   "end": 265.05
+  },
+  {
+   "word": "certe",
+   "start": 265.05,
+   "end": 265.39
+  },
+  {
+   "word": "giornate.",
+   "start": 265.39,
+   "end": 265.89
+  },
+  {
+   "word": "Chiedere",
+   "start": 266.47,
+   "end": 266.71
+  },
+  {
+   "word": "aiuto",
+   "start": 266.71,
+   "end": 267.05
+  },
+  {
+   "word": "non",
+   "start": 267.05,
+   "end": 267.39
+  },
+  {
+   "word": "è",
+   "start": 267.39,
+   "end": 267.55
+  },
+  {
+   "word": "sempre",
+   "start": 267.55,
+   "end": 267.77
+  },
+  {
+   "word": "facile,",
+   "start": 267.77,
+   "end": 268.19
+  },
+  {
+   "word": "ma",
+   "start": 268.41,
+   "end": 268.61
+  },
+  {
+   "word": "è",
+   "start": 268.61,
+   "end": 268.75
+  },
+  {
+   "word": "più",
+   "start": 268.75,
+   "end": 268.93
+  },
+  {
+   "word": "umano",
+   "start": 268.93,
+   "end": 269.23
+  },
+  {
+   "word": "di",
+   "start": 269.23,
+   "end": 269.39
+  },
+  {
+   "word": "quanto",
+   "start": 269.39,
+   "end": 269.53
+  },
+  {
+   "word": "sembri.",
+   "start": 269.53,
+   "end": 270.05
+  },
+  {
+   "word": "E",
+   "start": 270.71,
+   "end": 270.93
+  },
+  {
+   "word": "poi",
+   "start": 270.93,
+   "end": 271.17
+  },
+  {
+   "word": "c",
+   "start": 271.17,
+   "end": 271.35
+  },
+  {
+   "word": "'è",
+   "start": 271.35,
+   "end": 271.41
+  },
+  {
+   "word": "l",
+   "start": 271.41,
+   "end": 271.57
+  },
+  {
+   "word": "'altra",
+   "start": 271.57,
+   "end": 271.75
+  },
+  {
+   "word": "faccia,",
+   "start": 271.75,
+   "end": 272.23
+  },
+  {
+   "word": "quella",
+   "start": 272.57,
+   "end": 272.71
+  },
+  {
+   "word": "che",
+   "start": 272.71,
+   "end": 272.87
+  },
+  {
+   "word": "ripaga",
+   "start": 272.87,
+   "end": 273.19
+  },
+  {
+   "word": "di",
+   "start": 273.19,
+   "end": 273.43
+  },
+  {
+   "word": "tutto.",
+   "start": 273.43,
+   "end": 273.81
+  },
+  {
+   "word": "Una",
+   "start": 274.45,
+   "end": 274.61
+  },
+  {
+   "word": "turbina",
+   "start": 274.61,
+   "end": 274.97
+  },
+  {
+   "word": "che",
+   "start": 274.97,
+   "end": 275.11
+  },
+  {
+   "word": "ricomincia",
+   "start": 275.11,
+   "end": 275.59
+  },
+  {
+   "word": "a",
+   "start": 275.59,
+   "end": 275.71
+  },
+  {
+   "word": "girare",
+   "start": 275.71,
+   "end": 276.07
+  },
+  {
+   "word": "dopo",
+   "start": 276.07,
+   "end": 276.35
+  },
+  {
+   "word": "il",
+   "start": 276.35,
+   "end": 276.55
+  },
+  {
+   "word": "tuo",
+   "start": 276.55,
+   "end": 276.69
+  },
+  {
+   "word": "intervento,",
+   "start": 276.69,
+   "end": 277.41
+  },
+  {
+   "word": "la",
+   "start": 277.99,
+   "end": 278.09
+  },
+  {
+   "word": "sensazione",
+   "start": 278.09,
+   "end": 278.57
+  },
+  {
+   "word": "di",
+   "start": 278.57,
+   "end": 278.73
+  },
+  {
+   "word": "aver",
+   "start": 278.73,
+   "end": 278.81
+  },
+  {
+   "word": "dato",
+   "start": 278.81,
+   "end": 279.01
+  },
+  {
+   "word": "energia",
+   "start": 279.01,
+   "end": 279.29
+  },
+  {
+   "word": "a",
+   "start": 279.29,
+   "end": 279.65
+  },
+  {
+   "word": "qualcuno",
+   "start": 279.65,
+   "end": 280.01
+  },
+  {
+   "word": "che",
+   "start": 280.01,
+   "end": 280.15
+  },
+  {
+   "word": "non",
+   "start": 280.15,
+   "end": 280.27
+  },
+  {
+   "word": "conoscerà",
+   "start": 280.27,
+   "end": 280.87
+  },
+  {
+   "word": "in",
+   "start": 280.87,
+   "end": 280.97
+  },
+  {
+   "word": "mai.",
+   "start": 280.97,
+   "end": 281.19
+  },
+  {
+   "word": "Livello",
+   "start": 282.05,
+   "end": 282.45
+  },
+  {
+   "word": "tre,",
+   "start": 282.45,
+   "end": 282.65
+  },
+  {
+   "word": "tecnico",
+   "start": 283.13,
+   "end": 283.55
+  },
+  {
+   "word": "specializzato.",
+   "start": 283.55,
+   "end": 284.31
+  },
+  {
+   "word": "Dopo",
+   "start": 284.95,
+   "end": 285.31
+  },
+  {
+   "word": "qualche",
+   "start": 285.31,
+   "end": 285.57
+  },
+  {
+   "word": "anno",
+   "start": 285.57,
+   "end": 285.87
+  },
+  {
+   "word": "puoi",
+   "start": 285.87,
+   "end": 286.21
+  },
+  {
+   "word": "scegliere",
+   "start": 286.21,
+   "end": 286.65
+  },
+  {
+   "word": "di",
+   "start": 286.65,
+   "end": 286.75
+  },
+  {
+   "word": "non",
+   "start": 286.75,
+   "end": 286.87
+  },
+  {
+   "word": "fare",
+   "start": 286.87,
+   "end": 287.07
+  },
+  {
+   "word": "solo",
+   "start": 287.07,
+   "end": 287.31
+  },
+  {
+   "word": "il",
+   "start": 287.31,
+   "end": 287.45
+  },
+  {
+   "word": "generico.",
+   "start": 287.45,
+   "end": 287.89
+  },
+  {
+   "word": "Ci",
+   "start": 288.31,
+   "end": 288.43
+  },
+  {
+   "word": "sono",
+   "start": 288.43,
+   "end": 288.59
+  },
+  {
+   "word": "parti",
+   "start": 288.59,
+   "end": 288.79
+  },
+  {
+   "word": "della",
+   "start": 288.79,
+   "end": 289.05
+  },
+  {
+   "word": "turbina",
+   "start": 289.05,
+   "end": 289.45
+  },
+  {
+   "word": "che",
+   "start": 289.45,
+   "end": 289.61
+  },
+  {
+   "word": "richiedono",
+   "start": 289.61,
+   "end": 289.99
+  },
+  {
+   "word": "competenze",
+   "start": 289.99,
+   "end": 290.69
+  },
+  {
+   "word": "particolari.",
+   "start": 290.69,
+   "end": 291.33
+  },
+  {
+   "word": "Le",
+   "start": 291.99,
+   "end": 292.19
+  },
+  {
+   "word": "palle,",
+   "start": 292.19,
+   "end": 292.49
+  },
+  {
+   "word": "per",
+   "start": 292.73,
+   "end": 292.79
+  },
+  {
+   "word": "esempio,",
+   "start": 292.79,
+   "end": 293.09
+  },
+  {
+   "word": "con",
+   "start": 293.09,
+   "end": 293.57
+  },
+  {
+   "word": "le",
+   "start": 293.57,
+   "end": 293.71
+  },
+  {
+   "word": "loro",
+   "start": 293.71,
+   "end": 293.85
+  },
+  {
+   "word": "riparazioni",
+   "start": 293.85,
+   "end": 294.47
+  },
+  {
+   "word": "in",
+   "start": 294.47,
+   "end": 294.69
+  },
+  {
+   "word": "corda,",
+   "start": 294.69,
+   "end": 295.03
+  },
+  {
+   "word": "si",
+   "start": 295.37,
+   "end": 295.53
+  },
+  {
+   "word": "lavora",
+   "start": 295.53,
+   "end": 295.83
+  },
+  {
+   "word": "appesi",
+   "start": 295.83,
+   "end": 296.45
+  },
+  {
+   "word": "a",
+   "start": 296.45,
+   "end": 296.73
+  },
+  {
+   "word": "decine",
+   "start": 296.73,
+   "end": 297.07
+  },
+  {
+   "word": "di",
+   "start": 297.07,
+   "end": 297.23
+  },
+  {
+   "word": "metri",
+   "start": 297.23,
+   "end": 297.55
+  },
+  {
+   "word": "con",
+   "start": 297.55,
+   "end": 297.71
+  },
+  {
+   "word": "attrezzi",
+   "start": 297.71,
+   "end": 298.25
+  },
+  {
+   "word": "e",
+   "start": 298.25,
+   "end": 298.39
+  },
+  {
+   "word": "resine.",
+   "start": 298.39,
+   "end": 298.75
+  },
+  {
+   "word": "Servono",
+   "start": 299.25,
+   "end": 299.65
+  },
+  {
+   "word": "pazienza,",
+   "start": 299.65,
+   "end": 300.41
+  },
+  {
+   "word": "equilibrio",
+   "start": 300.77,
+   "end": 301.37
+  },
+  {
+   "word": "e",
+   "start": 301.37,
+   "end": 301.73
+  },
+  {
+   "word": "una",
+   "start": 301.73,
+   "end": 301.85
+  },
+  {
+   "word": "testa",
+   "start": 301.85,
+   "end": 302.13
+  },
+  {
+   "word": "particolare.",
+   "start": 302.13,
+   "end": 302.65
+  },
+  {
+   "word": "Poi",
+   "start": 303.37,
+   "end": 303.47
+  },
+  {
+   "word": "c",
+   "start": 303.47,
+   "end": 303.59
+  },
+  {
+   "word": "'è",
+   "start": 303.59,
+   "end": 303.61
+  },
+  {
+   "word": "la",
+   "start": 303.61,
+   "end": 303.69
+  },
+  {
+   "word": "parte",
+   "start": 303.69,
+   "end": 303.87
+  },
+  {
+   "word": "elettrica,",
+   "start": 303.87,
+   "end": 304.37
+  },
+  {
+   "word": "con",
+   "start": 304.57,
+   "end": 304.77
+  },
+  {
+   "word": "il",
+   "start": 304.77,
+   "end": 304.95
+  },
+  {
+   "word": "generatore,",
+   "start": 304.95,
+   "end": 305.49
+  },
+  {
+   "word": "i",
+   "start": 305.81,
+   "end": 305.85
+  },
+  {
+   "word": "convertitori,",
+   "start": 305.85,
+   "end": 306.61
+  },
+  {
+   "word": "i",
+   "start": 306.77,
+   "end": 306.77
+  },
+  {
+   "word": "quadri.",
+   "start": 306.77,
+   "end": 307.09
+  },
+  {
+   "word": "Qui",
+   "start": 307.81,
+   "end": 307.97
+  },
+  {
+   "word": "servono",
+   "start": 307.97,
+   "end": 308.43
+  },
+  {
+   "word": "formazioni",
+   "start": 308.43,
+   "end": 308.99
+  },
+  {
+   "word": "specifiche",
+   "start": 308.99,
+   "end": 309.73
+  },
+  {
+   "word": "e",
+   "start": 309.73,
+   "end": 310.01
+  },
+  {
+   "word": "molta",
+   "start": 310.01,
+   "end": 310.43
+  },
+  {
+   "word": "attenzione.",
+   "start": 310.43,
+   "end": 311.07
+  },
+  {
+   "word": "Un",
+   "start": 311.63,
+   "end": 311.73
+  },
+  {
+   "word": "errore",
+   "start": 311.73,
+   "end": 312.07
+  },
+  {
+   "word": "con",
+   "start": 312.07,
+   "end": 312.21
+  },
+  {
+   "word": "l",
+   "start": 312.21,
+   "end": 312.35
+  },
+  {
+   "word": "'elettricità",
+   "start": 312.35,
+   "end": 312.87
+  },
+  {
+   "word": "non",
+   "start": 312.87,
+   "end": 313.13
+  },
+  {
+   "word": "perdona.",
+   "start": 313.13,
+   "end": 313.57
+  },
+  {
+   "word": "C",
+   "start": 314.25,
+   "end": 314.51
+  },
+  {
+   "word": "'è",
+   "start": 314.51,
+   "end": 314.55
+  },
+  {
+   "word": "la",
+   "start": 314.55,
+   "end": 314.65
+  },
+  {
+   "word": "parte",
+   "start": 314.65,
+   "end": 314.87
+  },
+  {
+   "word": "meccanica,",
+   "start": 314.87,
+   "end": 315.45
+  },
+  {
+   "word": "con",
+   "start": 315.59,
+   "end": 315.83
+  },
+  {
+   "word": "il",
+   "start": 315.83,
+   "end": 315.97
+  },
+  {
+   "word": "moltiplicatore",
+   "start": 315.97,
+   "end": 316.65
+  },
+  {
+   "word": "e",
+   "start": 316.65,
+   "end": 316.85
+  },
+  {
+   "word": "i",
+   "start": 316.85,
+   "end": 316.85
+  },
+  {
+   "word": "cuscinetti.",
+   "start": 316.85,
+   "end": 317.45
+  },
+  {
+   "word": "Sono",
+   "start": 317.45,
+   "end": 317.89
+  },
+  {
+   "word": "pezzi",
+   "start": 317.89,
+   "end": 318.29
+  },
+  {
+   "word": "enormi",
+   "start": 318.29,
+   "end": 319.13
+  },
+  {
+   "word": "e",
+   "start": 319.13,
+   "end": 319.45
+  },
+  {
+   "word": "pesanti",
+   "start": 319.45,
+   "end": 320.01
+  },
+  {
+   "word": "e",
+   "start": 320.01,
+   "end": 320.75
+  },
+  {
+   "word": "delicati.",
+   "start": 320.75,
+   "end": 321.25
+  },
+  {
+   "word": "C",
+   "start": 321.85,
+   "end": 322.01
+  },
+  {
+   "word": "'è",
+   "start": 322.01,
+   "end": 322.05
+  },
+  {
+   "word": "la",
+   "start": 322.05,
+   "end": 322.13
+  },
+  {
+   "word": "parte",
+   "start": 322.13,
+   "end": 322.33
+  },
+  {
+   "word": "indraulica,",
+   "start": 322.33,
+   "end": 322.87
+  },
+  {
+   "word": "con",
+   "start": 323.03,
+   "end": 323.23
+  },
+  {
+   "word": "i",
+   "start": 323.23,
+   "end": 323.35
+  },
+  {
+   "word": "freni",
+   "start": 323.35,
+   "end": 323.67
+  },
+  {
+   "word": "e",
+   "start": 323.67,
+   "end": 323.77
+  },
+  {
+   "word": "i",
+   "start": 323.77,
+   "end": 323.85
+  },
+  {
+   "word": "sistemi",
+   "start": 323.85,
+   "end": 324.15
+  },
+  {
+   "word": "di",
+   "start": 324.15,
+   "end": 324.29
+  },
+  {
+   "word": "orientamento.",
+   "start": 324.29,
+   "end": 324.87
+  },
+  {
+   "word": "E",
+   "start": 325.35,
+   "end": 325.65
+  },
+  {
+   "word": "c",
+   "start": 325.65,
+   "end": 325.77
+  },
+  {
+   "word": "'è",
+   "start": 325.77,
+   "end": 325.79
+  },
+  {
+   "word": "la",
+   "start": 325.79,
+   "end": 325.89
+  },
+  {
+   "word": "parte",
+   "start": 325.89,
+   "end": 326.07
+  },
+  {
+   "word": "dei",
+   "start": 326.07,
+   "end": 326.31
+  },
+  {
+   "word": "sistemi",
+   "start": 326.31,
+   "end": 326.71
+  },
+  {
+   "word": "di",
+   "start": 326.71,
+   "end": 326.85
+  },
+  {
+   "word": "controllo,",
+   "start": 326.85,
+   "end": 327.41
+  },
+  {
+   "word": "che",
+   "start": 327.49,
+   "end": 327.73
+  },
+  {
+   "word": "parlano",
+   "start": 327.73,
+   "end": 328.17
+  },
+  {
+   "word": "con",
+   "start": 328.17,
+   "end": 328.31
+  },
+  {
+   "word": "la",
+   "start": 328.31,
+   "end": 328.45
+  },
+  {
+   "word": "turbina.",
+   "start": 328.45,
+   "end": 328.81
+  },
+  {
+   "word": "Alcuni",
+   "start": 329.55,
+   "end": 329.85
+  },
+  {
+   "word": "tecnici",
+   "start": 329.85,
+   "end": 330.33
+  },
+  {
+   "word": "lavorano",
+   "start": 330.33,
+   "end": 330.69
+  },
+  {
+   "word": "in",
+   "start": 330.69,
+   "end": 330.83
+  },
+  {
+   "word": "mare,",
+   "start": 330.83,
+   "end": 331.01
+  },
+  {
+   "word": "su",
+   "start": 331.35,
+   "end": 331.43
+  },
+  {
+   "word": "parchi",
+   "start": 331.43,
+   "end": 331.77
+  },
+  {
+   "word": "off",
+   "start": 331.77,
+   "end": 331.93
+  },
+  {
+   "word": "shore.",
+   "start": 331.93,
+   "end": 332.19
+  },
+  {
+   "word": "Lì",
+   "start": 332.69,
+   "end": 332.87
+  },
+  {
+   "word": "si",
+   "start": 332.87,
+   "end": 333.03
+  },
+  {
+   "word": "arriva",
+   "start": 333.03,
+   "end": 333.27
+  },
+  {
+   "word": "con",
+   "start": 333.27,
+   "end": 333.43
+  },
+  {
+   "word": "una",
+   "start": 333.43,
+   "end": 333.59
+  },
+  {
+   "word": "barca",
+   "start": 333.59,
+   "end": 333.97
+  },
+  {
+   "word": "o",
+   "start": 333.97,
+   "end": 334.27
+  },
+  {
+   "word": "con",
+   "start": 334.27,
+   "end": 334.43
+  },
+  {
+   "word": "un",
+   "start": 334.43,
+   "end": 334.55
+  },
+  {
+   "word": "elicottero.",
+   "start": 334.55,
+   "end": 335.21
+  },
+  {
+   "word": "Si",
+   "start": 335.55,
+   "end": 335.69
+  },
+  {
+   "word": "resta",
+   "start": 335.69,
+   "end": 335.93
+  },
+  {
+   "word": "a",
+   "start": 335.93,
+   "end": 336.07
+  },
+  {
+   "word": "bordo",
+   "start": 336.07,
+   "end": 336.27
+  },
+  {
+   "word": "per",
+   "start": 336.27,
+   "end": 336.45
+  },
+  {
+   "word": "periodi",
+   "start": 336.45,
+   "end": 336.77
+  },
+  {
+   "word": "più",
+   "start": 336.77,
+   "end": 336.93
+  },
+  {
+   "word": "lunghi,",
+   "start": 336.93,
+   "end": 337.31
+  },
+  {
+   "word": "a",
+   "start": 337.47,
+   "end": 337.57
+  },
+  {
+   "word": "rotazione.",
+   "start": 337.57,
+   "end": 338.01
+  },
+  {
+   "word": "Il",
+   "start": 338.77,
+   "end": 338.95
+  },
+  {
+   "word": "mare",
+   "start": 338.95,
+   "end": 339.13
+  },
+  {
+   "word": "cambia",
+   "start": 339.13,
+   "end": 339.51
+  },
+  {
+   "word": "tutto.",
+   "start": 339.51,
+   "end": 339.81
+  },
+  {
+   "word": "Il",
+   "start": 340.45,
+   "end": 340.63
+  },
+  {
+   "word": "vento,",
+   "start": 340.63,
+   "end": 341.11
+  },
+  {
+   "word": "le",
+   "start": 341.17,
+   "end": 341.23
+  },
+  {
+   "word": "onde,",
+   "start": 341.23,
+   "end": 341.57
+  },
+  {
+   "word": "la",
+   "start": 341.67,
+   "end": 341.77
+  },
+  {
+   "word": "logistica.",
+   "start": 341.77,
+   "end": 342.45
+  },
+  {
+   "word": "Per",
+   "start": 343.09,
+   "end": 343.21
+  },
+  {
+   "word": "questo",
+   "start": 343.21,
+   "end": 343.47
+  },
+  {
+   "word": "serve",
+   "start": 343.47,
+   "end": 343.73
+  },
+  {
+   "word": "anche",
+   "start": 343.73,
+   "end": 344.13
+  },
+  {
+   "word": "la",
+   "start": 344.13,
+   "end": 344.29
+  },
+  {
+   "word": "formazione",
+   "start": 344.29,
+   "end": 344.75
+  },
+  {
+   "word": "per",
+   "start": 344.75,
+   "end": 344.95
+  },
+  {
+   "word": "la",
+   "start": 344.95,
+   "end": 345.07
+  },
+  {
+   "word": "sopravvivenza",
+   "start": 345.07,
+   "end": 345.65
+  },
+  {
+   "word": "in",
+   "start": 345.65,
+   "end": 345.79
+  },
+  {
+   "word": "acqua.",
+   "start": 345.79,
+   "end": 346.07
+  },
+  {
+   "word": "Non",
+   "start": 346.53,
+   "end": 346.71
+  },
+  {
+   "word": "basta",
+   "start": 346.71,
+   "end": 346.89
+  },
+  {
+   "word": "il",
+   "start": 346.89,
+   "end": 347.07
+  },
+  {
+   "word": "coraggio.",
+   "start": 347.07,
+   "end": 347.41
+  },
+  {
+   "word": "Servono",
+   "start": 347.79,
+   "end": 348.07
+  },
+  {
+   "word": "preparazione,",
+   "start": 348.07,
+   "end": 348.71
+  },
+  {
+   "word": "pazienza,",
+   "start": 349.09,
+   "end": 349.51
+  },
+  {
+   "word": "sangue",
+   "start": 349.99,
+   "end": 350.21
+  },
+  {
+   "word": "freddo.",
+   "start": 350.21,
+   "end": 350.55
+  },
+  {
+   "word": "Molte",
+   "start": 351.29,
+   "end": 351.63
+  },
+  {
+   "word": "specialità",
+   "start": 351.63,
+   "end": 352.17
+  },
+  {
+   "word": "richiedono",
+   "start": 352.17,
+   "end": 352.65
+  },
+  {
+   "word": "anni,",
+   "start": 352.65,
+   "end": 353.15
+  },
+  {
+   "word": "e",
+   "start": 353.45,
+   "end": 353.61
+  },
+  {
+   "word": "non",
+   "start": 353.61,
+   "end": 353.69
+  },
+  {
+   "word": "tutti",
+   "start": 353.69,
+   "end": 353.93
+  },
+  {
+   "word": "ce",
+   "start": 353.93,
+   "end": 354.11
+  },
+  {
+   "word": "la",
+   "start": 354.11,
+   "end": 354.19
+  },
+  {
+   "word": "fanno.",
+   "start": 354.19,
+   "end": 354.43
+  },
+  {
+   "word": "Chi",
+   "start": 355.15,
+   "end": 355.33
+  },
+  {
+   "word": "ci",
+   "start": 355.33,
+   "end": 355.45
+  },
+  {
+   "word": "riesce,",
+   "start": 355.45,
+   "end": 355.91
+  },
+  {
+   "word": "però,",
+   "start": 356.05,
+   "end": 356.23
+  },
+  {
+   "word": "diventa",
+   "start": 356.51,
+   "end": 356.79
+  },
+  {
+   "word": "quello",
+   "start": 356.79,
+   "end": 357.05
+  },
+  {
+   "word": "che",
+   "start": 357.05,
+   "end": 357.27
+  },
+  {
+   "word": "chiamano",
+   "start": 357.27,
+   "end": 357.63
+  },
+  {
+   "word": "quando",
+   "start": 357.63,
+   "end": 357.79
+  },
+  {
+   "word": "c",
+   "start": 357.79,
+   "end": 357.97
+  },
+  {
+   "word": "'è",
+   "start": 357.97,
+   "end": 357.97
+  },
+  {
+   "word": "un",
+   "start": 357.97,
+   "end": 358.09
+  },
+  {
+   "word": "gasto",
+   "start": 358.09,
+   "end": 358.37
+  },
+  {
+   "word": "serio.",
+   "start": 358.37,
+   "end": 358.65
+  },
+  {
+   "word": "Interbiene",
+   "start": 359.21,
+   "end": 359.69
+  },
+  {
+   "word": "dove",
+   "start": 359.69,
+   "end": 359.89
+  },
+  {
+   "word": "il",
+   "start": 359.89,
+   "end": 360.05
+  },
+  {
+   "word": "problema",
+   "start": 360.05,
+   "end": 360.31
+  },
+  {
+   "word": "non",
+   "start": 360.31,
+   "end": 360.59
+  },
+  {
+   "word": "è",
+   "start": 360.59,
+   "end": 360.71
+  },
+  {
+   "word": "ovvio,",
+   "start": 360.71,
+   "end": 361.05
+  },
+  {
+   "word": "legge",
+   "start": 361.45,
+   "end": 361.69
+  },
+  {
+   "word": "i",
+   "start": 361.69,
+   "end": 361.81
+  },
+  {
+   "word": "dati,",
+   "start": 361.81,
+   "end": 362.15
+  },
+  {
+   "word": "ascolta",
+   "start": 362.25,
+   "end": 362.55
+  },
+  {
+   "word": "i",
+   "start": 362.55,
+   "end": 362.63
+  },
+  {
+   "word": "rumori,",
+   "start": 362.63,
+   "end": 362.95
+  },
+  {
+   "word": "segue",
+   "start": 363.21,
+   "end": 363.45
+  },
+  {
+   "word": "il",
+   "start": 363.45,
+   "end": 363.67
+  },
+  {
+   "word": "filo",
+   "start": 363.67,
+   "end": 363.91
+  },
+  {
+   "word": "dell",
+   "start": 363.91,
+   "end": 364.07
+  },
+  {
+   "word": "'errore.",
+   "start": 364.07,
+   "end": 364.45
+  },
+  {
+   "word": "E",
+   "start": 365.21,
+   "end": 365.31
+  },
+  {
+   "word": "torna",
+   "start": 365.31,
+   "end": 365.59
+  },
+  {
+   "word": "a",
+   "start": 365.59,
+   "end": 365.71
+  },
+  {
+   "word": "casa",
+   "start": 365.71,
+   "end": 365.95
+  },
+  {
+   "word": "con",
+   "start": 365.95,
+   "end": 366.19
+  },
+  {
+   "word": "storie",
+   "start": 366.19,
+   "end": 366.57
+  },
+  {
+   "word": "che",
+   "start": 366.57,
+   "end": 366.69
+  },
+  {
+   "word": "non",
+   "start": 366.69,
+   "end": 366.87
+  },
+  {
+   "word": "puoi",
+   "start": 366.87,
+   "end": 367.11
+  },
+  {
+   "word": "raccontare",
+   "start": 367.11,
+   "end": 367.53
+  },
+  {
+   "word": "a",
+   "start": 367.53,
+   "end": 367.65
+  },
+  {
+   "word": "cena.",
+   "start": 367.65,
+   "end": 367.83
+  },
+  {
+   "word": "Per",
+   "start": 368.71,
+   "end": 368.85
+  },
+  {
+   "word": "questo",
+   "start": 368.85,
+   "end": 369.11
+  },
+  {
+   "word": "la",
+   "start": 369.11,
+   "end": 369.25
+  },
+  {
+   "word": "specializzazione",
+   "start": 369.25,
+   "end": 369.97
+  },
+  {
+   "word": "non",
+   "start": 369.97,
+   "end": 370.25
+  },
+  {
+   "word": "è",
+   "start": 370.25,
+   "end": 370.39
+  },
+  {
+   "word": "un",
+   "start": 370.39,
+   "end": 370.49
+  },
+  {
+   "word": "premio,",
+   "start": 370.49,
+   "end": 370.85
+  },
+  {
+   "word": "è",
+   "start": 370.85,
+   "end": 371.15
+  },
+  {
+   "word": "una",
+   "start": 371.15,
+   "end": 371.31
+  },
+  {
+   "word": "responsabilità.",
+   "start": 371.31,
+   "end": 372.21
+  },
+  {
+   "word": "Si",
+   "start": 372.71,
+   "end": 372.87
+  },
+  {
+   "word": "continua",
+   "start": 372.87,
+   "end": 373.19
+  },
+  {
+   "word": "a",
+   "start": 373.19,
+   "end": 373.37
+  },
+  {
+   "word": "studiare,",
+   "start": 373.37,
+   "end": 373.77
+  },
+  {
+   "word": "ad",
+   "start": 373.99,
+   "end": 374.09
+  },
+  {
+   "word": "allenarsi,",
+   "start": 374.09,
+   "end": 374.65
+  },
+  {
+   "word": "a",
+   "start": 374.89,
+   "end": 374.97
+  },
+  {
+   "word": "rinnovare",
+   "start": 374.97,
+   "end": 375.37
+  },
+  {
+   "word": "i",
+   "start": 375.37,
+   "end": 375.49
+  },
+  {
+   "word": "certificati.",
+   "start": 375.49,
+   "end": 376.09
+  },
+  {
+   "word": "Perché",
+   "start": 376.83,
+   "end": 376.83
+  },
+  {
+   "word": "ogni",
+   "start": 376.83,
+   "end": 377.47
+  },
+  {
+   "word": "due",
+   "start": 377.47,
+   "end": 377.71
+  },
+  {
+   "word": "anni",
+   "start": 377.71,
+   "end": 378.09
+  },
+  {
+   "word": "la",
+   "start": 378.09,
+   "end": 378.39
+  },
+  {
+   "word": "sicurezza",
+   "start": 378.39,
+   "end": 378.99
+  },
+  {
+   "word": "si",
+   "start": 378.99,
+   "end": 379.27
+  },
+  {
+   "word": "rinnova.",
+   "start": 379.27,
+   "end": 379.79
+  },
+  {
+   "word": "Perché",
+   "start": 380.33,
+   "end": 380.57
+  },
+  {
+   "word": "in",
+   "start": 380.57,
+   "end": 380.73
+  },
+  {
+   "word": "questo",
+   "start": 380.73,
+   "end": 381.01
+  },
+  {
+   "word": "lavoro",
+   "start": 381.01,
+   "end": 381.35
+  },
+  {
+   "word": "ci",
+   "start": 381.35,
+   "end": 381.59
+  },
+  {
+   "word": "si",
+   "start": 381.59,
+   "end": 381.71
+  },
+  {
+   "word": "prepara",
+   "start": 381.71,
+   "end": 382.09
+  },
+  {
+   "word": "ciò",
+   "start": 382.09,
+   "end": 382.37
+  },
+  {
+   "word": "che",
+   "start": 382.37,
+   "end": 382.45
+  },
+  {
+   "word": "si",
+   "start": 382.45,
+   "end": 382.57
+  },
+  {
+   "word": "spera",
+   "start": 382.57,
+   "end": 382.85
+  },
+  {
+   "word": "di",
+   "start": 382.85,
+   "end": 382.95
+  },
+  {
+   "word": "non",
+   "start": 382.95,
+   "end": 383.21
+  },
+  {
+   "word": "vedere",
+   "start": 383.21,
+   "end": 383.51
+  },
+  {
+   "word": "mai.",
+   "start": 383.51,
+   "end": 383.97
+  },
+  {
+   "word": "Iscriviti",
+   "start": 384.61,
+   "end": 385.11
+  },
+  {
+   "word": "al",
+   "start": 385.11,
+   "end": 385.25
+  },
+  {
+   "word": "canale.",
+   "start": 385.25,
+   "end": 385.55
+  },
+  {
+   "word": "Ogni",
+   "start": 385.85,
+   "end": 386.11
+  },
+  {
+   "word": "video",
+   "start": 386.11,
+   "end": 386.35
+  },
+  {
+   "word": "racconta",
+   "start": 386.35,
+   "end": 386.83
+  },
+  {
+   "word": "un",
+   "start": 386.83,
+   "end": 387.03
+  },
+  {
+   "word": "lavoro",
+   "start": 387.03,
+   "end": 387.37
+  },
+  {
+   "word": "un",
+   "start": 387.37,
+   "end": 387.71
+  },
+  {
+   "word": "livello",
+   "start": 387.71,
+   "end": 388.01
+  },
+  {
+   "word": "alla",
+   "start": 388.01,
+   "end": 388.13
+  },
+  {
+   "word": "volta.",
+   "start": 388.13,
+   "end": 388.35
+  },
+  {
+   "word": "Livello",
+   "start": 389.29,
+   "end": 389.65
+  },
+  {
+   "word": "quattro,",
+   "start": 389.65,
+   "end": 390.05
+  },
+  {
+   "word": "capo",
+   "start": 390.47,
+   "end": 390.75
+  },
+  {
+   "word": "squadra.",
+   "start": 390.75,
+   "end": 391.15
+  },
+  {
+   "word": "Con",
+   "start": 391.73,
+   "end": 391.99
+  },
+  {
+   "word": "gli",
+   "start": 391.99,
+   "end": 392.15
+  },
+  {
+   "word": "anni",
+   "start": 392.15,
+   "end": 392.31
+  },
+  {
+   "word": "la",
+   "start": 392.31,
+   "end": 392.57
+  },
+  {
+   "word": "responsabilità",
+   "start": 392.57,
+   "end": 393.31
+  },
+  {
+   "word": "cambia",
+   "start": 393.31,
+   "end": 393.71
+  },
+  {
+   "word": "peso.",
+   "start": 393.71,
+   "end": 393.95
+  },
+  {
+   "word": "Non",
+   "start": 394.35,
+   "end": 394.49
+  },
+  {
+   "word": "sei",
+   "start": 394.49,
+   "end": 394.63
+  },
+  {
+   "word": "più",
+   "start": 394.63,
+   "end": 394.87
+  },
+  {
+   "word": "solo",
+   "start": 394.87,
+   "end": 395.15
+  },
+  {
+   "word": "uno",
+   "start": 395.15,
+   "end": 395.33
+  },
+  {
+   "word": "che",
+   "start": 395.33,
+   "end": 395.49
+  },
+  {
+   "word": "esegue,",
+   "start": 395.49,
+   "end": 395.85
+  },
+  {
+   "word": "sei",
+   "start": 396.11,
+   "end": 396.31
+  },
+  {
+   "word": "uno",
+   "start": 396.31,
+   "end": 396.47
+  },
+  {
+   "word": "che",
+   "start": 396.47,
+   "end": 396.61
+  },
+  {
+   "word": "guida.",
+   "start": 396.61,
+   "end": 396.99
+  },
+  {
+   "word": "Il",
+   "start": 397.63,
+   "end": 397.79
+  },
+  {
+   "word": "capo",
+   "start": 397.79,
+   "end": 398.03
+  },
+  {
+   "word": "squadra",
+   "start": 398.03,
+   "end": 398.39
+  },
+  {
+   "word": "decide",
+   "start": 398.39,
+   "end": 398.69
+  },
+  {
+   "word": "chi",
+   "start": 398.69,
+   "end": 398.99
+  },
+  {
+   "word": "sale",
+   "start": 398.99,
+   "end": 399.35
+  },
+  {
+   "word": "e",
+   "start": 399.35,
+   "end": 399.67
+  },
+  {
+   "word": "in",
+   "start": 399.67,
+   "end": 399.75
+  },
+  {
+   "word": "che",
+   "start": 399.75,
+   "end": 399.83
+  },
+  {
+   "word": "ordine.",
+   "start": 399.83,
+   "end": 400.17
+  },
+  {
+   "word": "Controlla",
+   "start": 400.17,
+   "end": 401.07
+  },
+  {
+   "word": "il",
+   "start": 401.07,
+   "end": 401.21
+  },
+  {
+   "word": "meteo,",
+   "start": 401.21,
+   "end": 401.55
+  },
+  {
+   "word": "il",
+   "start": 401.75,
+   "end": 401.83
+  },
+  {
+   "word": "piano",
+   "start": 401.83,
+   "end": 401.99
+  },
+  {
+   "word": "di",
+   "start": 401.99,
+   "end": 402.15
+  },
+  {
+   "word": "lavoro,",
+   "start": 402.15,
+   "end": 402.41
+  },
+  {
+   "word": "i",
+   "start": 402.81,
+   "end": 402.97
+  },
+  {
+   "word": "permessi.",
+   "start": 402.97,
+   "end": 403.49
+  },
+  {
+   "word": "Spiega",
+   "start": 403.91,
+   "end": 404.23
+  },
+  {
+   "word": "a",
+   "start": 404.23,
+   "end": 404.39
+  },
+  {
+   "word": "tutti",
+   "start": 404.39,
+   "end": 404.61
+  },
+  {
+   "word": "cosa",
+   "start": 404.61,
+   "end": 404.97
+  },
+  {
+   "word": "si",
+   "start": 404.97,
+   "end": 405.17
+  },
+  {
+   "word": "fa",
+   "start": 405.17,
+   "end": 405.37
+  },
+  {
+   "word": "e",
+   "start": 405.37,
+   "end": 405.69
+  },
+  {
+   "word": "cosa",
+   "start": 405.69,
+   "end": 405.85
+  },
+  {
+   "word": "non",
+   "start": 405.85,
+   "end": 406.01
+  },
+  {
+   "word": "si",
+   "start": 406.01,
+   "end": 406.11
+  },
+  {
+   "word": "fa.",
+   "start": 406.11,
+   "end": 406.31
+  },
+  {
+   "word": "Una",
+   "start": 406.75,
+   "end": 407.07
+  },
+  {
+   "word": "scelta",
+   "start": 407.07,
+   "end": 407.35
+  },
+  {
+   "word": "sbagliata",
+   "start": 407.35,
+   "end": 407.85
+  },
+  {
+   "word": "qui",
+   "start": 407.85,
+   "end": 408.21
+  },
+  {
+   "word": "la",
+   "start": 408.21,
+   "end": 408.49
+  },
+  {
+   "word": "pagano",
+   "start": 408.49,
+   "end": 408.75
+  },
+  {
+   "word": "gli",
+   "start": 408.75,
+   "end": 408.93
+  },
+  {
+   "word": "altri.",
+   "start": 408.93,
+   "end": 409.13
+  },
+  {
+   "word": "Una",
+   "start": 409.73,
+   "end": 409.93
+  },
+  {
+   "word": "scelta",
+   "start": 409.93,
+   "end": 410.21
+  },
+  {
+   "word": "giusta,",
+   "start": 410.21,
+   "end": 410.63
+  },
+  {
+   "word": "a",
+   "start": 410.89,
+   "end": 410.99
+  },
+  {
+   "word": "volte",
+   "start": 410.99,
+   "end": 411.25
+  },
+  {
+   "word": "non",
+   "start": 411.25,
+   "end": 411.65
+  },
+  {
+   "word": "la",
+   "start": 411.65,
+   "end": 411.77
+  },
+  {
+   "word": "noterà",
+   "start": 411.77,
+   "end": 412.09
+  },
+  {
+   "word": "nessuno.",
+   "start": 412.09,
+   "end": 412.55
+  },
+  {
+   "word": "Ma",
+   "start": 413.01,
+   "end": 413.19
+  },
+  {
+   "word": "tu",
+   "start": 413.19,
+   "end": 413.39
+  },
+  {
+   "word": "lo",
+   "start": 413.39,
+   "end": 413.53
+  },
+  {
+   "word": "sai,",
+   "start": 413.53,
+   "end": 413.75
+  },
+  {
+   "word": "e",
+   "start": 414.13,
+   "end": 414.21
+  },
+  {
+   "word": "tanto",
+   "start": 414.21,
+   "end": 414.41
+  },
+  {
+   "word": "basta.",
+   "start": 414.41,
+   "end": 414.65
+  },
+  {
+   "word": "Devi",
+   "start": 415.61,
+   "end": 416.01
+  },
+  {
+   "word": "mantenere",
+   "start": 416.01,
+   "end": 416.47
+  },
+  {
+   "word": "la",
+   "start": 416.47,
+   "end": 416.63
+  },
+  {
+   "word": "calma,",
+   "start": 416.63,
+   "end": 416.99
+  },
+  {
+   "word": "anche",
+   "start": 417.37,
+   "end": 417.59
+  },
+  {
+   "word": "quando",
+   "start": 417.59,
+   "end": 417.89
+  },
+  {
+   "word": "dentro",
+   "start": 417.89,
+   "end": 418.25
+  },
+  {
+   "word": "non",
+   "start": 418.25,
+   "end": 418.45
+  },
+  {
+   "word": "ce",
+   "start": 418.45,
+   "end": 418.63
+  },
+  {
+   "word": "l",
+   "start": 418.63,
+   "end": 418.71
+  },
+  {
+   "word": "'hai.",
+   "start": 418.71,
+   "end": 418.83
+  },
+  {
+   "word": "Devi",
+   "start": 419.35,
+   "end": 419.55
+  },
+  {
+   "word": "dare",
+   "start": 419.55,
+   "end": 419.73
+  },
+  {
+   "word": "ordini",
+   "start": 419.73,
+   "end": 419.99
+  },
+  {
+   "word": "chiari",
+   "start": 419.99,
+   "end": 420.43
+  },
+  {
+   "word": "senza",
+   "start": 420.43,
+   "end": 420.77
+  },
+  {
+   "word": "alzare",
+   "start": 420.77,
+   "end": 421.13
+  },
+  {
+   "word": "la",
+   "start": 421.13,
+   "end": 421.27
+  },
+  {
+   "word": "voce.",
+   "start": 421.27,
+   "end": 421.51
+  },
+  {
+   "word": "E",
+   "start": 422.17,
+   "end": 422.29
+  },
+  {
+   "word": "devi",
+   "start": 422.29,
+   "end": 422.45
+  },
+  {
+   "word": "ascoltare",
+   "start": 422.45,
+   "end": 422.87
+  },
+  {
+   "word": "chi",
+   "start": 422.87,
+   "end": 423.03
+  },
+  {
+   "word": "hai",
+   "start": 423.03,
+   "end": 423.09
+  },
+  {
+   "word": "esperienza,",
+   "start": 423.09,
+   "end": 423.63
+  },
+  {
+   "word": "anche",
+   "start": 423.89,
+   "end": 424.05
+  },
+  {
+   "word": "se",
+   "start": 424.05,
+   "end": 424.27
+  },
+  {
+   "word": "sei",
+   "start": 424.27,
+   "end": 424.51
+  },
+  {
+   "word": "tu",
+   "start": 424.51,
+   "end": 424.71
+  },
+  {
+   "word": "il",
+   "start": 424.71,
+   "end": 425.01
+  },
+  {
+   "word": "capo",
+   "start": 425.01,
+   "end": 425.27
+  },
+  {
+   "word": "squadra.",
+   "start": 425.27,
+   "end": 425.61
+  },
+  {
+   "word": "Il",
+   "start": 426.33,
+   "end": 426.51
+  },
+  {
+   "word": "rispetto",
+   "start": 426.51,
+   "end": 426.91
+  },
+  {
+   "word": "qui",
+   "start": 426.91,
+   "end": 427.17
+  },
+  {
+   "word": "si",
+   "start": 427.17,
+   "end": 427.33
+  },
+  {
+   "word": "costruisce",
+   "start": 427.33,
+   "end": 427.79
+  },
+  {
+   "word": "Java,",
+   "start": 427.79,
+   "end": 427.79
+  },
+  {
+   "word": "c",
+   "start": 427.79,
+   "end": 427.87
+  },
+  {
+   "word": "'è",
+   "start": 427.87,
+   "end": 427.87
+  },
+  {
+   "word": "con",
+   "start": 427.87,
+   "end": 428.01
+  },
+  {
+   "word": "l",
+   "start": 428.01,
+   "end": 428.13
+  },
+  {
+   "word": "'esempio,",
+   "start": 428.13,
+   "end": 428.57
+  },
+  {
+   "word": "non",
+   "start": 428.71,
+   "end": 428.85
+  },
+  {
+   "word": "con",
+   "start": 428.85,
+   "end": 428.99
+  },
+  {
+   "word": "il",
+   "start": 428.99,
+   "end": 429.13
+  },
+  {
+   "word": "grado.",
+   "start": 429.13,
+   "end": 429.43
+  },
+  {
+   "word": "Poi",
+   "start": 430.37,
+   "end": 430.75
+  },
+  {
+   "word": "ti",
+   "start": 430.75,
+   "end": 430.97
+  },
+  {
+   "word": "tocca",
+   "start": 430.97,
+   "end": 431.19
+  },
+  {
+   "word": "la",
+   "start": 431.19,
+   "end": 431.31
+  },
+  {
+   "word": "parte",
+   "start": 431.31,
+   "end": 431.53
+  },
+  {
+   "word": "che",
+   "start": 431.53,
+   "end": 431.71
+  },
+  {
+   "word": "nessuno",
+   "start": 431.71,
+   "end": 432.27
+  },
+  {
+   "word": "racconta.",
+   "start": 432.27,
+   "end": 432.83
+  },
+  {
+   "word": "Le",
+   "start": 433.43,
+   "end": 433.53
+  },
+  {
+   "word": "carte,",
+   "start": 433.53,
+   "end": 434.01
+  },
+  {
+   "word": "rapporti",
+   "start": 434.63,
+   "end": 435.19
+  },
+  {
+   "word": "di",
+   "start": 435.19,
+   "end": 435.27
+  },
+  {
+   "word": "intervento,",
+   "start": 435.27,
+   "end": 435.93
+  },
+  {
+   "word": "registri,",
+   "start": 435.99,
+   "end": 436.57
+  },
+  {
+   "word": "verifiche,",
+   "start": 436.73,
+   "end": 437.19
+  },
+  {
+   "word": "ordini",
+   "start": 437.37,
+   "end": 437.73
+  },
+  {
+   "word": "dei",
+   "start": 437.73,
+   "end": 437.93
+  },
+  {
+   "word": "pezzi,",
+   "start": 437.93,
+   "end": 438.37
+  },
+  {
+   "word": "ogni",
+   "start": 438.65,
+   "end": 439.03
+  },
+  {
+   "word": "turbina",
+   "start": 439.03,
+   "end": 439.47
+  },
+  {
+   "word": "ha",
+   "start": 439.47,
+   "end": 439.69
+  },
+  {
+   "word": "la",
+   "start": 439.69,
+   "end": 439.77
+  },
+  {
+   "word": "sua",
+   "start": 439.77,
+   "end": 439.89
+  },
+  {
+   "word": "storia",
+   "start": 439.89,
+   "end": 440.29
+  },
+  {
+   "word": "e",
+   "start": 440.29,
+   "end": 440.57
+  },
+  {
+   "word": "ogni",
+   "start": 440.57,
+   "end": 440.95
+  },
+  {
+   "word": "intervento",
+   "start": 440.95,
+   "end": 441.57
+  },
+  {
+   "word": "va",
+   "start": 441.57,
+   "end": 441.79
+  },
+  {
+   "word": "notato.",
+   "start": 441.79,
+   "end": 442.19
+  },
+  {
+   "word": "Non",
+   "start": 442.65,
+   "end": 442.85
+  },
+  {
+   "word": "sempre",
+   "start": 442.85,
+   "end": 443.17
+  },
+  {
+   "word": "sali,",
+   "start": 443.17,
+   "end": 443.53
+  },
+  {
+   "word": "a",
+   "start": 443.81,
+   "end": 443.89
+  },
+  {
+   "word": "volte",
+   "start": 443.89,
+   "end": 444.11
+  },
+  {
+   "word": "co",
+   "start": 444.11,
+   "end": 444.43
+  },
+  {
+   "word": "-ordini",
+   "start": 444.43,
+   "end": 444.73
+  },
+  {
+   "word": "da",
+   "start": 444.73,
+   "end": 444.89
+  },
+  {
+   "word": "terra.",
+   "start": 444.89,
+   "end": 445.15
+  },
+  {
+   "word": "Ti",
+   "start": 445.71,
+   "end": 445.81
+  },
+  {
+   "word": "manca",
+   "start": 445.81,
+   "end": 446.05
+  },
+  {
+   "word": "la",
+   "start": 446.05,
+   "end": 446.21
+  },
+  {
+   "word": "torre,",
+   "start": 446.21,
+   "end": 446.55
+  },
+  {
+   "word": "ma",
+   "start": 446.85,
+   "end": 446.95
+  },
+  {
+   "word": "ti",
+   "start": 446.95,
+   "end": 447.05
+  },
+  {
+   "word": "manca",
+   "start": 447.05,
+   "end": 447.25
+  },
+  {
+   "word": "soprattutto",
+   "start": 447.25,
+   "end": 447.63
+  },
+  {
+   "word": "il",
+   "start": 447.63,
+   "end": 447.87
+  },
+  {
+   "word": "vento.",
+   "start": 447.87,
+   "end": 448.31
+  },
+  {
+   "word": "E",
+   "start": 448.75,
+   "end": 448.87
+  },
+  {
+   "word": "quando",
+   "start": 448.87,
+   "end": 449.05
+  },
+  {
+   "word": "qualcosa",
+   "start": 449.05,
+   "end": 449.45
+  },
+  {
+   "word": "va",
+   "start": 449.45,
+   "end": 449.65
+  },
+  {
+   "word": "storto,",
+   "start": 449.65,
+   "end": 450.13
+  },
+  {
+   "word": "la",
+   "start": 450.31,
+   "end": 450.39
+  },
+  {
+   "word": "domanda",
+   "start": 450.39,
+   "end": 450.71
+  },
+  {
+   "word": "arriva",
+   "start": 450.71,
+   "end": 451.13
+  },
+  {
+   "word": "a",
+   "start": 451.13,
+   "end": 451.25
+  },
+  {
+   "word": "te.",
+   "start": 451.25,
+   "end": 451.33
+  },
+  {
+   "word": "Il",
+   "start": 452.11,
+   "end": 452.41
+  },
+  {
+   "word": "passaggio",
+   "start": 452.41,
+   "end": 452.81
+  },
+  {
+   "word": "di",
+   "start": 452.81,
+   "end": 452.89
+  },
+  {
+   "word": "livello",
+   "start": 452.89,
+   "end": 453.25
+  },
+  {
+   "word": "arriva",
+   "start": 453.25,
+   "end": 453.61
+  },
+  {
+   "word": "con",
+   "start": 453.61,
+   "end": 453.79
+  },
+  {
+   "word": "esperienza",
+   "start": 453.79,
+   "end": 454.39
+  },
+  {
+   "word": "e",
+   "start": 454.39,
+   "end": 454.71
+  },
+  {
+   "word": "conformazione.",
+   "start": 454.71,
+   "end": 455.43
+  },
+  {
+   "word": "Chi",
+   "start": 456.07,
+   "end": 456.17
+  },
+  {
+   "word": "vuole",
+   "start": 456.17,
+   "end": 456.39
+  },
+  {
+   "word": "salire",
+   "start": 456.39,
+   "end": 456.75
+  },
+  {
+   "word": "deve",
+   "start": 456.75,
+   "end": 457.01
+  },
+  {
+   "word": "continuare",
+   "start": 457.01,
+   "end": 457.77
+  },
+  {
+   "word": "a",
+   "start": 457.77,
+   "end": 457.91
+  },
+  {
+   "word": "studiare.",
+   "start": 457.91,
+   "end": 458.27
+  },
+  {
+   "word": "Studiare",
+   "start": 458.99,
+   "end": 459.51
+  },
+  {
+   "word": "di",
+   "start": 459.51,
+   "end": 459.69
+  },
+  {
+   "word": "sera",
+   "start": 459.69,
+   "end": 459.95
+  },
+  {
+   "word": "dopo",
+   "start": 459.95,
+   "end": 460.25
+  },
+  {
+   "word": "il",
+   "start": 460.25,
+   "end": 460.39
+  },
+  {
+   "word": "lavoro",
+   "start": 460.39,
+   "end": 460.65
+  },
+  {
+   "word": "non",
+   "start": 460.65,
+   "end": 460.97
+  },
+  {
+   "word": "è",
+   "start": 460.97,
+   "end": 461.11
+  },
+  {
+   "word": "facile",
+   "start": 461.11,
+   "end": 461.43
+  },
+  {
+   "word": "per",
+   "start": 461.43,
+   "end": 461.59
+  },
+  {
+   "word": "nessuno,",
+   "start": 461.59,
+   "end": 461.99
+  },
+  {
+   "word": "ma",
+   "start": 462.35,
+   "end": 462.59
+  },
+  {
+   "word": "è",
+   "start": 462.59,
+   "end": 462.73
+  },
+  {
+   "word": "il",
+   "start": 462.73,
+   "end": 462.87
+  },
+  {
+   "word": "modo",
+   "start": 462.87,
+   "end": 463.01
+  },
+  {
+   "word": "per",
+   "start": 463.01,
+   "end": 463.23
+  },
+  {
+   "word": "non",
+   "start": 463.23,
+   "end": 463.35
+  },
+  {
+   "word": "restare",
+   "start": 463.35,
+   "end": 463.75
+  },
+  {
+   "word": "sempre",
+   "start": 463.75,
+   "end": 463.93
+  },
+  {
+   "word": "uguale",
+   "start": 463.93,
+   "end": 464.39
+  },
+  {
+   "word": "e",
+   "start": 464.39,
+   "end": 464.71
+  },
+  {
+   "word": "per",
+   "start": 464.71,
+   "end": 464.89
+  },
+  {
+   "word": "scegliere",
+   "start": 464.89,
+   "end": 465.19
+  },
+  {
+   "word": "dove",
+   "start": 465.19,
+   "end": 465.37
+  },
+  {
+   "word": "andare.",
+   "start": 465.37,
+   "end": 465.69
+  },
+  {
+   "word": "Non",
+   "start": 466.43,
+   "end": 466.63
+  },
+  {
+   "word": "tutti",
+   "start": 466.63,
+   "end": 466.87
+  },
+  {
+   "word": "vogliono",
+   "start": 466.87,
+   "end": 467.23
+  },
+  {
+   "word": "guidare",
+   "start": 467.23,
+   "end": 467.61
+  },
+  {
+   "word": "e",
+   "start": 467.61,
+   "end": 467.99
+  },
+  {
+   "word": "anche",
+   "start": 467.99,
+   "end": 468.15
+  },
+  {
+   "word": "questo",
+   "start": 468.15,
+   "end": 468.41
+  },
+  {
+   "word": "va",
+   "start": 468.41,
+   "end": 468.69
+  },
+  {
+   "word": "rispettato.",
+   "start": 468.69,
+   "end": 469.15
+  },
+  {
+   "word": "Ci",
+   "start": 469.93,
+   "end": 470.09
+  },
+  {
+   "word": "sono",
+   "start": 470.09,
+   "end": 470.27
+  },
+  {
+   "word": "capo",
+   "start": 470.27,
+   "end": 470.59
+  },
+  {
+   "word": "squadra",
+   "start": 470.59,
+   "end": 471.03
+  },
+  {
+   "word": "che",
+   "start": 471.03,
+   "end": 471.17
+  },
+  {
+   "word": "ripetono",
+   "start": 471.17,
+   "end": 471.55
+  },
+  {
+   "word": "sempre",
+   "start": 471.55,
+   "end": 471.95
+  },
+  {
+   "word": "la",
+   "start": 471.95,
+   "end": 472.15
+  },
+  {
+   "word": "stessa",
+   "start": 472.15,
+   "end": 472.43
+  },
+  {
+   "word": "frase.",
+   "start": 472.43,
+   "end": 472.75
+  },
+  {
+   "word": "Prima",
+   "start": 473.43,
+   "end": 473.77
+  },
+  {
+   "word": "si",
+   "start": 473.77,
+   "end": 474.07
+  },
+  {
+   "word": "scende",
+   "start": 474.07,
+   "end": 474.41
+  },
+  {
+   "word": "tutti.",
+   "start": 474.41,
+   "end": 474.77
+  },
+  {
+   "word": "Non",
+   "start": 475.43,
+   "end": 475.57
+  },
+  {
+   "word": "è",
+   "start": 475.57,
+   "end": 475.69
+  },
+  {
+   "word": "uno",
+   "start": 475.69,
+   "end": 475.83
+  },
+  {
+   "word": "slogan,",
+   "start": 475.83,
+   "end": 476.11
+  },
+  {
+   "word": "è",
+   "start": 476.55,
+   "end": 476.63
+  },
+  {
+   "word": "la",
+   "start": 476.63,
+   "end": 476.71
+  },
+  {
+   "word": "regola",
+   "start": 476.71,
+   "end": 476.99
+  },
+  {
+   "word": "che",
+   "start": 476.99,
+   "end": 477.17
+  },
+  {
+   "word": "pesa",
+   "start": 477.17,
+   "end": 477.45
+  },
+  {
+   "word": "più",
+   "start": 477.45,
+   "end": 477.63
+  },
+  {
+   "word": "di",
+   "start": 477.63,
+   "end": 477.77
+  },
+  {
+   "word": "tutte.",
+   "start": 477.77,
+   "end": 478.01
+  },
+  {
+   "word": "Livello",
+   "start": 478.79,
+   "end": 479.33
+  },
+  {
+   "word": "5.",
+   "start": 479.33,
+   "end": 479.59
+  },
+  {
+   "word": "Responsabile",
+   "start": 480.07,
+   "end": 480.63
+  },
+  {
+   "word": "di",
+   "start": 480.63,
+   "end": 480.81
+  },
+  {
+   "word": "sito.",
+   "start": 480.81,
+   "end": 481.11
+  },
+  {
+   "word": "In",
+   "start": 481.51,
+   "end": 481.65
+  },
+  {
+   "word": "cima",
+   "start": 481.65,
+   "end": 481.87
+  },
+  {
+   "word": "ci",
+   "start": 481.87,
+   "end": 482.05
+  },
+  {
+   "word": "sono",
+   "start": 482.05,
+   "end": 482.21
+  },
+  {
+   "word": "quelli",
+   "start": 482.21,
+   "end": 482.43
+  },
+  {
+   "word": "che",
+   "start": 482.43,
+   "end": 482.51
+  },
+  {
+   "word": "guardano",
+   "start": 482.51,
+   "end": 482.87
+  },
+  {
+   "word": "tutto",
+   "start": 482.87,
+   "end": 483.19
+  },
+  {
+   "word": "il",
+   "start": 483.19,
+   "end": 483.35
+  },
+  {
+   "word": "parco.",
+   "start": 483.35,
+   "end": 483.65
+  },
+  {
+   "word": "Irresponsabile",
+   "start": 484.47,
+   "end": 484.99
+  },
+  {
+   "word": "co",
+   "start": 484.99,
+   "end": 485.21
+  },
+  {
+   "word": "-ordina",
+   "start": 485.21,
+   "end": 485.45
+  },
+  {
+   "word": "squadre,",
+   "start": 485.45,
+   "end": 485.95
+  },
+  {
+   "word": "turni,",
+   "start": 486.17,
+   "end": 486.51
+  },
+  {
+   "word": "ricambi,",
+   "start": 486.57,
+   "end": 486.99
+  },
+  {
+   "word": "manutenzioni.",
+   "start": 487.07,
+   "end": 487.65
+  },
+  {
+   "word": "Sa",
+   "start": 488.15,
+   "end": 488.23
+  },
+  {
+   "word": "quali",
+   "start": 488.23,
+   "end": 488.65
+  },
+  {
+   "word": "turbine",
+   "start": 488.65,
+   "end": 488.89
+  },
+  {
+   "word": "sono",
+   "start": 488.89,
+   "end": 489.15
+  },
+  {
+   "word": "ferme",
+   "start": 489.15,
+   "end": 489.53
+  },
+  {
+   "word": "e",
+   "start": 489.53,
+   "end": 489.73
+  },
+  {
+   "word": "perché.",
+   "start": 489.73,
+   "end": 489.99
+  },
+  {
+   "word": "Sa",
+   "start": 490.59,
+   "end": 490.83
+  },
+  {
+   "word": "quanto",
+   "start": 490.83,
+   "end": 491.13
+  },
+  {
+   "word": "costa",
+   "start": 491.13,
+   "end": 491.55
+  },
+  {
+   "word": "ogni",
+   "start": 491.55,
+   "end": 491.71
+  },
+  {
+   "word": "giorno",
+   "start": 491.71,
+   "end": 491.93
+  },
+  {
+   "word": "di",
+   "start": 491.93,
+   "end": 492.09
+  },
+  {
+   "word": "fermo.",
+   "start": 492.09,
+   "end": 492.41
+  },
+  {
+   "word": "Parla",
+   "start": 492.93,
+   "end": 493.17
+  },
+  {
+   "word": "con",
+   "start": 493.17,
+   "end": 493.31
+  },
+  {
+   "word": "i",
+   "start": 493.31,
+   "end": 493.37
+  },
+  {
+   "word": "tecnici,",
+   "start": 493.37,
+   "end": 493.83
+  },
+  {
+   "word": "con",
+   "start": 494.03,
+   "end": 494.05
+  },
+  {
+   "word": "i",
+   "start": 494.05,
+   "end": 494.11
+  },
+  {
+   "word": "fornitori,",
+   "start": 494.11,
+   "end": 494.67
+  },
+  {
+   "word": "con",
+   "start": 494.85,
+   "end": 494.93
+  },
+  {
+   "word": "la",
+   "start": 494.93,
+   "end": 495.03
+  },
+  {
+   "word": "sicurezza.",
+   "start": 495.03,
+   "end": 495.51
+  },
+  {
+   "word": "E",
+   "start": 496.01,
+   "end": 496.09
+  },
+  {
+   "word": "con",
+   "start": 496.09,
+   "end": 496.25
+  },
+  {
+   "word": "chi",
+   "start": 496.25,
+   "end": 496.39
+  },
+  {
+   "word": "gestisceombia",
+   "start": 496.39,
+   "end": 496.89
+  },
+  {
+   "word": "l",
+   "start": 496.89,
+   "end": 497.03
+  },
+  {
+   "word": "'energia",
+   "start": 497.03,
+   "end": 497.39
+  },
+  {
+   "word": "e",
+   "start": 497.39,
+   "end": 497.77
+  },
+  {
+   "word": "vuole",
+   "start": 497.77,
+   "end": 497.91
+  },
+  {
+   "word": "sapere",
+   "start": 497.91,
+   "end": 498.17
+  },
+  {
+   "word": "quando",
+   "start": 498.17,
+   "end": 498.43
+  },
+  {
+   "word": "si",
+   "start": 498.43,
+   "end": 498.63
+  },
+  {
+   "word": "riparte.",
+   "start": 498.63,
+   "end": 498.97
+  },
+  {
+   "word": "Non",
+   "start": 499.73,
+   "end": 500.17
+  },
+  {
+   "word": "sale",
+   "start": 500.17,
+   "end": 500.47
+  },
+  {
+   "word": "più",
+   "start": 500.47,
+   "end": 500.75
+  },
+  {
+   "word": "ogni",
+   "start": 500.75,
+   "end": 501.23
+  },
+  {
+   "word": "giorno,",
+   "start": 501.23,
+   "end": 501.69
+  },
+  {
+   "word": "ma",
+   "start": 501.91,
+   "end": 502.03
+  },
+  {
+   "word": "risponde",
+   "start": 502.03,
+   "end": 502.41
+  },
+  {
+   "word": "di",
+   "start": 502.41,
+   "end": 502.59
+  },
+  {
+   "word": "tutto.",
+   "start": 502.59,
+   "end": 502.89
+  },
+  {
+   "word": "Persona,",
+   "start": 503.65,
+   "end": 504.17
+  },
+  {
+   "word": "macchine,",
+   "start": 504.45,
+   "end": 504.85
+  },
+  {
+   "word": "tempi,",
+   "start": 505.07,
+   "end": 505.55
+  },
+  {
+   "word": "imprevisti.",
+   "start": 505.73,
+   "end": 506.45
+  },
+  {
+   "word": "Quando",
+   "start": 506.85,
+   "end": 507.05
+  },
+  {
+   "word": "c",
+   "start": 507.05,
+   "end": 507.21
+  },
+  {
+   "word": "'è",
+   "start": 507.21,
+   "end": 507.25
+  },
+  {
+   "word": "un",
+   "start": 507.25,
+   "end": 507.35
+  },
+  {
+   "word": "guasto,",
+   "start": 507.35,
+   "end": 507.65
+  },
+  {
+   "word": "la",
+   "start": 507.89,
+   "end": 507.93
+  },
+  {
+   "word": "domanda",
+   "start": 507.93,
+   "end": 508.23
+  },
+  {
+   "word": "arriva",
+   "start": 508.23,
+   "end": 508.57
+  },
+  {
+   "word": "a",
+   "start": 508.57,
+   "end": 508.71
+  },
+  {
+   "word": "lui.",
+   "start": 508.71,
+   "end": 508.91
+  },
+  {
+   "word": "Alcuni",
+   "start": 509.63,
+   "end": 510.11
+  },
+  {
+   "word": "ex",
+   "start": 510.11,
+   "end": 510.35
+  },
+  {
+   "word": "tecnici",
+   "start": 510.35,
+   "end": 510.85
+  },
+  {
+   "word": "arrivano",
+   "start": 510.85,
+   "end": 511.19
+  },
+  {
+   "word": "fin",
+   "start": 511.19,
+   "end": 511.37
+  },
+  {
+   "word": "qui,",
+   "start": 511.37,
+   "end": 511.57
+  },
+  {
+   "word": "conoscono",
+   "start": 511.99,
+   "end": 512.43
+  },
+  {
+   "word": "la",
+   "start": 512.43,
+   "end": 512.65
+  },
+  {
+   "word": "torre,",
+   "start": 512.65,
+   "end": 513.09
+  },
+  {
+   "word": "dall",
+   "start": 513.31,
+   "end": 513.45
+  },
+  {
+   "word": "'alto",
+   "start": 513.45,
+   "end": 513.91
+  },
+  {
+   "word": "e",
+   "start": 513.91,
+   "end": 514.09
+  },
+  {
+   "word": "dal",
+   "start": 514.09,
+   "end": 514.27
+  },
+  {
+   "word": "basso.",
+   "start": 514.27,
+   "end": 514.71
+  },
+  {
+   "word": "Sanno",
+   "start": 515.15,
+   "end": 515.35
+  },
+  {
+   "word": "cosa",
+   "start": 515.35,
+   "end": 515.53
+  },
+  {
+   "word": "significa",
+   "start": 515.53,
+   "end": 515.99
+  },
+  {
+   "word": "aspettare",
+   "start": 515.99,
+   "end": 516.49
+  },
+  {
+   "word": "il",
+   "start": 516.49,
+   "end": 516.65
+  },
+  {
+   "word": "vento,",
+   "start": 516.65,
+   "end": 517.01
+  },
+  {
+   "word": "e",
+   "start": 517.35,
+   "end": 517.43
+  },
+  {
+   "word": "cosa",
+   "start": 517.43,
+   "end": 517.59
+  },
+  {
+   "word": "vuol",
+   "start": 517.59,
+   "end": 517.81
+  },
+  {
+   "word": "dire",
+   "start": 517.81,
+   "end": 517.97
+  },
+  {
+   "word": "una",
+   "start": 517.97,
+   "end": 518.19
+  },
+  {
+   "word": "palla",
+   "start": 518.19,
+   "end": 518.39
+  },
+  {
+   "word": "ferma?",
+   "start": 518.39,
+   "end": 518.83
+  },
+  {
+   "word": "Questo",
+   "start": 519.49,
+   "end": 519.73
+  },
+  {
+   "word": "li",
+   "start": 519.73,
+   "end": 519.93
+  },
+  {
+   "word": "rende",
+   "start": 519.93,
+   "end": 520.21
+  },
+  {
+   "word": "capi",
+   "start": 520.21,
+   "end": 520.49
+  },
+  {
+   "word": "migliori",
+   "start": 520.49,
+   "end": 521.15
+  },
+  {
+   "word": "perché",
+   "start": 521.15,
+   "end": 521.45
+  },
+  {
+   "word": "hanno",
+   "start": 521.45,
+   "end": 521.61
+  },
+  {
+   "word": "provato",
+   "start": 521.61,
+   "end": 521.93
+  },
+  {
+   "word": "il",
+   "start": 521.93,
+   "end": 522.05
+  },
+  {
+   "word": "lavoro",
+   "start": 522.05,
+   "end": 522.23
+  },
+  {
+   "word": "sulla",
+   "start": 522.23,
+   "end": 522.51
+  },
+  {
+   "word": "pelle.",
+   "start": 522.51,
+   "end": 522.93
+  },
+  {
+   "word": "Altri",
+   "start": 523.73,
+   "end": 524.07
+  },
+  {
+   "word": "passano",
+   "start": 524.07,
+   "end": 524.47
+  },
+  {
+   "word": "alla",
+   "start": 524.47,
+   "end": 524.61
+  },
+  {
+   "word": "formazione",
+   "start": 524.61,
+   "end": 525.13
+  },
+  {
+   "word": "e",
+   "start": 525.13,
+   "end": 525.59
+  },
+  {
+   "word": "insegnano",
+   "start": 525.59,
+   "end": 526.07
+  },
+  {
+   "word": "a",
+   "start": 526.07,
+   "end": 526.19
+  },
+  {
+   "word": "chi",
+   "start": 526.19,
+   "end": 526.27
+  },
+  {
+   "word": "comincia.",
+   "start": 526.27,
+   "end": 526.79
+  },
+  {
+   "word": "Un",
+   "start": 527.35,
+   "end": 527.57
+  },
+  {
+   "word": "modo",
+   "start": 527.57,
+   "end": 527.71
+  },
+  {
+   "word": "per",
+   "start": 527.71,
+   "end": 527.89
+  },
+  {
+   "word": "restituire",
+   "start": 527.89,
+   "end": 528.37
+  },
+  {
+   "word": "quello",
+   "start": 528.37,
+   "end": 528.59
+  },
+  {
+   "word": "che",
+   "start": 528.59,
+   "end": 528.77
+  },
+  {
+   "word": "hanno",
+   "start": 528.77,
+   "end": 528.91
+  },
+  {
+   "word": "imparato.",
+   "start": 528.91,
+   "end": 529.37
+  },
+  {
+   "word": "Il",
+   "start": 530.17,
+   "end": 530.41
+  },
+  {
+   "word": "peso",
+   "start": 530.41,
+   "end": 530.63
+  },
+  {
+   "word": "di",
+   "start": 530.63,
+   "end": 530.79
+  },
+  {
+   "word": "tutto",
+   "start": 530.79,
+   "end": 531.07
+  },
+  {
+   "word": "questo",
+   "start": 531.07,
+   "end": 531.51
+  },
+  {
+   "word": "si",
+   "start": 531.51,
+   "end": 531.71
+  },
+  {
+   "word": "sente",
+   "start": 531.71,
+   "end": 531.93
+  },
+  {
+   "word": "nelle",
+   "start": 531.93,
+   "end": 532.15
+  },
+  {
+   "word": "ore",
+   "start": 532.15,
+   "end": 532.35
+  },
+  {
+   "word": "più",
+   "start": 532.35,
+   "end": 532.55
+  },
+  {
+   "word": "normali,",
+   "start": 532.55,
+   "end": 533.19
+  },
+  {
+   "word": "per",
+   "start": 533.41,
+   "end": 533.49
+  },
+  {
+   "word": "esempio",
+   "start": 533.49,
+   "end": 533.71
+  },
+  {
+   "word": "quando",
+   "start": 533.71,
+   "end": 533.97
+  },
+  {
+   "word": "il",
+   "start": 533.97,
+   "end": 534.17
+  },
+  {
+   "word": "telefono",
+   "start": 534.17,
+   "end": 534.51
+  },
+  {
+   "word": "squilla",
+   "start": 534.51,
+   "end": 534.87
+  },
+  {
+   "word": "alle",
+   "start": 534.87,
+   "end": 535.11
+  },
+  {
+   "word": "6",
+   "start": 535.11,
+   "end": 535.23
+  },
+  {
+   "word": "del",
+   "start": 535.23,
+   "end": 535.41
+  },
+  {
+   "word": "mattino.",
+   "start": 535.41,
+   "end": 535.75
+  },
+  {
+   "word": "In",
+   "start": 536.29,
+   "end": 536.51
+  },
+  {
+   "word": "cima",
+   "start": 536.51,
+   "end": 536.95
+  },
+  {
+   "word": "il",
+   "start": 536.95,
+   "end": 537.35
+  },
+  {
+   "word": "lavoro",
+   "start": 537.35,
+   "end": 537.53
+  },
+  {
+   "word": "cambia,",
+   "start": 537.53,
+   "end": 538.11
+  },
+  {
+   "word": "ma",
+   "start": 538.11,
+   "end": 538.49
+  },
+  {
+   "word": "la",
+   "start": 538.49,
+   "end": 538.61
+  },
+  {
+   "word": "responsabilità",
+   "start": 538.61,
+   "end": 539.41
+  },
+  {
+   "word": "non",
+   "start": 539.41,
+   "end": 539.81
+  },
+  {
+   "word": "si",
+   "start": 539.81,
+   "end": 540.07
+  },
+  {
+   "word": "lascia",
+   "start": 540.07,
+   "end": 540.43
+  },
+  {
+   "word": "a",
+   "start": 540.43,
+   "end": 540.55
+  },
+  {
+   "word": "terra.",
+   "start": 540.55,
+   "end": 540.89
+  },
+  {
+   "word": "Molti",
+   "start": 541.51,
+   "end": 541.83
+  },
+  {
+   "word": "ricordano",
+   "start": 541.83,
+   "end": 542.25
+  },
+  {
+   "word": "ancora",
+   "start": 542.25,
+   "end": 542.53
+  },
+  {
+   "word": "la",
+   "start": 542.53,
+   "end": 542.69
+  },
+  {
+   "word": "prima",
+   "start": 542.69,
+   "end": 542.87
+  },
+  {
+   "word": "salita.",
+   "start": 542.87,
+   "end": 543.29
+  },
+  {
+   "word": "Anche",
+   "start": 543.69,
+   "end": 543.87
+  },
+  {
+   "word": "dopo",
+   "start": 543.87,
+   "end": 544.03
+  },
+  {
+   "word": "30",
+   "start": 544.03,
+   "end": 544.33
+  },
+  {
+   "word": "anni",
+   "start": 544.33,
+   "end": 544.67
+  },
+  {
+   "word": "alcuni",
+   "start": 544.67,
+   "end": 545.45
+  },
+  {
+   "word": "la",
+   "start": 545.45,
+   "end": 545.65
+  },
+  {
+   "word": "raccontano",
+   "start": 545.65,
+   "end": 546.09
+  },
+  {
+   "word": "come",
+   "start": 546.09,
+   "end": 546.29
+  },
+  {
+   "word": "una",
+   "start": 546.29,
+   "end": 546.51
+  },
+  {
+   "word": "paura,",
+   "start": 546.51,
+   "end": 546.87
+  },
+  {
+   "word": "altri",
+   "start": 547.19,
+   "end": 547.51
+  },
+  {
+   "word": "come",
+   "start": 547.51,
+   "end": 547.75
+  },
+  {
+   "word": "una",
+   "start": 547.75,
+   "end": 548.11
+  },
+  {
+   "word": "scoperta,",
+   "start": 548.11,
+   "end": 548.69
+  },
+  {
+   "word": "ma",
+   "start": 549.29,
+   "end": 549.43
+  },
+  {
+   "word": "quasi",
+   "start": 549.43,
+   "end": 549.69
+  },
+  {
+   "word": "nessuno",
+   "start": 549.69,
+   "end": 550.29
+  },
+  {
+   "word": "rinuncierebbe",
+   "start": 550.29,
+   "end": 551.01
+  },
+  {
+   "word": "a",
+   "start": 551.01,
+   "end": 551.11
+  },
+  {
+   "word": "quello",
+   "start": 551.11,
+   "end": 551.29
+  },
+  {
+   "word": "che",
+   "start": 551.29,
+   "end": 551.43
+  },
+  {
+   "word": "ha",
+   "start": 551.43,
+   "end": 551.51
+  },
+  {
+   "word": "imparato.",
+   "start": 551.51,
+   "end": 551.95
+  },
+  {
+   "word": "Eppure",
+   "start": 552.75,
+   "end": 553.15
+  },
+  {
+   "word": "molti",
+   "start": 553.15,
+   "end": 553.69
+  },
+  {
+   "word": "dicono",
+   "start": 553.69,
+   "end": 553.99
+  },
+  {
+   "word": "di",
+   "start": 553.99,
+   "end": 554.15
+  },
+  {
+   "word": "non",
+   "start": 554.15,
+   "end": 554.25
+  },
+  {
+   "word": "aver",
+   "start": 554.25,
+   "end": 554.41
+  },
+  {
+   "word": "cambiato",
+   "start": 554.41,
+   "end": 554.83
+  },
+  {
+   "word": "mestiere",
+   "start": 554.83,
+   "end": 555.29
+  },
+  {
+   "word": "nemmeno",
+   "start": 555.29,
+   "end": 555.65
+  },
+  {
+   "word": "una",
+   "start": 555.65,
+   "end": 555.81
+  },
+  {
+   "word": "volta.",
+   "start": 555.81,
+   "end": 556.11
+  },
+  {
+   "word": "Perché",
+   "start": 556.99,
+   "end": 557.31
+  },
+  {
+   "word": "sanno",
+   "start": 557.31,
+   "end": 557.65
+  },
+  {
+   "word": "che",
+   "start": 557.65,
+   "end": 557.83
+  },
+  {
+   "word": "da",
+   "start": 557.83,
+   "end": 558.01
+  },
+  {
+   "word": "qualche",
+   "start": 558.01,
+   "end": 558.21
+  },
+  {
+   "word": "parte",
+   "start": 558.21,
+   "end": 558.73
+  },
+  {
+   "word": "qualcuno",
+   "start": 558.73,
+   "end": 559.39
+  },
+  {
+   "word": "ha",
+   "start": 559.39,
+   "end": 559.53
+  },
+  {
+   "word": "la",
+   "start": 559.53,
+   "end": 559.65
+  },
+  {
+   "word": "luce",
+   "start": 559.65,
+   "end": 559.79
+  },
+  {
+   "word": "accesa",
+   "start": 559.79,
+   "end": 560.31
+  },
+  {
+   "word": "grazie",
+   "start": 560.31,
+   "end": 560.65
+  },
+  {
+   "word": "a",
+   "start": 560.65,
+   "end": 560.75
+  },
+  {
+   "word": "loro.",
+   "start": 560.75,
+   "end": 560.99
+  },
+  {
+   "word": "Sanno",
+   "start": 561.45,
+   "end": 561.73
+  },
+  {
+   "word": "che",
+   "start": 561.73,
+   "end": 561.89
+  },
+  {
+   "word": "una",
+   "start": 561.89,
+   "end": 562.05
+  },
+  {
+   "word": "palla",
+   "start": 562.05,
+   "end": 562.23
+  },
+  {
+   "word": "che",
+   "start": 562.23,
+   "end": 562.39
+  },
+  {
+   "word": "gira",
+   "start": 562.39,
+   "end": 562.77
+  },
+  {
+   "word": "è",
+   "start": 562.77,
+   "end": 563.03
+  },
+  {
+   "word": "una",
+   "start": 563.03,
+   "end": 563.21
+  },
+  {
+   "word": "promissa",
+   "start": 563.21,
+   "end": 563.75
+  },
+  {
+   "word": "fatta",
+   "start": 563.75,
+   "end": 564.15
+  },
+  {
+   "word": "sconosciuti.",
+   "start": 564.15,
+   "end": 564.95
+  },
+  {
+   "word": "Sanno",
+   "start": 565.53,
+   "end": 565.81
+  },
+  {
+   "word": "che",
+   "start": 565.81,
+   "end": 565.97
+  },
+  {
+   "word": "il",
+   "start": 565.97,
+   "end": 566.15
+  },
+  {
+   "word": "rispetto",
+   "start": 566.15,
+   "end": 566.49
+  },
+  {
+   "word": "non",
+   "start": 566.49,
+   "end": 566.73
+  },
+  {
+   "word": "si",
+   "start": 566.73,
+   "end": 566.91
+  },
+  {
+   "word": "pretende,",
+   "start": 566.91,
+   "end": 567.41
+  },
+  {
+   "word": "si",
+   "start": 567.67,
+   "end": 567.83
+  },
+  {
+   "word": "guadagna,",
+   "start": 567.83,
+   "end": 568.37
+  },
+  {
+   "word": "salita",
+   "start": 568.63,
+   "end": 569.09
+  },
+  {
+   "word": "dopo",
+   "start": 569.09,
+   "end": 569.31
+  },
+  {
+   "word": "salita.",
+   "start": 569.31,
+   "end": 569.71
+  },
+  {
+   "word": "Questa",
+   "start": 570.55,
+   "end": 570.91
+  },
+  {
+   "word": "è",
+   "start": 570.91,
+   "end": 571.27
+  },
+  {
+   "word": "la",
+   "start": 571.27,
+   "end": 571.35
+  },
+  {
+   "word": "vita",
+   "start": 571.35,
+   "end": 571.49
+  },
+  {
+   "word": "di",
+   "start": 571.49,
+   "end": 571.65
+  },
+  {
+   "word": "un",
+   "start": 571.65,
+   "end": 571.75
+  },
+  {
+   "word": "tecnico",
+   "start": 571.75,
+   "end": 572.23
+  },
+  {
+   "word": "di",
+   "start": 572.23,
+   "end": 572.37
+  },
+  {
+   "word": "turbine",
+   "start": 572.37,
+   "end": 572.63
+  },
+  {
+   "word": "eoliche,",
+   "start": 572.63,
+   "end": 573.19
+  },
+  {
+   "word": "a",
+   "start": 573.43,
+   "end": 573.55
+  },
+  {
+   "word": "ogni",
+   "start": 573.55,
+   "end": 573.77
+  },
+  {
+   "word": "livello.",
+   "start": 573.77,
+   "end": 574.21
+  },
+  {
+   "word": "Non",
+   "start": 574.81,
+   "end": 574.97
+  },
+  {
+   "word": "è",
+   "start": 574.97,
+   "end": 575.07
+  },
+  {
+   "word": "un",
+   "start": 575.07,
+   "end": 575.19
+  },
+  {
+   "word": "film,",
+   "start": 575.19,
+   "end": 575.45
+  },
+  {
+   "word": "non",
+   "start": 575.83,
+   "end": 575.89
+  },
+  {
+   "word": "è",
+   "start": 575.89,
+   "end": 575.99
+  },
+  {
+   "word": "una",
+   "start": 575.99,
+   "end": 576.15
+  },
+  {
+   "word": "serie,",
+   "start": 576.15,
+   "end": 576.45
+  },
+  {
+   "word": "non",
+   "start": 576.91,
+   "end": 577.01
+  },
+  {
+   "word": "è",
+   "start": 577.01,
+   "end": 577.13
+  },
+  {
+   "word": "solo",
+   "start": 577.13,
+   "end": 577.29
+  },
+  {
+   "word": "coraggio.",
+   "start": 577.29,
+   "end": 577.85
+  },
+  {
+   "word": "E",
+   "start": 578.51,
+   "end": 578.67
+  },
+  {
+   "word": "sveglia",
+   "start": 578.67,
+   "end": 578.99
+  },
+  {
+   "word": "l",
+   "start": 578.99,
+   "end": 579.13
+  },
+  {
+   "word": "'alba,",
+   "start": 579.13,
+   "end": 579.43
+  },
+  {
+   "word": "scale,",
+   "start": 579.69,
+   "end": 580.15
+  },
+  {
+   "word": "vento,",
+   "start": 580.51,
+   "end": 581.05
+  },
+  {
+   "word": "attese",
+   "start": 581.33,
+   "end": 581.89
+  },
+  {
+   "word": "e",
+   "start": 581.89,
+   "end": 582.45
+  },
+  {
+   "word": "poche",
+   "start": 582.45,
+   "end": 582.83
+  },
+  {
+   "word": "parole",
+   "start": 582.83,
+   "end": 583.11
+  },
+  {
+   "word": "di",
+   "start": 583.11,
+   "end": 583.31
+  },
+  {
+   "word": "gratitudine.",
+   "start": 583.31,
+   "end": 583.91
+  },
+  {
+   "word": "Ma",
+   "start": 584.57,
+   "end": 584.75
+  },
+  {
+   "word": "per",
+   "start": 584.75,
+   "end": 584.89
+  },
+  {
+   "word": "qualcuno",
+   "start": 584.89,
+   "end": 585.29
+  },
+  {
+   "word": "è",
+   "start": 585.29,
+   "end": 585.59
+  },
+  {
+   "word": "il",
+   "start": 585.59,
+   "end": 585.69
+  },
+  {
+   "word": "lavoro",
+   "start": 585.69,
+   "end": 585.83
+  },
+  {
+   "word": "che",
+   "start": 585.83,
+   "end": 586.01
+  },
+  {
+   "word": "da",
+   "start": 586.01,
+   "end": 586.09
+  },
+  {
+   "word": "un",
+   "start": 586.09,
+   "end": 586.21
+  },
+  {
+   "word": "senso",
+   "start": 586.21,
+   "end": 586.59
+  },
+  {
+   "word": "a",
+   "start": 586.59,
+   "end": 586.69
+  },
+  {
+   "word": "tutto",
+   "start": 586.69,
+   "end": 586.83
+  },
+  {
+   "word": "il",
+   "start": 586.83,
+   "end": 587.01
+  },
+  {
+   "word": "resto.",
+   "start": 587.01,
+   "end": 587.25
+  },
+  {
+   "word": "Se",
+   "start": 588.03,
+   "end": 588.33
+  },
+  {
+   "word": "ti",
+   "start": 588.33,
+   "end": 588.41
+  },
+  {
+   "word": "è",
+   "start": 588.41,
+   "end": 588.45
+  },
+  {
+   "word": "piaciuto",
+   "start": 588.45,
+   "end": 588.81
+  },
+  {
+   "word": "iscriviti",
+   "start": 588.81,
+   "end": 589.41
+  },
+  {
+   "word": "al",
+   "start": 589.41,
+   "end": 589.53
+  },
+  {
+   "word": "canale,",
+   "start": 589.53,
+   "end": 589.85
+  },
+  {
+   "word": "scrivimi",
+   "start": 590.31,
+   "end": 590.65
+  },
+  {
+   "word": "nei",
+   "start": 590.65,
+   "end": 590.81
+  },
+  {
+   "word": "commenti,",
+   "start": 590.81,
+   "end": 591.29
+  },
+  {
+   "word": "ti",
+   "start": 591.57,
+   "end": 591.63
+  },
+  {
+   "word": "sentiresti",
+   "start": 591.63,
+   "end": 592.09
+  },
+  {
+   "word": "pronto",
+   "start": 592.09,
+   "end": 592.33
+  },
+  {
+   "word": "a",
+   "start": 592.33,
+   "end": 592.55
+  },
+  {
+   "word": "salire",
+   "start": 592.55,
+   "end": 592.85
+  },
+  {
+   "word": "lassù",
+   "start": 592.85,
+   "end": 593.27
+  },
+  {
+   "word": "e",
+   "start": 593.27,
+   "end": 593.87
+  },
+  {
+   "word": "dimmi",
+   "start": 593.87,
+   "end": 594.13
+  },
+  {
+   "word": "quale",
+   "start": 594.13,
+   "end": 594.33
+  },
+  {
+   "word": "professione",
+   "start": 594.33,
+   "end": 595.19
+  },
+  {
+   "word": "vuoi",
+   "start": 595.19,
+   "end": 595.31
+  },
+  {
+   "word": "vedere",
+   "start": 595.31,
+   "end": 595.51
+  },
+  {
+   "word": "nel",
+   "start": 595.51,
+   "end": 595.75
+  },
+  {
+   "word": "prossimo",
+   "start": 595.75,
+   "end": 596.11
+  },
+  {
+   "word": "video.",
+   "start": 596.11,
+   "end": 596.37
+  }
+ ]
+}
